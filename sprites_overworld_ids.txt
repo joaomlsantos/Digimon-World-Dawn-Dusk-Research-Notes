@@ -1,0 +1,714 @@
+00 00   Male PC Dusk
+01 00   Male PC Dusk
+02 00   Male PC Dawn
+03 00   Female PC Dawn
+04 00   Male PC Dusk
+05 00   Female PC Dusk
+06 00   Male PC Dawn
+07 00   Female PC Dawn
+08 00   Male PC Dusk
+09 00   Female PC Dusk
+0A 00   Male PC Dawn
+0B 00   Female PC Dawn
+0C 00   Male PC Dusk
+0D 00   Female PC Dusk
+0E 00   Glare
+0F 00   Litton
+10 00   Gideon
+11 00   Gaoh
+12 00   Lyla
+13 00   Tonpei
+14 00   Cheetah
+15 00   Komachi
+    Pulsa
+    Kenpa
+    G TamerBoy
+    G TamerGirl
+    S TamerBoy
+    S TamerGirl
+    B TamerBoy
+    B TamerGirl
+    Nick
+    Fernando
+    Mary Ann
+    Shark
+    Miss Shya
+    Mister Chow
+    Operator
+    Operator
+    Researcher
+    Referee
+28 00    Monodramon  -> skeleton being shocked
+29 00    Undecided
+2A 00    Ophanimon
+    ChronoCore
+    Julia
+    Raigo
+    Spike
+    Sukekiyo
+    Kakumi
+    Ponch
+    Gutts
+    Dorothy
+    Newton
+    Barone
+    G TamerBoy
+    G TamerGirl
+    S TamerBoy
+    S TamerGirl
+    B TamerBoy
+    B TamerGirl
+    Braun
+    Robert
+    Suzie
+    Tiger
+    Miss Achilles
+    Mister Lin
+    Operator
+    Operator
+    Researcher
+    Referee
+    Undecided
+    Undecided
+48 00    CAGallantmn
+    Undecided
+4A 00    Gatomon
+4B 00    Phascomon
+4C 00    Monmon
+4D 00    Bokomon
+4E 00    Neemon
+4F 00    WaruMnzaemn
+50 00    KingEtemon
+51 00    CV Angemon
+52 00    Marcus
+53 00    Thomas
+54 00    Yoshino
+    Crier
+    Tsurugi
+    Sho
+    Yu
+    Kogure
+5A 00    Red-Hooded NPC
+5B 00    Angemon
+    Angewomon
+    Koh
+    Sayo
+    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+62 00   BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+69 00    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+    BLACK_SILHOUETTE
+6F 00    DemiDevimon
+70 00    Devimon
+71 00    BLACK_ORB
+Chicchimon
+Koromon
+Tsunomon
+Poyomon
+Tokomon
+Tanemon
+Pagumon
+Kapurimon
+Kuramon
+Puttimon
+Chibomon
+Dorimon
+Calumon
+Gigimon
+Gummymon
+Kokomon
+Tsumemon
+Minomon
+Wanyamon
+Budmon
+Botamon
+Sunmon
+88 00   Moonmon
+
+
+
+
+
+8E 00
+
+
+
+92 00   Monodramon
+Agumon
+Veemon
+Guilmon
+Dorumon
+Betamon
+Gabumon
+Patamon
+Biyomon
+Palmon
+Tentomon
+Gotsumon
+Otamamon
+Gomamon
+Tapirmon
+DemiDevimon
+ToyAgumon
+Hagurumon
+Salamon
+Wormmon
+Hawkmon
+Armadillomon
+Terriermon
+Lopmon
+Renamon
+Impmon
+Keramon
+Falcomon
+Penguinmon
+Goburimon
+Kumamon
+Kotemon
+Shamamon
+Snow Goblimon
+Syakomon
+SnowAgumon
+BlackAgumon
+Muchomon
+Crabmon
+Floramon
+Gizamon
+Lalamon
+Aruraumon
+ToyAgumon(Black)
+Tsukaimon
+PawnChessmon(Black)
+C0 00   Gaomon
+Dfalcomon
+Kudamon
+Kamemon
+Dracmon
+PawnChessmon(White)
+DotAgumon
+Kunemon
+Mushroomon
+Solarmon
+Candlemon
+Kokuwamon
+DoKunemon
+Coronamon
+CE 00    Lunamon
+CF 00    
+D0 00    
+D1 00    
+D2 00 
+D3 00 
+D4 00 
+D5 00 
+D6 00 
+D7 00 
+D8 00   Mekanorimon
+Greymon
+Tyrannomon
+Devimon
+Airdramon
+Seadramon
+Numemon
+Kabuterimon
+Garurumon
+Angemon
+Veggiemon
+Ogremon
+Bakemon
+Sukamon
+Kokatorimon
+Leomon
+Kuwagamon
+E9 00   Raremon
+EA 00
+EB 00   Gekomon
+EC 00   Gatomon
+Wizardmon
+Togemon
+Guardromon
+ExVeemon
+Stingmon
+Birdramon
+Ankylomon
+Gargomon
+Growlmon
+Kyubimon
+Kurisarimon
+Seasarmon
+Vilemon
+Aquilamon
+Roachmon
+Dinohumon
+Hookmon
+Grizzmon
+Dorugamon
+Reptiledramon
+Apemon
+Starmon
+BomberNanimon
+Kiwimon
+Unimon
+Sorcerymon
+DKTyrannomon
+Akatorimon
+PlatinumSukamon
+Ikkakumon
+Minotarumon
+Icemon
+DarkLizardmon
+Flarerizamon
+GeoGreymon
+Gaogamon
+Diatrymon
+Reppamon
+Sunflowmon
+Gawappamon
+Sangloupmon
+Peckmon
+Drimogemon
+NiseDrimogemon
+MoriShellmon
+Wendigomon
+Fugamon
+Tsuchidarumon
+Tortamon
+Ebidramon
+Octomon
+Gesomon
+Coelamon
+Shellmon
+Frigimon
+Geremon
+Hyogamon
+KaratsukiNumemon
+IceDevimon
+Dolphmon
+Saberdramon
+Woodmon
+Snimon
+Flymon
+Yanmamon
+Sand Yanmamon
+Red Vegiemon
+Weedmon
+Ninjamon
+Kogamon
+Omekamon
+Clockmon
+Thunderballmon
+Tankmon
+Nanimon
+Golemon
+Monochromon
+Mojyamon
+Jungle Mojyamon
+Deputymon
+Centarumon
+Devidramon
+Dokugumon
+Veedramon
+Musyamon
+KnightChessmon(White)
+KnightChessmon(Black)
+Firamon
+45 01   Lekismon
+46 01
+
+
+
+
+
+
+
+
+4F 01   Volcanomon
+50 01   MetalGreymon
+Monzaemon
+SkullGreymon
+MetalMamemon
+Andromon
+Etemon
+Megadramon
+Piximon
+Digitamamon
+Mammothmon
+Megakabuterimon(Blue)
+Okuwamon
+ShogunGekomon
+Angewomon
+Tylomon
+Scorpiomon
+MegaSeadramon
+Dragomon
+WarGarurumon(Black)
+WarGarurumon(Blue)
+Myotismon
+LadyDevimon
+Garudamon
+Blossomon
+Lillymon
+MegaKabuterimon(Red)
+Datamon
+Cyberdramon
+MagnaAngemon
+Paildramon
+Dinobeemon
+Antylamon
+Arukenimon
+Mummymon
+WarGrowlmon
+Rapidmon
+Taomon
+Parrotmon
+Infermon
+BlackRapidmon
+Pandamon
+Marine Devimon
+Karatenmon
+Kyukimon
+Sinduramon
+Pipismon
+DoruGreymon
+Divermon
+Kimeramon
+Triceramon
+Deramon
+Silphymon
+SuperStarmon
+BlackWarGrowlmon 
+Zudomon
+Whamon (Ultimate)
+Mamemon
+Toucanmon
+Aurumon
+Meteormon
+Gigadramon
+RiseGreymon
+MachGaogamon
+Yatakaramon
+Tyilinmon
+Lilamon
+Shadramon
+Matadormon
+Kabukimon
+Cherrymon
+Garbagemon
+Lucemon Chaos Mode
+MameTyramon
+Giromon
+Vademon
+MetalTyrannomon
+Tekkamon
+Big Mamemon
+EXTyrannomon
+Vermilimon
+Phantomon
+Vajramon
+AeroVeedramon
+Grapleomon
+Knightmon
+Brachiomon
+Allomon
+Lanksmon
+Shaujinmon
+Yatagaramon
+BishopChessmon
+RookChessmon
+Flaremon
+Crescemon
+Flamedramon
+Magnamon
+Prairiemon
+Kongoumon
+Seahomon
+Shurimon
+Kenkimon
+Ponchomon
+Argomon Ultimate
+Shakkoumon
+B8 01
+B9 01
+
+
+
+
+
+Lampmon
+C0 01   HerculesKabuterimon
+SaberLeomon
+MetalEtemon
+MarineAngemon
+GigaSeadramon
+Piedmon
+Creepymon
+Phoenixmon
+Puppetmon
+Rosemon
+WarGreymon
+MetalGarurumon
+MachineDramon
+VenomMyotismon
+Omnimon
+Imperialdramon Dragon Mode
+Imperialdramon Fighter Mode
+Imperialdramon Paladin Mode
+Ghoulmon
+Seraphimon
+HiAndromon
+Devitamamon
+Cherubimon (Good)
+Cherubimon (Evil)
+Gallantmon
+Gallantmon Crimson Mode
+Mega Gargomon
+Sakuyamon
+Diaboromon
+Neptunmon
+Pukumon
+Gryphonmon 
+Preciomon
+Armageddemon
+MaloMyotismon
+Imperialdramon Dragon Mode(Black)
+Boltmon
+PrinceMamemon
+Ophanimon
+Zanbamon
+Black SaintGargomon
+Jijimon
+Babamon
+Anubismon
+Parasimon
+Cannondramon
+SL Angemon
+Eaglemon
+Dorugoramon
+Beelzemon
+Bantyo Leomon
+Dark Dramon
+Apocalymon
+Ebemon
+Gulfmon 
+Goldramon
+ZeedMillenniummon
+Ghoulmon (Black)
+Kuzuhamon
+Chaos Gallantmon
+MetalSeadramon
+Valkyrimon
+Justimon
+Vikemon
+BlackWarGreymon
+Skull Mammothmon
+GrandisKuwagamon
+Pharaohmon
+Susanoomon
+Alphamon
+Magna Dramon
+Millenniummon  
+Moon=Millenniummon  
+Megidramon
+Sleipmon
+ShineGreymon
+MirageGaogamon
+JumboGamemon
+Ravemon
+QueenChessmon
+KingChessmon
+Chronomon Holy Mode
+Lilithmon
+Varodurumon
+Apollomon
+Dianamon
+Shine Greymon Burst Mode
+Shine Greymon Ruin Mode
+MirageGaogamon Burst Mode
+Ravemon Burst Mode
+Lotosmon
+DotShineGreymon
+DotMirageGaogamon
+Beelzemon Blast Mode
+Rosemon Burst Mode
+Argomon Mega
+Minervamon
+Duftmon
+22 02   Chaosmon
+23 02   Grimmon
+24 02   Grimmon
+25 02   Grimmon
+26 02   OphanimonC
+27 02   OphanimonC
+28 02   Ophanimon C
+29 02   CGallantmonC
+CGallantmonC
+2B 02   CGallantmonC
+2C 02   ChaosGrimmon
+ChaosGrimmon
+2E 02   ChaosGrimmon
+2F 02   ExoGrimmon
+30 02   ExoGrimmon
+31 02   ExoGrimmon
+32 02   ???? [VIRUS_SPRITE]
+33 02   WaruSeadrmn
+WaruSeadrmn
+35 02   WaruSeadrmn
+36 02   SkulBaluchimn
+SkulBaluchimn
+38 02   SkulBaluchimn
+39 02   Spinomon
+Spinomon
+Spinomon
+3C 02   Mercurimon 
+Mercurimon 
+Mercurimon 
+3F 02   Gaiomon
+Gaiomon
+Gaiomon
+42 02   GranDracmon
+GranDracmon
+44 02   GranDracmon
+45 02   Undecided
+46 02   Undecided
+47 02   Undecided
+Undecided
+Undecided
+Undecided
+Undecided
+Undecided
+Undecided
+Undecided
+Undecided
+Undecided
+Undecided
+Undecided
+Undecided
+Undecided
+Undecided
+56 02   Red DigiEgg
+BrownDigiEgg
+58 02   Blue DigiEgg
+Sky DigiEgg
+GreenDigiEgg
+Grey DigiEgg
+PurpleDigiEgg
+Pink DigiEgg
+FeverSpotEgg
+FangSpotEgg
+SeaSpotEgg
+CloudSpotEgg
+WoodsSpotEgg
+MechSpotEgg
+EvilSpot Egg
+HolySpot Egg
+DragoDigiEgg
+BeastDigiEgg
+WaterDigiEgg
+Bird DigiEgg
+InsectDigiEgg
+Mech DigiEgg
+Dark DigiEgg
+Holy DigiEgg
+Dragon Egg
+Nature Egg
+Deep Egg
+Wind Egg
+Jungle Egg
+Metal Egg
+NightmareEgg
+Busters Egg
+DB HalfEgg
+BI HalfEgg
+WA HalfEgg
+DM HalfEgg
+Gold DigiEgg
+SilverDigiEgg
+Helm Egg
+Rainbow Egg
+Chrono Egg
+Chaos Egg
+Pile Egg
+Royal Egg
+Baby Egg
+Hero Egg
+Angel Egg
+Savers Egg
+Aqua Egg
+Task Egg
+Machine Egg
+Demon Egg
+Kratsum Egg
+Oriental Egg
+Kaizer Egg
+Millennia Egg
+Heroine Egg
+Black Egg
+Golden Egg
+ChaosmonEgg
+Gunner Egg
+Diva's Egg
+Hidrago Egg
+95 02   Burst Egg
+96 02   [MACHINE_PURPLE_SPRITE]
+97 02   [MACHINE_PINK_SPRITE]
+98 02   [CRYSTAL_BLUE_SPRITE]
+99 02   [CRYSTAL_PINK_SPRITE]
+9A 02   [RED_PLANT_SPRITE]
+9B 02   [YELLOW_PLANT_SPRITE]
+9C 02   [COMPUTER_SPRITE]
+9D 02   [FLASHING_SCREEN_SPRITE]
+9E 02   [CITY_SHIELD_SPRITE]
+9F 02   [DIGIFARM_PC_INDICATOR_SPRITE]
+A0 02   [LADDER_1_SPRITE]
+A1 02   [LADDER_2_SPRITE]
+A2 02   [BLUE_BIGPC_SPRITE]
+A3 02   [PINK_BIGPC_SPRITE]
+A4 02   [GREEN_GLASS_SPRITE]
+A5 02   [PURPLE_GLASS_SPRITE]
+A6 02   [GREEN_STACK_SPRITE]
+A7 02   [ORANGE_STACK_SPRITE]
+A8 02   [PINK_STACK_SPRITE]
+A9 02   [RED_FAN_SPRITE]
+AA 02   [SMALL_FLAME_SPRITE]
+AB 02   [SEWER_PIPE_SPRITE]
+AC 02   [SEWAGE_1_SPRITE]
+AD 02   [SEWAGE_2_SPRITE]
+AE 02   [SEWAGE_3_SPRITE]
+AF 02   [SEWAGE_4_SPRITE]
+B0 02
+B1 02   [POOL_WATER_SPRITE]
+B2 02   [WHITE_POOL_SPRITE]
+B3 02   [YELLOW_POOL_SPRITE]
+B4 02   [FLASHING_COIN_SPRITE]
+B5 02
+B6 02   [WARP_PLATFORM_GREEN_SPRITE]
+B7 02   [WARP_ANIMATION]
+B8 02   [WARP_ANIMATION]
+B9 02   [WARP_ANIMATION]
+BA 02   [WARP_ANIMATION]
+BB 02   [WARP_ANIMATION]
+BC 02   [WARP_ANIMATION]
+BD 02   [WARP_ANIMATION]
+BE 02   [ATTACK_ANIMATION]
+BF 02   [ATTACK_ANIMATION]
+C0 02   [ATTACK_ANIMATION]
+C1 02   [ATTACK_ANIMATION]
+C2 02   [WARP_ANIMATION]
+C3 02   [SPARKLING_LIGHT_ANIMATION]
+
+
+D2 02   [WARP PLATFORMS BEGIN FROM THIS ID]
+
+D9 02   [DARK_PLATFORM_WARP]
+DA 02   [SUNSHINE CITY PILLAR]

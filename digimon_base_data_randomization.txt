@@ -1,0 +1,120 @@
+# Digimon Base Data Randomization
+
+
+for now we'll keep the following attributes intact:
+
+0x00    - (2 bytes) Digimon ID
+0x02    - (1 byte) [??] (default level?)
+0x12    - (2 bytes) [?? ??] (unknown info)
+0x14    - (2 bytes) Aptitude Stat
+0x26    - (2 bytes) [?? ??] (unknown info)
+0x38    - (2 bytes) [00 ??] (unknown info)
+0x3A    - (2 bytes) [00 01] (unknown info)
+0x3D    - (1 byte)  [00] (unknown info)
+0x3E    - (2 bytes) [00 00] (unknown info)
+
+
+
+Species/Elemental Resistances randomization (equivalent to pokémon's types):
+
+0x03    - (1 byte) Species (holy/dark/beast/etc)
+0x16    - (2 bytes) Light Resistance
+0x18    - (2 bytes) Dark Resistance
+0x1A    - (2 bytes) Fire Resistance
+0x1C    - (2 bytes) Earth Resistance
+0x1E    - (2 bytes) Wind Resistance
+0x20    - (2 bytes) Steel Resistance
+0x22    - (2 bytes) Water Resistance
+0x24    - (2 bytes) Thunder Resistance
+
+- each species has a main resistance:
+Holy            Light
+Dark            Dark
+Dragon          Fire
+Beast           Earth
+Bird            Wind
+Machine         Steel
+Aquan           Water
+InsectPlant     Thunder
+
+
+- each species typically has a main weakness (not necessarily the case, LucemonCM is a Dark digimon but has high resistance to both light and dark):
+Holy            Dark
+Dark            Light
+Dragon          Earth
+Beast           Fire
+Bird            Thunder
+Machine         Water
+Aquan           Steel
+InsectPlant     Wind
+
+
+- randomize species
+    - visual change; if resistances are not randomized/shuffled, this keeps original resistances
+    - this influences the randomization of digivolutions, moves, etc if options such as "similar species" are selected
+
+- randomize resistance values
+    - shuffle values -> keeps the original values but swaps them between elements
+    - fully randomize values -> given the total resistance, generates new values for each element
+    - keep species-resistances coherence -> checkbox; ensures that the main resistance and main weakness for each digimon is coherent with their species
+
+
+
+
+
+
+
+
+0x04    - (4 bytes?) HP Stat
+0x08    - (2 bytes) MP Stat
+0x0A    - (2 bytes) Atk Stat
+0x0C    - (2 bytes) Def Stat
+0x0E    - (2 bytes) Spirit Stat
+0x10    - (2 bytes) Speed Stat
+
+- shuffle base stats -> shuffles base stats while keeping the original values. This does not randomize HP, MP or Aptitude.
+- randomize base stats (sanity) -> randomizes base stats given the digimon's base stat total, but ensures that HP and MP are always higher (or equal) to the digimon's highest stat (between ATK, DEF, SPIRIT, SPEED). This does not randomize Aptitude.
+    - Before normalization, this means that HP and MP each have between 20% and 30% of the total base stat share, while ATK/DEF/SPIRIT/SPEED each have between 10% and 20% of the total base stat share.
+- randomize base stats (completely) -> completely randomizes base stats given the digimon's base stat total. Assumes a minimum of 40 on HP and MP, and 20 on ATK, DEF, SPIRIT and SPEED. This does not randomize Aptitude.
+
+- bias on digimon type (checkbox) -> forces the Digimon's highest stat to match its Type (Attacker digimon will have higher attack). HP/MP will typically still be higher than ATK, DEF, SPIRIT and SPEED.
+
+
+0x2D    - (1 byte) Type (Balance/Attacker/Tank/Technical/etc)
+- randomize Digimon's Type. This affects stat growths (e.g. Attacker digimon have greater ATK growths)
+
+
+
+
+
+
+0x28    - (1 byte) Trait 1
+0x29    - (1 byte) Trait 2
+0x2A    - (1 byte) Trait 3
+0x2B    - (1 byte) Trait 4
+0x2C    - (1 byte) Support Trait
+
+- get trait-to-stage lists (traits for in-training, traits for rookie, etc)
+
+- randomize (stage sanity) -> randomizes while keeping traits coherent w each stage (in-training digimon will have in-training traits, etc)
+- randomize completely
+- ensure all digimon have 4 traits + support trait regardless of stage
+
+
+
+
+0x2E    - (2 bytes) Signature Move
+0x30    - (2 bytes) 1st Move
+0x32    - (2 bytes) 2nd Move
+0x34    - (2 bytes) 3rd Move
+0x36    - (2 bytes) 4th Move
+
+- randomize
+    - similar level -> this will **force** learned moves to be within 5(?) levels of the replaced move
+    - species bias (example: dragon digimon will tend to have fire moves)
+- randomize completely
+
+
+
+
+0x3C    - (1 byte)  Exp curve, defaults to 0 for all digimon but can be 1 or 2 logically

@@ -1,0 +1,163 @@
+FARM BGM INFO
+
+ROM Base address [DAWN]: 00130EA0
+ROM Base address [DUSK]: 00131060
+
+9 farm bgm ids, each has 8 bytes:
+
+
+ID      BGM Theme           Hex Array
+-----------------------------------------------
+00      No Theme            00 00 00 00 00 00 00 00 
+01      Angel Theme         1E E2 00 00 00 F6 0A 00 
+02      Devil Theme         E2 1E 00 00 00 0A F6 00
+03      Dragon Theme        0A F6 1E E2 00 00 00 00 
+04      Beast Theme         F6 0A E2 1E 00 00 00 00 
+05      Bird Theme          00 00 0A F6 1E 00 00 E2 
+06      Mech Theme          00 00 00 00 F6 1E E2 0A 
+07      Sea Theme           00 00 00 00 0A E2 1E F6 
+08      Forest Theme        00 00 F6 0A E2 00 00 1E
+
+
+
+values are straightforward to derive:
+0A -> +10%
+1E -> +30%
+F6 -> -10%
+E2 -> -30%
+
+
+each byte should represent 1 digimon species, and should follow the order:
+Holy    Dark    Dragon    Beast    Bird    Machine     Aquan   InsectPlant
+
+
+
+according to gamefaqs:
+
+  Angel Theme     3000bit    Holy+30%, Dark -30%, Machine -10%, Aquan+10%
+  Devil Theme     3000bit    Holy -30%, Dark+30%, Machine+10%, Aquan -10%
+  DragonTheme     3000bit    Holy+10%, Dark -10%, Dragon+30%, Beast -30%
+  Beast Theme     3000bit    Holy -10%, Dark+10%, Dragon -30%, Beast+30%
+  Bird Theme      3000bit    Dragon+10%, Beast -10%, Bird+30%, Insect -30%
+  Mech Theme      3000bit    Bird -10%, Machine+30%, Aquan -30%, Insect+10%
+  Sea Theme       2400bit    Bird+10%, Machine -30%, Aquan+30%, Insect -10%
+  ForestTheme     2400bit    Dragon -10%, Beast+10%, Bird -30%, Insect+30%
+
+gamefaqs order matches the hex array info, funny (it's probably the same order as the shop?)
+
+
+
+
+
+FARM TERRAIN INFO
+
+
+ROM Base address [DAWN]: 00130F34
+ROM Base address [DUSK]: 001310F4
+
+each terrain occupies (?) 0x5C bytes (or at least there's a skip of 0x5C between each terrain)
+17 total terrains (default terrain + 16 buyable)
+
+total byterange should be: 0x5C * 17 = 92 * 17 = 1564
+
+1564 = 61C
+
+thus, terrains should be between [00130F34, 00131550] (DAWN), and [001310F4, 00131710] (DUSK)
+
+- note: this cannot be accurate, address 00131508 for DAWN already points to other data; that said, let's keep rolling w/ this and we'll figure out why it doesn't match eventually
+
+
+splitting the data into chunks of 0x5C length:
+                                                A7 01 35 00 04 00 98 00 8C 00 38 00 48 00 98 00 28 00 C8 00 54 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 90 00 78 00 68 00 54 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 78 00 94 00
+0A 00 0A 00 0A 00 0A 00 0A 00 0A 00 0A 00 0A 00 A8 01 36 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+64 00 00 00 28 00 00 00 3C 00 00 00 14 00 00 00 A9 01 37 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+3C 00 00 00 64 00 00 00 14 00 00 00 28 00 00 00 AA 01 38 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+14 00 00 00 3C 00 00 00 28 00 00 00 64 00 00 00 AB 01 39 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+28 00 00 00 14 00 00 00 64 00 00 00 3C 00 00 00 AC 01 3A 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+00 00 28 00 00 00 14 00 00 00 3C 00 00 00 64 00 AD 01 3B 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+00 00 14 00 00 00 3C 00 00 00 64 00 00 00 28 00 AE 01 3C 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+00 00 3C 00 00 00 64 00 00 00 28 00 00 00 14 00 AF 01 3D 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+00 00 64 00 00 00 28 00 00 00 14 00 00 00 3C 00 B0 01 3E 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+A0 00 00 00 28 00 00 00 A0 00 00 00 28 00 00 00 B1 01 3F 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+28 00 00 00 28 00 00 00 A0 00 00 00 A0 00 00 00 B2 01 40 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+28 00 00 00 A0 00 00 00 28 00 00 00 A0 00 00 00 B3 01 41 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+A0 00 00 00 A0 00 00 00 28 00 00 00 28 00 00 00 B4 01 42 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+00 00 A0 00 00 00 28 00 00 00 28 00 00 00 A0 00 B5 01 43 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+00 00 28 00 00 00 28 00 00 00 A0 00 00 00 A0 00 B6 01 44 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+00 00 28 00 00 00 A0 00 00 00 A0 00 00 00 28 00 B7 01 45 00 08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 
+00 00 A0 00 00 00 A0 00 00 00 28 00 00 00 28 00 
+                                                08 10 18 20 2F 64 61 74 2F 65 63 2F 65 6E 63 74 62 6C 2E 62 69 6E 00 00 65 25 30 33 64 2E 62 69 6E 00 00 00 2F 64 61 74 2F 65 63 2F 00 00 00 00 69 25 30 33 64 2E 62 69 6E 00 00 00 2F 64 61 74 2F 65 63 2F 00 00 00 00 00 00 25 01
+
+- added the prepending bytes from the base address
+- each terrain seems to have an ID (starting at A7 01), then a secondary id (?) (starting at 35 00), then a hex array of 76 bytes
+    - for all terrains except the base terrain, the hex array is `08 00 E0 00 E0 00 F0 00 28 01 54 01 D8 00 88 00 10 01 30 01 48 01 A0 00 80 00 E0 00 9C 00 50 01 88 00 08 00 A0 00 00 01 20 01 20 01 90 01 F8 00 B0 00 48 01 70 01 48 01 A0 00 70 00 10 01 98 00 80 01 60 00 08 01 34 01 `
+- the following 16 bytes are the terrain's flat exp, with 2 bytes for each species exp
+
+- the main IDs seem to match up w/ the item IDs:
+[0x00 to 0x55 are farm goods]
+[0x56 to 0x8E are consumables]
+[0x8F to 0x120 are equipment]
+[0x121 to 0x199 are key items]
+[0x1A7 to 0x1B7 are farm terrains]
+
+ignoring the remaining hex string for now:
+
+
+ID          Terrain Name        Digimon Limit       Exp Hex Array
+----------------------------------------------------------
+A7 01       None                04 00               0A 00   0A 00   0A 00   0A 00   0A 00   0A 00   0A 00   0A 00 
+A8 01       Marble              08 00               64 00   00 00   28 00   00 00   3C 00   00 00   14 00   00 00 
+A9 01       Volcanic            08 00               3C 00   00 00   64 00   00 00   14 00   00 00   28 00   00 00 
+AA 01       Coral               08 00               14 00   00 00   3C 00   00 00   28 00   00 00   64 00   00 00 
+AB 01       Grssland            08 00               28 00   00 00   14 00   00 00   64 00   00 00   3C 00   00 00 
+AC 01       Tropical            08 00               00 00   28 00   00 00   14 00   00 00   3C 00   00 00   64 00 
+AD 01       Machine             08 00               00 00   14 00   00 00   3C 00   00 00   64 00   00 00   28 00 
+AE 01       Desert              08 00               00 00   3C 00   00 00   64 00   00 00   28 00   00 00   14 00 
+AF 01       Darkness            08 00               00 00   64 00   00 00   28 00   00 00   14 00   00 00   3C 00 
+B0 01       GlsCastl            08 00               A0 00   00 00   28 00   00 00   A0 00   00 00   28 00   00 00 
+B1 01       GlsCrl              08 00               28 00   00 00   28 00   00 00   A0 00   00 00   A0 00   00 00 
+B2 01       MgmaCrl             08 00               28 00   00 00   A0 00   00 00   28 00   00 00   A0 00   00 00 
+B3 01       MgmaCastl           08 00               A0 00   00 00   A0 00   00 00   28 00   00 00   28 00   00 00 
+B4 01       NiteJngl            08 00               00 00   A0 00   00 00   28 00   00 00   28 00   00 00   A0 00 
+B5 01       JnglPnel            08 00               00 00   28 00   00 00   28 00   00 00   A0 00   00 00   A0 00 
+B6 01       DsrtPnel            08 00               00 00   28 00   00 00   A0 00   00 00   A0 00   00 00   28 00 
+B7 01       NiteDsrt            08 00               00 00   A0 00   00 00   A0 00   00 00   28 00   00 00   28 00 
+
+
+according to gamefaqs:
+
+
+  Marble          4000bit    Holy+100, Dragon+40, Bird+60, Aquan+20
+  Volcanic        4000bit    Holy+60, Dragon+100, Bird+20, Aquan+40
+  Coral           3200bit    Holy+20, Dragon+60, Bird+40, Aquan+100
+  Grssland        4000bit    Holy+40, Dragon+20, Bird+100, Aquan+60
+  Tropical        3200bit    Dark+40, Beast+20, Machine+60, InsectPlant+100
+  Machine         4000bit    Dark+20, Beast+60, Machine+100, InsectPlant+40
+  Desert          4000bit    Dark+60, Beast+100, Machine+40, InsectPlant+20
+  Darkness        4000bit    Dark+100, Beast+40, Machine+20, InsectPlant+60
+  GlsCastl        7000bit    Holy+160, Dragon+40, Bird+160, Aquan+40
+  GlsCrl          6300bit    Holy+40, Dragon+40, Bird+160, Aquan+160
+  MgmaCrl         6300bit    Holy+40, Dragon+160, Bird+40, Aquan+160
+  MgmaCastl       7000bit    Holy+160, Dragon+160, Bird+40, Aquan+40
+  NiteJngl        6300bit    Dark+160, Beast+40, Machine+40, InsectPlant+160
+  JnglPnel        6300bit    Dark+40, Beast+40, Machine+160, InsectPlant+160
+  DsrtPnel        7000bit    Dark+40, Beast+160, Machine+160, InsectPlant+40
+  NiteDsrt        7000bit    Dark+160, Beast+160, Machine+40, InsectPlant+40
+
+
+this also matches the info we've got so far
+
+
+
+Farm memory data:
+00131504 (DAWN)
+001316C4 (DUSK)
+
+base is set as 08 10 18 20  (8, 16, 24, 32)
+
+
+there's a check for MAX size: changed to 16, 32, 64, 96 and it blocks me at 32
+- found manual check at runtime memory 22843F4  (DAWN rom memory address: 259214)
+- changing the manual check from 20 to 60 (32 to 96) enables memory expansion; MAX string does not disappear
+
+- in the farm, expanded memory lets you leverage memory above 32; if farm goods limit is reached (8 goods in the farm), menu still allows you to choose farm goods to put and prompts you, but does not put them or overwrite anything

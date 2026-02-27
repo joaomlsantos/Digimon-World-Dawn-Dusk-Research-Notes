@@ -1,0 +1,109 @@
+Address range: 000F34A4 to 000F3918
+
+
+Digiar150S          56 00 0A 00 14 00 00 00 F9 01 01 00 96 00 00 00 00 00 00 44 
+Digiar150D          57 00 0A 00 28 00 00 00 FA 01 01 00 96 00 00 00 00 00 00 46 
+Digiar150T          58 00 0A 00 46 00 00 00 FB 01 01 00 96 00 00 00 00 00 00 4E 
+Digiar300S          59 00 0A 00 3C 00 00 00 F9 01 01 00 2C 01 00 00 00 00 00 44 
+Digiar300D          5A 00 0A 00 5A 00 00 00 FA 01 01 00 2C 01 00 00 00 00 00 46 
+Digiar300T          5B 00 0A 00 82 00 00 00 FB 01 01 00 2C 01 00 00 00 00 00 4E 
+Digiar600S          5C 00 0A 00 5A 00 00 00 F9 01 01 00 58 02 00 00 00 00 00 44 
+Digiar600D          5D 00 0A 00 A0 00 00 00 FA 01 01 00 58 02 00 00 00 00 00 46 
+Digiar600T          5E 00 0A 00 D2 00 00 00 FB 01 01 00 58 02 00 00 00 00 00 4E 
+Full DigiarS        5F 00 0A 00 DC 00 00 00 F9 01 01 01 64 00 00 00 00 00 00 44 
+Full DigiarD        60 00 0A 00 B8 01 00 00 FA 01 01 01 64 00 00 00 00 00 00 46 
+Full DigiarT        61 00 0A 00 BC 02 00 00 FB 01 01 01 64 00 00 00 00 00 00 4E 
+Digimin80S          62 00 0A 00 0C 00 00 00 FC 01 02 00 50 00 00 00 00 00 00 44 
+Digimin80D          63 00 0A 00 1A 00 00 00 FD 01 02 00 50 00 00 00 00 00 00 46 
+Digimin80T          64 00 0A 00 28 00 00 00 FE 01 02 00 50 00 00 00 00 00 00 4E 
+Digimin200S         65 00 0A 00 26 00 00 00 FC 01 02 00 C8 00 00 00 00 00 00 44 
+Digimin200D         66 00 0A 00 4C 00 00 00 FD 01 02 00 C8 00 00 00 00 00 00 46 
+Digimin200T         67 00 0A 00 6E 00 00 00 FE 01 02 00 C8 00 00 00 00 00 00 4E 
+Digimin400S         68 00 0A 00 48 00 00 00 FC 01 02 00 90 01 00 00 00 00 00 44 
+Digimin400D         69 00 0A 00 7E 00 00 00 FD 01 02 00 90 01 00 00 00 00 00 46 
+Digimin400T         6A 00 0A 00 B4 00 00 00 FE 01 02 00 90 01 00 00 00 00 00 4E 
+Full DigiminS       6B 00 0A 00 AA 00 00 00 FC 01 02 01 64 00 00 00 00 00 00 44 
+Full DigiminD       6C 00 0A 00 54 01 00 00 FD 01 02 01 64 00 00 00 00 00 00 46 
+Full DigiminT       6D 00 0A 00 26 02 00 00 FE 01 02 01 64 00 00 00 00 00 00 4E 
+AntiBrainS          6E 00 0A 00 0C 00 02 00 FF 01 03 00 00 00 00 00 00 00 00 44 
+AntiBrainD          6F 00 0A 00 20 00 02 00 00 02 03 00 00 00 00 00 00 00 00 46 
+AntiBrainT          70 00 0A 00 34 00 02 00 01 02 03 00 00 00 00 00 00 00 00 4E 
+DigiReviverS        71 00 0A 00 82 00 02 00 02 02 04 01 3C 00 00 00 00 00 00 44 
+DigiReviverD        72 00 0A 00 FA 00 02 00 03 02 04 01 3C 00 00 00 00 00 00 46 
+DigiReviverT        73 00 0A 00 7C 01 02 00 04 02 04 01 3C 00 00 00 00 00 00 4E 
+AntiNumbS           74 00 0A 00 0C 00 02 00 FF 01 05 00 00 00 00 00 00 00 00 44 
+AntiNumbD           75 00 0A 00 20 00 02 00 00 02 05 00 00 00 00 00 00 00 00 46 
+AntiNumbT           76 00 0A 00 34 00 02 00 01 02 05 00 00 00 00 00 00 00 00 4E 
+AntiPoisonS         77 00 0A 00 0C 00 02 00 FF 01 06 00 00 00 00 00 00 00 00 44 
+AntiPoisonD         78 00 0A 00 20 00 02 00 00 02 06 00 00 00 00 00 00 00 00 46 
+AntiPoisonT         79 00 0A 00 34 00 02 00 01 02 06 00 00 00 00 00 00 00 00 4E 
+AntiSleepS          7A 00 0A 00 0C 00 02 00 FF 01 07 00 00 00 00 00 00 00 00 44 
+AntiSleepD          7B 00 0A 00 20 00 02 00 00 02 07 00 00 00 00 00 00 00 00 46 
+AntiSleepT          7C 00 0A 00 34 00 02 00 01 02 07 00 00 00 00 00 00 00 00 4E 
+MultiRecovrS        7D 00 0A 00 FA 00 02 00 FF 01 08 00 00 00 00 00 00 00 00 44 
+MultiRecovrD        7E 00 0A 00 58 02 02 00 00 02 08 00 00 00 00 00 00 00 00 46 
+MultiRecovrT        7F 00 0A 00 E8 03 02 00 01 02 08 00 00 00 00 00 00 00 00 4E 
+Full RepairS        80 00 0A 00 F4 01 00 00 02 02 09 01 64 00 00 00 00 00 00 44 
+Full RepairD        81 00 0A 00 4C 04 00 00 03 02 09 01 64 00 00 00 00 00 00 46 
+Full RepairT        82 00 0A 00 40 06 00 00 04 02 09 01 64 00 00 00 00 00 00 4E 
+DigiEgg Shell       83 00 0A 00 F4 01 01 00 F9 01 0E 00 00 00 00 00 00 00 01 00 
+GateDisk            84 00 0A 00 C8 00 01 00 F9 01 0C 00 00 00 00 00 00 00 00 40 
+                    85 00 0A 00 E8 03 01 00 F9 01 00 00 00 00 00 00 00 00 00 04 
+                    86 00 0A 00 E8 03 01 00 F9 01 00 00 00 00 00 00 00 00 00 04 
+                    87 00 0A 00 E8 03 01 00 F9 01 00 00 00 00 00 00 00 00 00 04 
+                    88 00 0A 00 E8 03 01 00 F9 01 00 00 00 00 00 00 00 00 00 04 
+                    89 00 0A 00 E8 03 01 00 F9 01 00 00 00 00 00 00 00 00 00 04 
+                    8A 00 0A 00 E8 03 01 00 F9 01 00 00 00 00 00 00 00 00 00 04 
+                    8B 00 0A 00 E8 03 01 00 F9 01 00 00 00 00 00 00 00 00 00 04 
+                    8C 00 0A 00 E8 03 01 00 F9 01 00 00 00 00 00 00 00 00 00 04 
+                    8D 00 0A 00 E8 03 01 00 F9 01 00 00 00 00 00 00 00 00 00 04 
+                    8E 00 0A 00 E8 03 01 00 F9 01 00 00 00 00 00 00 00 00 00 04
+
+
+Digiar150S
+Digiar150D
+Digiar150T
+Digiar300S
+Digiar300D
+Digiar300T
+Digiar600S
+Digiar600D
+Digiar600T
+Full DigiarS
+Full DigiarD
+Full DigiarT
+Digimin80S
+Digimin80D
+Digimin80T
+Digimin200S
+Digimin200D
+Digimin200T
+Digimin400S
+Digimin400D
+Digimin400T
+Full DigiminS
+Full DigiminD
+Full DigiminT
+AntiBrainS
+AntiBrainD
+AntiBrainT
+DigiReviverS
+DigiReviverD
+DigiReviverT
+AntiNumbS
+AntiNumbD
+AntiNumbT
+AntiPoisonS
+AntiPoisonD
+AntiPoisonT
+AntiSleepS
+AntiSleepD
+AntiSleepT
+MultiRecovrS
+MultiRecovrD
+MultiRecovrT
+Full RepairS
+Full RepairD
+Full RepairT
+DigiEgg Shell
+GateDisk

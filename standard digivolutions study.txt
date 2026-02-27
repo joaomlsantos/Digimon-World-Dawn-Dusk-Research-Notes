@@ -1,0 +1,130 @@
+where does the data begin/end for this?
+- pattern seems to begin at 0326CC00, actual data is seem first in 0326D420 (Kokomon)
+- 0327C730 has the data for Gummymon and seems to be the last recorded address
+
+
+
+
+20 00 00 00 90 00 00 00 00 01 00 00 70 01 00 00
+E0 01 00 00 50 02 00 00 C0 02 00 00 30 03 00 00
+
+- Header indica quantos bytes tem de passar à frente para chegar à entry q importa
+
+- para o caso do sukamon p.ex., q tem os dados no offset 03270A50, e q é a 6a entry da sua "page", o pointer provavelmente está a apontar para o offset 03270814, q corresponde a [50 02] quando lidos os primeiros 2 bytes (é possivel q ele leia 4 bytes e nao 2, mas nao importa aqui); skippa 592 bytes (250 em hexadecimal) e chega às digivolutions do sukamon
+
+
+
+ 20      32
+ 90     144
+100     256
+170     368
+1E0     480
+250     592
+2C0     704
+330     816
+
+- difference of 112 between each reported byte
+- each digivolutions segment has 112 bytes (16 from the header + 96 from the conditions for each part of the header [24 + 24 + 24 + 24])
+- the pattern is [generic header][8x digivolutions segments][6 lines of FFFFFFFF(...)], repeat
+
+
+
+
+
+
+
+
+- if the digimon was already created before the changes to the evolution line were done, then it will show the previous state of the evolution line instead of the modified evolution lines (is the data of the evolution lines copied to the specific party digimon on the creation action?)
+- if we do the changes to the evolution lines and then digiconvert the altered digimon, it will show the updated evolution lines and work as intended
+- to-do: investigate this issue further, the sukamon -> cherrymon scenario was kinda whack
+
+
+
+
+puttomon tailmon null null
+4a 00 00 00 bc 00 00 00 ff ff ff ff ff ff ff ff
+01 00 00 00 03 00 00 00 16 00 00 00 4A 00 00 00 
+00 00 00 00 00 00 00 00
+lvl 3
+befriended digimon id 4a (puttomon)
+
+
+puttomon reppamon starmon null
+4a 00 00 00 e2 00 00 00 d2 00 00 00 ff ff ff ff
+01 00 00 00 03 00 00 00 16 00 00 00 4A 00 00 00 
+00 00 00 00 00 00 00 00
+
+lvl 3
+befriended digimon id 4a (puttomon)
+
+puttomon knightchessmonw null null
+4a 00 00 00 12 01 00 00 ff ff ff ff ff ff ff ff
+01 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00
+lvl 3
+
+
+
+AA 00 00 00 BF 01 00 00 FF FF FF FF FF FF FF FF
+01 00 00 00 15 00 00 00 02 00 00 00 54 01 00 00 
+00 00 00 00 00 00 00 00 01 00 00 00 2F 00 00 00 
+0B 00 00 00 FF 00 00 00 07 00 00 00 D4 30 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+
+[AA 00 00 00] -> tyrannomon id
+[BF 01 00 00] -> cannondramon id
+[FF FF FF FF FF FF FF FF]
+[01 00 00 00 15 00 00 00] -> level 21
+[02 00 00 00 54 01 00 00] -> dragon exp 340
+[00 00 00 00 00 00 00 00]
+[01 00 00 00 2F 00 00 00] -> level 47
+[0B 00 00 00 FF 00 00 00] -> attack stat 255
+[07 00 00 00 D4 30 00 00] -> 12500 machine exp
+[00 00 00 00 00 00 00 00]
+[00 00 00 00 00 00 00 00]
+[00 00 00 00 00 00 00 00]
+[00 00 00 00 00 00 00 00]
+[00 00 00 00 00 00 00 00]
+[00 00 00 00 00 00 00 00]
+
+
+01 00 00 00 23 00 00 00 0b 00 00 00 aa 00 00 00
+
+
+
+4D 00 00 00 
+0A 01 00 00
+EA 00 00 00 
+03 01 00 00 
+01 00 00 00 10 00 00 00 
+0D 00 00 00 4E 00 00 00 
+07 00 00 00 DD 01 00 00 
+
+01 00 00 00 12 00 00 00 
+05 00 00 00 D0 01 00 00 
+12 00 00 00 3F 00 00 00 
+
+01 00 00 00 13 00 00 00 
+0F 00 00 00 21 00 00 00 
+00 00 00 00 00 00 00 00 
+
+01 00 00 00 18 00 00 00 
+12 00 00 00 45 00 00 00 
+00 00 00 00 00 00 00 00
+
+
+
+puttimon -> coronamon experiment
+
+
+(puttimon evos address)
+0326F9E0 (coronamon evos address)
+
+
+original value for puttimon evos address (0327c500):
+ff ff ff ff 73 00 00 00 91 00 00 00 94 00 00 00
+
+altered value:
+FF FF FF FF 9c 00 00 00 ff ff ff ff ff ff ff ff

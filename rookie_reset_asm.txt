@@ -1,0 +1,108 @@
+// The following function is called by FUN_000327b4, which controls the digimon reset as a whole; this one writes the target digimon's base rookie information
+
+
+void FUN_00034d58(undefined4 param_1,int param_2)       // param1 is the rookie digimon id, param2 is the current party digimon's slot address
+
+{
+  undefined uVar1;
+  undefined uVar2;
+  int iVar3;
+  undefined *puVar4;
+  undefined4 uVar5;
+  int iVar6;
+  int iVar7;
+  undefined *puVar8;
+  
+  iVar3 = FUN_00036bb8();       // this retrieves the address for the rookie digimon's base information (receives param_1 as argument, even though it didn't recognize that)
+  puVar4 = (undefined *)FUN_00041734((int)(short)param_1);
+  *(undefined4 *)(param_2 + 4) = param_1;       // write the rookie digimon's id into the party slot memory (change the previous digimon into its rookie version id)
+  puVar8 = (undefined *)(param_2 + 8);          // this line + the while loop segment seem to do operations with the digimon's name string, but it doesn't change ingame
+  iVar7 = 8;
+  do {
+    uVar2 = *puVar4;
+    uVar1 = puVar4[1];
+    puVar4 = puVar4 + 2;
+    iVar7 = iVar7 + -1;
+    *puVar8 = uVar2;
+    puVar8[1] = uVar1;
+    puVar8 = puVar8 + 2;
+  } while (iVar7 != 0);
+  *(undefined2 *)(param_2 + 0x18) = 0xffff;     // write the FF FF end-of-sequence after the digimon's string
+  *(undefined *)(param_2 + 0x1a) = *(undefined *)(iVar3 + 3);       // write the rookie digimon's species
+  *(undefined *)(param_2 + 0x1b) = *(undefined *)(iVar3 + 0x3c);    // this seems to always be 00, but i might be mistaken; need to look into all of digimon's base stats
+  *(undefined *)(param_2 + 0x1c) = *(undefined *)(iVar3 + 0x2d);    // write the rookie digimon's type
+  uVar2 = FUN_0003492c(*(undefined *)(iVar3 + 0x27));           // this does SOMETHING with one of the unknown info bytes
+  *(undefined *)(param_2 + 0x1d) = uVar2;                       // 0x1d is the digimon's personality; the info in 0x27 might determine if the personality changes or not
+  uVar2 = FUN_00034728(param_1);               // given a digimon's id, return its corresponding stage (possible values are [0,1,2,3,4] corresponding to each stage)
+  *(undefined *)(param_2 + 0x1e) = uVar2;       // write digimon's stage
+  iVar7 = 0;
+  *(ushort *)(param_2 + 0x22) = (ushort)*(byte *)(iVar3 + 0x28);    // write digimon's trait 1
+  *(ushort *)(param_2 + 0x24) = (ushort)*(byte *)(iVar3 + 0x29);    // write digimon's trait 2
+  *(ushort *)(param_2 + 0x26) = (ushort)*(byte *)(iVar3 + 0x2a);    // write digimon's trait 3
+  *(ushort *)(param_2 + 0x28) = (ushort)*(byte *)(iVar3 + 0x2b);    // write digimon's trait 4
+  do {
+    iVar6 = param_2 + iVar7 * 2;
+    iVar7 = iVar7 + 1;
+    if (*(short *)(iVar6 + 0x22) == 0xff) {
+      *(undefined2 *)(iVar6 + 0x22) = 0xffff;
+    }
+  } while (iVar7 < 4);  // this loop writes FF FF for the traits that are initially written as FF (since otherwise it'd be FF 00)
+  *(undefined4 *)(param_2 + 0x2c) = param_1;        // write digimon id again
+  *(undefined4 *)(param_2 + 0x30) = 0xffffffff;
+  *(undefined4 *)(param_2 + 0x34) = 0xffffffff;
+  *(undefined4 *)(param_2 + 0x38) = 0xffffffff;
+  *(undefined2 *)(param_2 + 0x54) = *(undefined2 *)(iVar3 + 0x30);  // write move 1
+  *(undefined2 *)(param_2 + 0x56) = *(undefined2 *)(iVar3 + 0x32);  // write move 2
+  *(undefined2 *)(param_2 + 0x58) = *(undefined2 *)(iVar3 + 0x34);  // write move 3
+  *(undefined2 *)(param_2 + 0x5a) = *(undefined2 *)(iVar3 + 0x36);  // write move 4
+  *(undefined2 *)(param_2 + 0x5c) = 0xffff;
+  *(undefined2 *)(param_2 + 0x5e) = 0xffff;
+  *(undefined2 *)(param_2 + 0x60) = 0xffff;
+  *(undefined2 *)(param_2 + 0x62) = 0xffff;
+  *(undefined2 *)(param_2 + 100) = 0xffff;
+  *(undefined2 *)(param_2 + 0x66) = 0xffff;
+  *(undefined2 *)(param_2 + 0x68) = 0xffff;
+  *(undefined2 *)(param_2 + 0x6a) = 0xffff;
+  *(undefined2 *)(param_2 + 0x6c) = 0xffff;
+  *(undefined2 *)(param_2 + 0x6e) = 0xffff;
+  *(undefined2 *)(param_2 + 0x108) = *(undefined2 *)(iVar3 + 0x16);  // write Light Resistance
+  *(undefined2 *)(param_2 + 0x10a) = *(undefined2 *)(iVar3 + 0x18);  // write Dark Resistance
+  *(undefined2 *)(param_2 + 0x10c) = *(undefined2 *)(iVar3 + 0x1a);  // write Fire Resistance
+  *(undefined2 *)(param_2 + 0x10e) = *(undefined2 *)(iVar3 + 0x1c);  // write Earth Resistance
+  *(undefined2 *)(param_2 + 0x110) = *(undefined2 *)(iVar3 + 0x1e);  // write Wind Resistance
+  *(undefined2 *)(param_2 + 0x112) = *(undefined2 *)(iVar3 + 0x20);  // write Steel Resistance
+  *(undefined2 *)(param_2 + 0x114) = *(undefined2 *)(iVar3 + 0x22);  // write Water Resistance
+  *(undefined2 *)(param_2 + 0x116) = *(undefined2 *)(iVar3 + 0x24);  // write Thunder Resistance
+  *(undefined4 *)(param_2 + 0x3c) = *(undefined4 *)(iVar3 + 4);     // write hp
+  *(undefined4 *)(param_2 + 0x40) = *(undefined4 *)(iVar3 + 4);     // write hp
+  *(undefined2 *)(param_2 + 0x44) = *(undefined2 *)(iVar3 + 8);     // write mp
+  *(undefined2 *)(param_2 + 0x46) = *(undefined2 *)(iVar3 + 8);     // write mp
+  *(undefined2 *)(param_2 + 0x48) = *(undefined2 *)(iVar3 + 10);    // write atk
+  *(undefined2 *)(param_2 + 0x4a) = *(undefined2 *)(iVar3 + 0xc);   // write def
+  *(undefined2 *)(param_2 + 0x4c) = *(undefined2 *)(iVar3 + 0xe);   // write spirit
+  *(undefined2 *)(param_2 + 0x4e) = *(undefined2 *)(iVar3 + 0x10);  // write speed
+  *(undefined2 *)(param_2 + 0x50) = *(undefined2 *)(iVar3 + 0x12);  // write ??? (unknown info)
+  *(short *)(param_2 + 0x52) = (short)*(char *)(iVar3 + 0x14);      // write aptitude
+  *(undefined2 *)(param_2 + 0x70) = 0x21;                           // this resets the friendship to 33
+  *(undefined2 *)(param_2 + 0x72) = 0;                              
+  *(short *)(param_2 + 0x76) = (short)*(char *)(iVar3 + 2);         // this writes the level; most digimon have 01 as this base value, might be different for some?
+  uVar5 = FUN_0005982c(param_2,(int)*(short *)(param_2 + 0x76));    // this function uses the aptitude, the level, and whatever is in param2 + 0x1b for some reason
+  *(undefined4 *)(param_2 + 0x9c) = uVar5;
+  iVar3 = 0;
+  *(undefined4 *)(param_2 + 0x124) = 0;
+  *(undefined2 *)(param_2 + 0x120) = 0;
+  iVar7 = 0;
+  do {
+    iVar6 = iVar3 * 4;
+    iVar3 = iVar3 + 1;
+    *(undefined4 *)(param_2 + iVar6 + 0x78) = 0;
+  } while (iVar3 < 9);
+  do {
+    iVar3 = iVar7 * 2;
+    iVar7 = iVar7 + 1;
+    *(undefined2 *)(param_2 + iVar3 + 0xa0) = 0;
+  } while (iVar7 < 8);
+  FUN_00034f8c(param_2 + 0xb0,param_1);     // this receives the "digivolution tree history"(?) + the rookie digimon id and seems to rewrite it
+  return;
+}
+

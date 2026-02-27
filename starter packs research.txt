@@ -1,0 +1,165 @@
+CARALHOOOOOOOOOOOOOO
+
+
+    - 0027FF90 - start of [DUSK STARTER PACKS]
+    - 0027FFF0 - start of [DAWN STARTER PACKS]
+
+
+8 bytes:
+- digimon id [2 bytes]
+- digimon level [2 bytes]
+- screen position x [2 bytes]
+- screen position y [2 bytes]
+
+
+
+- game crashes if digimon's level is bigger than the base aptitude stat for the given digimon id
+- on the rookie reversion event, the digimon revert to their lowest possible form until rookie?
+    - Valkyriemon (mega) degenerated to Silphymon (ultimate); doesn't have any lower form
+    - Burst Mode digimon did not degenerate as they're single-form
+    - Justimon (mega) degenerated to Monodramon (rookie)
+    - Puttimon (in-training) stayed as Puttimon
+- all digimon seem to be turning back into lvl1 even if they're already rookies; there might be a specific exception for Lunamon and Coronamon
+    - 3rd slot coronamon reverted to lvl1
+    - 2nd slot lunamon stayed at its original level tho
+    - confirmed: Lunamon stays at its original level, everyone else is turned to lvl1 (even Coronamon)
+
+
+- Starter level is obtained by setting the digimon to its base information at lvl1 and then running the lvlup function n times (with n being the target level)
+    - Game crashes when setting a digimon that doesn't have enough aptitude to reach the targeted level since the game gets stuck between the two functions: levelup function does not let the digimon go above the aptitude lvl, and the starter generation function does not return until the digimon has the target level
+
+
+
+
+5F 01 23 00 38 00 9A 00         9D 00 14 00 80 00 90 00         04 01 23 00 D0 00 8C 00 
+23 01 23 00 30 00 8C 00         9D 00 14 00 80 00 90 00         33 01 23 00 D0 00 8C 00 
+2B 01 23 00 38 00 90 00         9D 00 14 00 80 00 90 00         C7 00 23 00 D0 00 90 00 
+49 01 23 00 30 00 8C 00         9D 00 14 00 80 00 90 00         39 01 23 00 D0 00 8C 00 
+5E 01 23 00 30 00 8C 00         9C 00 14 00 80 00 90 00         2E 01 23 00 D0 00 8C 00 
+C5 00 23 00 30 00 8C 00         9C 00 14 00 80 00 90 00         31 01 23 00 D0 00 8C 00 
+AC 00 23 00 3C 00 94 00         9C 00 14 00 80 00 90 00         4D 01 23 00 C4 00 8C 00 
+E2 00 23 00 38 00 90 00         9C 00 14 00 80 00 90 00         4B 01 23 00 D0 00 A0 00
+
+
+
+
+38  56
+30  48
+3C  60
+80  128
+8C  140
+90  144
+94  148
+9A  154
+A0  160
+C4  196
+D0  208
+
+
+
+- Figured out how to cancel the rookie reset event
+    - Offset 000327E4: change compare instruction from != 9D to == 40 (40 is an unused digimon id); changed BEQ to BNE
+        - this ensures that the instruction is never ran and thus the digimon are never reset
+        - also doesn't crash unlike previous attempts
+
+original strhex: `9D 00 50 13 17 00 00 0A`
+replaced strhex: `40 00 50 E3 17 00 00 1A`
+
+
+
+Details on the rookie reset functions:
+  - Offset 00034D78 -> 04 60 85 e5    str r6, [r5, #0x4]
+    - this writes r6's value (which at this point has the target digimon's corresponding rookie id) to the address r5 + 4 (which corresponds to the digimon's party address + 4, aka the digimon's id information)
+    - tldr: this is writing the rookie digimon id into memory
+    - afterwards it seems to be writing the same nickname into the memory? not sure tbh
+    - iVar3 has the digimon's base information stored at this point
+      - which means that FUN_00036bb8 receives a digimon's id and returns the corresponding base information address for that digimon
+      - this also explains why it's called by so many functions
+    
+
+
+
+
+
+81 56 84 DE - unique id
+9D 00 00 00 - digimon id
+20 00 4E 00 47 00 3A 00 46 00 48 00 47 00 FF FF FF FF - name
+01 - species
+00
+00 - type
+03 - personality
+01 - digimon stage (rookie in this case)
+00 00 00 
+10 00 - trait 1
+52 00 - trait 2
+FF FF - trait 3
+FF FF - trait 4
+00 00 
+9D 00 00 00 - digimon id (again)
+FF FF FF FF       always written as FF FF FF FF in the reset function
+FF FF FF FF       always written as FF FF FF FF in the reset function
+FF FF FF FF       always written as FF FF FF FF in the reset function
+41 01 00 00 - current hp
+41 01 00 00 - max hp
+3C 01 - current mp
+3C 01 - max mp
+68 00 - atk
+5E 00 - def
+67 00 - spirit
+66 00 - speed
+05 00 
+20 00 - aptitude
+0B 00 - 1st attack
+79 00 - 2nd attack
+7E 00 - 3rd attack
+FF FF - 4th attack
+FF FF       always written as FF FF in the reset function
+FF FF       always written as FF FF in the reset function
+FF FF       always written as FF FF in the reset function
+FF FF       always written as FF FF in the reset function
+FF FF       always written as FF FF in the reset function
+FF FF       always written as FF FF in the reset function
+FF FF       always written as FF FF in the reset function
+FF FF       always written as FF FF in the reset function
+FF FF       always written as FF FF in the reset function
+FF FF       always written as FF FF in the reset function
+25 00 - friendship
+00 00 00 00 
+14 00 - level
+8F 00 00 00 - holy exp
+B4 00 00 00 - dark exp
+7D 00 00 00 - dragon exp
+00 00 00 00 - beast exp
+00 00 00 00 - bird exp
+29 00 00 00 - machine exp
+00 00 00 00 - aquan exp
+00 00 00 00 - insectplant exp 
+00 00 00 00 
+9D 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+18 00 00 00 57 00 00 00 9D 00 00 00 FF FF FF FF FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 
+00 00 80 00 00 00 00 00 00 00 00 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+01 - digimon's stage (again)
+C8 00 - light resistance
+E8 03 - dark resistance
+F4 01 - fire resistance
+58 02 - earth resistance
+F4 01 - wind resistance
+2C 01 - steel resistance
+BC 02 - water resistance
+BC 02 - thunder resistance
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 20 20 FF 00 00 00 00 00 
+
+
+
+9D 00 01 01 6A 00 00 00 88 00 4A 00 41 00 47 00 4B 00 05 00 20 00 C8 00 E8 03 F4 01 58 02 F4 01 2C 01 BC 02 BC 02 42 BD 10 52 FF FF A1 00 BB 01 0B 00 79 00 7E 00 94 00 00 4B 00 01 00 00 00 00 00 00 00 00
+
+
+82 56 84 DE 23 01 00 00 32 00 44 00 4E 00 45 00 45 00 26 00 4B 00 3E 00 FF FF 01 00 01 07 03 00 00 00 03 00 18 00 3A 00 FF FF 00 00 23 01 00 00 FF FF FF FF FF FF FF FF FF FF FF FF 99 02 00 00 99 02 00 00 0A 02 0A 02 E1 00 B3 00 76 00 8D 00 03 00 37 00 7F 00 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 25 00 00 00 00 00 23 00 8F 00 00 00 B4 00 00 00 7D 00 00 00 00 00 00 00 00 00 00 00 29 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3F 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 55 00 00 00 85 00 00 00 D7 00 00 00 23 01 00 00 FF FF FF FF 00 00 00 00 00 00 00 00 00 00 20 00 00 00 00 00 20 00 00 00 00 00 00 00 00 00 80 00 00 00 00 00 00 00 00 00 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 64 00 4C 04 BC 02 84 03 BC 02 58 02 2C 01 BC 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 20 20 FF 00 00 00 00 00 
+
+83 56 84 DE 33 01 00 00 36 00 26 00 3A 00 4B 00 4E 00 4B 00 4E 00 46 00 FF FF 03 00 04 04 03 00 00 00 12 00 17 00 59 00 FF FF 00 00 33 01 00 00 FF FF FF FF FF FF FF FF FF FF FF FF 4E 02 00 00 4E 02 00 00 1E 02 1E 02 A9 00 A6 00 93 00 C5 00 07 00 37 00 6C 00 66 00 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 25 00 00 00 00 00 23 00 8F 00 00 00 B4 00 00 00 7D 00 00 00 00 00 00 00 00 00 00 00 29 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3F 07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 43 00 00 00 7E 00 00 00 B3 00 00 00 33 01 00 00 FF FF FF FF 00 00 00 00 00 00 00 00 08 00 00 00 00 00 00 40 00 00 00 00 00 00 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 64 00 84 03 58 02 E8 03 58 02 BC 02 58 02 C8 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 FF FF FF 00 00 00 00 00 20 20 FF 00 00 00 00 00
+
+
+
+

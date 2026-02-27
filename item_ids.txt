@@ -1,0 +1,410 @@
+00 00|Scale          
+01 00|Belt Machine   
+02 00|Treadmill      
+03 00|CrystalBall    
+04 00|TarotCards     
+05 00|Pyramid        
+06 00|Bonfire        
+07 00|Campfire       
+08 00|Miracle Fire   
+09 00|Sandbox        
+0A 00|Sandstorm      
+0B 00|SandTornado    
+0C 00|Water Fntn     
+0D 00|Sprinklers     
+0E 00|NiceFountain   
+0F 00|Streetlight    
+10 00|Night Lights   
+11 00|Fake Sun       
+12 00|Sat. Ant.      
+13 00|Radio Ant.     
+14 00|Radio Tower    
+15 00|Weathercock    
+16 00|Fan            
+17 00|Windmill       
+18 00|Church         
+19 00|Cathedral      
+1A 00|Holy Temple    
+1B 00|Graveyard      
+1C 00|Spook House    
+1D 00|Castle         
+1E 00|MiniCrystal    
+1F 00|Crystal        
+20 00|G. Statue      
+21 00|Sandbag        
+22 00|Log            
+23 00|Big Boulder    
+24 00|AutoPuncher    
+25 00|Cannon         
+26 00|Iron Ball      
+27 00|Bookshelf      
+28 00|Study Desk     
+29 00|Mag. Square    
+2A 00|SideStepper    
+2B 00|Trampoline     
+2C 00|RunningWheel   
+2D 00|Keychain       
+2E 00|Cell Phone     
+2F 00|DigiCam        
+30 00|Fire Road      
+31 00|Fire Ring      
+32 00|Fireworks      
+33 00|Ball           
+34 00|Tightrope      
+35 00|Circus Tent    
+36 00|Mini Shower    
+37 00|Fishing Hole   
+38 00|Waterfall      
+39 00|Flowers        
+3A 00|Yummy Sap      
+3B 00|Treehouse      
+3C 00|Computer       
+3D 00|Solar Panel    
+3E 00|Pinball        
+3F 00|Birdhouse      
+40 00|High Jump      
+41 00|Diving Board   
+42 00|Phonograph     
+43 00|Holy Bell      
+44 00|Stonehenge     
+45 00|Odd Pot        
+46 00|Cursed Box     
+47 00|Dark Tower     
+48 00|Digimonopedia  
+49 00|Holy Spring    
+4A 00|Digimon Lab    
+4B 00|Tiny Field     
+4C 00|Strawberry     
+4D 00|Fruit Tree     
+4E 00|Digimon Bond   
+4F 00|Gratitude      
+50 00|Small Find     
+51 00|Nice Find      
+52 00|Treas. Find    
+53 00|Food Alarm     
+54 00|Discontent     
+55 00|Anger!         
+56 00|Digiar150S      
+57 00|Digiar150D      
+58 00|Digiar150T      
+59 00|Digiar300S      
+5A 00|Digiar300D      
+5B 00|Digiar300T      
+5C 00|Digiar600S      
+5D 00|Digiar600D      
+5E 00|Digiar600T      
+5F 00|Full DigiarS    
+60 00|Full DigiarD    
+61 00|Full DigiarT    
+62 00|Digimin80S      
+63 00|Digimin80D      
+64 00|Digimin80T      
+65 00|Digimin200S     
+66 00|Digimin200D     
+67 00|Digimin200T     
+68 00|Digimin400S     
+69 00|Digimin400D     
+6A 00|Digimin400T     
+6B 00|Full DigiminS   
+6C 00|Full DigiminD   
+6D 00|Full DigiminT   
+6E 00|AntiBrainS      
+6F 00|AntiBrainD      
+70 00|AntiBrainT      
+71 00|DigiReviverS    
+72 00|DigiReviverD    
+73 00|DigiReviverT    
+74 00|AntiNumbS       
+75 00|AntiNumbD       
+76 00|AntiNumbT       
+77 00|AntiPoisonS     
+78 00|AntiPoisonD     
+79 00|AntiPoisonT     
+7A 00|AntiSleepS      
+7B 00|AntiSleepD      
+7C 00|AntiSleepT      
+7D 00|MultiRecovrS    
+7E 00|MultiRecovrD    
+7F 00|MultiRecovrT    
+80 00|Full RepairS    
+81 00|Full RepairD    
+82 00|Full RepairT    
+83 00|DigiEgg Shell   
+84 00|GateDisk        
+85 00|Empty
+86 00|Empty
+87 00|Empty
+88 00|Empty
+89 00|Empty
+8A 00|Empty
+8B 00|Empty
+8C 00|Empty
+8D 00|Empty
+8E 00|Empty
+8F 00|Novice Blade        
+90 00|Bronze Blade        
+91 00|Silver Blade        
+92 00|Gold Blade          
+93 00|PlatinumBlade       
+94 00|KowloonBlade        
+95 00|Broad Rapier        
+96 00|Double Axe          
+97 00|Shaman Spr          
+98 00|Shade Mace          
+99 00|Crystal Swd         
+9A 00|Scale Scmtr         
+9B 00|Orc Dagger          
+9C 00|Titan Saber         
+9D 00|Excalibur           
+9E 00|Blutgang            
+9F 00|Bone Club           
+A0 00|Master Axe          
+A1 00|Stormmaker          
+A2 00|Fenrir Swd          
+A3 00|Dragon Chin         
+A4 00|Dramonkiller        
+A5 00|Obelisk             
+A6 00|Balmung             
+A7 00|Trent               
+A8 00|Mjollnir            
+A9 00|Flow Cannon         
+AA 00|Rose Rapier         
+AB 00|Nidhoggr            
+AC 00|Blitz A             
+AD 00|Ultimate Swd        
+AE 00|Shine Sword         
+AF 00|Moon Sword          
+B0 00|LegendSword         
+B1 00|Bronze Plate        
+B2 00|Silver Plate        
+B3 00|Gold Plate          
+B4 00|Novice Cloak        
+B5 00|Bronz Cloak         
+B6 00|Silver Cloak        
+B7 00|Gold Cloak          
+B8 00|Pltnm Cloak         
+B9 00|Light Robeα         
+BA 00|Light Robeβ         
+BB 00|Light Robeγ         
+BC 00|Fire Robe α         
+BD 00|Fire Robe β         
+BE 00|Fire Robe γ         
+BF 00|Ice Robe α          
+C0 00|Ice Robe β          
+C1 00|Ice Robe γ          
+C2 00|Wind Robeα          
+C3 00|Wind Robeβ          
+C4 00|Wind Robeγ          
+C5 00|Dark Robeα          
+C6 00|Dark Robeβ          
+C7 00|Dark Robeγ          
+C8 00|ThunderRbα          
+C9 00|ThunderRbβ          
+CA 00|ThunderRbγ          
+CB 00|Stone Robeα         
+CC 00|Stone Robeβ         
+CD 00|Stone Robeγ         
+CE 00|Magnet Rbα          
+CF 00|Magnet Rbβ          
+D0 00|Magnet Rbγ          
+D1 00|Broad Shield        
+D2 00|Bane Shield         
+D3 00|Double Plate        
+D4 00|War Plate           
+D5 00|Shaman Helm         
+D6 00|Brave Helm          
+D7 00|Shade Helm          
+D8 00|Dark Helm           
+D9 00|CrystalGuard        
+DA 00|Gehanna Gd          
+DB 00|Scale Shield        
+DC 00|Shell Shield        
+DD 00|Orc Helm            
+DE 00|Dryad Helm          
+DF 00|Titan Shield        
+E0 00|Heavy Shield        
+E1 00|Valkyrie            
+E2 00|Master Plt          
+E3 00|Fenrir Helm         
+E4 00|DramonArmor         
+E5 00|Gorgon              
+E6 00|Megin Gjord         
+E7 00|Rose Flower         
+E8 00|Trinity Brr         
+E9 00|Ultimate Helm       
+EA 00|Legend Robe         
+EB 00|Speed Ringα         
+EC 00|Speed Ringβ         
+ED 00|Speed Ringγ         
+EE 00|Spirit Ringα        
+EF 00|Spirit Ringβ        
+F0 00|Spirit Ringγ        
+F1 00|PoisonCoreα         
+F2 00|PoisonCoreβ         
+F3 00|NumbCoreα           
+F4 00|NumbCoreβ           
+F5 00|SanityCoreα         
+F6 00|SanityCoreβ         
+F7 00|DeathCoreα          
+F8 00|DeathCoreβ          
+F9 00|Sleep Coreα         
+FA 00|Sleep Coreβ         
+FB 00|Health Ringα        
+FC 00|Health Ringβ        
+FD 00|Sniper Ringα        
+FE 00|Sniper Ringβ        
+FF 00|Parry Ringα         
+00 01|Parry Ringβ         
+01 01|Crit Ring α         
+02 01|Crit Ring β         
+03 01|Dash Ringα          
+04 01|Dash Ringβ          
+05 01|Dmg Ring α          
+06 01|Dmg Ring β          
+07 01|Ultimate Ring       
+08 01|Angel Ring          
+09 01|Dragon Ring         
+0A 01|Water Ring          
+0B 01|Cyclone Ring        
+0C 01|Daemon Ring         
+0D 01|Dryad Ring          
+0E 01|Electro Ring        
+0F 01|Magnet Ring         
+10 01|Bit Ring α          
+11 01|Bit Ring β          
+12 01|Bit Ring γ          
+13 01|EXP Ring α          
+14 01|EXP Ring β          
+15 01|EXP Ring γ          
+16 01|Legend Ring         
+17 01|Empty Equipment
+18 01|Empty Equipment
+19 01|Empty Equipment
+1A 01|Empty Equipment
+1B 01|Empty Equipment
+1C 01|Empty Equipment
+1D 01|Empty Equipment
+1E 01|Empty Equipment
+1F 01|Empty Equipment
+20 01|Empty Equipment
+21 01|Love DE            
+22 01|Miracle DE         
+23 01|Purity DE          
+24 01|Honesty DE         
+25 01|Light DE           
+26 01|Kindness DE        
+27 01|Courage DE         
+28 01|FriendshipDE       
+29 01|FarmIs.Card        
+2A 01|D Word             
+2B 01|M-D Word           
+2C 01|P-D Word           
+2D 01|Sayo's Email       
+2E 01|ADRProtocol        
+2F 01|Koh's Email        
+30 01|Sayo Digivice      
+31 01|Koh Digivice       
+32 01|MasterID           
+33 01|Forest Key         
+34 01|Tunnel Key         
+35 01|Thriller Key       
+36 01|Jungle Key         
+37 01|Canyon Key         
+38 01|Amazon Key         
+39 01|Macro Key          
+3A 01|ProcessKey1        
+3B 01|ProcessKey2        
+3C 01|ProcessKey3        
+3D 01|Digian Fruit       
+3E 01|DigiJuice          
+3F 01|Cool Medal         
+40 01|Cool Trophy        
+41 01|Wing Ring          
+42 01|Courage Sign       
+43 01|Mystery Bulb       
+44 01|L-Mushroom         
+45 01|DigiComic 2        
+46 01|AntidoteFruit      
+47 01|ABalancer          
+48 01|DigiCircuit        
+49 01|Chess Board        
+4A 01|Memory Chip        
+4B 01|Metastone          
+4C 01|DigiLove Ring      
+4D 01|DigiBattery        
+4E 01|New MIC            
+4F 01|Bark               
+50 01|Paint Oil          
+51 01|Pink Lipstick      
+52 01|FeatherBlade       
+53 01|StretchyBone       
+54 01|Golden Hair        
+55 01|Ancient Key        
+56 01|SecretLetter       
+57 01|Monk Sword         
+58 01|GorgeousNuts       
+59 01|Gold Feather       
+5A 01|AirDra-Data        
+5B 01|Gold Feather       
+5C 01|Water Pillow       
+5D 01|WaterGoggles       
+5E 01|Digideli-Cake      
+5F 01|SP DigiMilk        
+60 01|Katana             
+61 01|DigiCoral          
+62 01|DigiMarine         
+63 01|Sea Egg            
+64 01|DigiBranch         
+65 01|Tasty Water        
+66 01|Ice Stone          
+67 01|Frozen Stone       
+68 01|Snow Stone         
+69 01|Gesomon Leg        
+6A 01|Octomon Leg        
+6B 01|Pink Lipstick      
+6C 01|Digian Fruit       
+6D 01|DigiJuice          
+6E 01|Balancer           
+6F 01|DigiCircuit        
+70 01|Courage Sign       
+71 01|GorgeousNuts       
+72 01|Iron Pillow        
+73 01|WaterGoggles       
+74 01|Digideli-Cake      
+75 01|SP DigiMilk        
+76 01|Ancient Key        
+77 01|DigiMedal A        
+78 01|DigiMedal B        
+79 01|Digimedal C        
+7A 01|Chess Board        
+7B 01|Memory Chip        
+7C 01|Ice Stone          
+7D 01|Frozen Stone       
+7E 01|Snow Stone         
+7F 01|DigiRuby           
+80 01|DigiPendant        
+81 01|Gold Feather       
+82 01|AirDra-Data        
+83 01|Gold Feather       
+84 01|L-Mushroom         
+85 01|AntidoteFruit      
+86 01|Katana             
+87 01|DigiBranch         
+88 01|Tasty Water        
+89 01|Mystery Bulb       
+8A 01|New Cards          
+8B 01|Clown Joker        
+8C 01|Bark               
+8D 01|Paint Oil          
+8E 01|DigiComic 2        
+8F 01|Beads              
+90 01|StretchyBone       
+91 01|Golden Hair        
+92 01|Cool Medal         
+93 01|Cool Trophy        
+94 01|Wing Ring          
+95 01|SecretLetter       
+96 01|ArmorKnuckle       
+97 01|Gesomon Leg        
+98 01|Octomon Leg        
+99 01|Cosmo Medal        

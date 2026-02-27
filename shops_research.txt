@@ -1,0 +1,24 @@
+Equipment Shop (Dark Market)
+
+Located at address 00265984
+
+  Novice Blade  8F 00
+  Bronze Blade  90 00
+  Silver Blade  91 00
+  Double Axe    96 00
+  Shade Mace    98 00
+  Orc Dagger    9B 00
+  Titan Saber   9C 00
+  Bronze Plate  B1 00
+  Silver Plate  B2 00
+  Novice Cloak  B4 00
+  Bronz Cloak   B5 00
+  Double Plate  D3 00
+  Shade Helm    D7 00
+  Orc Helm      DD 00
+  Titan Shield  DF 00
+  Speed Ringα   EB 00
+  PoisonCoreα   F1 00
+  NumbCoreα     F3 00
+  Sleep Coreα   F9 00
+                

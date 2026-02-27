@@ -1,0 +1,170 @@
+
+ARMOR_DIGIVOLUTIONS_OFFSETS = {
+    "DUSK": (0x0024EBC0, 0x0024EE80),
+    "DAWN": (0x0024E9C0, 0x0024EC80)
+}
+
+DNA_DIGIVOLUTIONS_OFFSETS = {
+    "DUSK": (0x0024EE80, 0x00258BDC),
+    "DAWN": (0x0024EC80, 0x002589DC)
+}
+
+first offset for dna digivolution is 0024EE80 (kuramon + kuramon -> tsumemon)
+last offset seems to be at 00258BB0 (covers to 00258BDC)
+
+
+offset 002568B0
+
+
+00 00 00 00 97 01 00 00 9E 01 00 00 C6 01 00 00
+01 00 00 00 46 00 00 00 08 00 00 00 9C AD 00 00
+
+[00 00 00 00] [piedmon id] [00 00] [machinedramon id] [00 00] [apocalymon id] [00 00]
+[01 00] [00 00] [lvl 70] [00 00] [08 00 (could be dark exp indicator?)] [00 00] [44444 exp] [00 00]
+
+
+- DNA digivolution strings might be always 36 bytes
+- structure seems to be:
+[DIGIMON 1] 00 00 [DIGIMON 2] 00 00 [TARGET DIGIMON] 00 00 [CONDITION IDENTIFIER 1] 00 00
+[CONDITION AMOUNT 1] 00 00 [CONDITION IDENTIFIER 2] 00 00 [CONDITION AMOUNT 2] 00 00 [CONDITION IDENTIFIER 3] 00 00
+[CONDITION AMOUNT 3] 00 00
+
+^where each tag occupies 2 bits
+
+- condition identifiers should be intuitive to work out, use https://gamefaqs.gamespot.com/ds/937344-digimon-world-dusk/faqs/49842 to guide through the code
+
+- what about cases where there are less than 3 conditions?
+    - condition identifier and condition amount are both 00 00 as a consequence
+    - example: FlaRizamon dna digivolution (see offset 0024FAE0)
+- what about cases where there are more than 3 conditions?
+
+
+LucemonFM:
+AB 00 00 00 B1 00 00 00 68 01 00 00 01 00 00 00
+28 00 00 00 0F 00 00 00 32 00 00 00 0A 00 00 00
+E0 2E 00 00 
+
+AB 00 -> Devimon [digimon 1]
+B1 00 -> Angemon [digimon 2]
+68 01 -> LucemonFM [target]
+01 00 -> level condition identifier?
+28 00 -> quantity for condition (lvl 40 in this case)
+0f 00 -> aptitude condition identifier?
+32 00 -> quantity for condition (aptitude 52)
+0a 00 -> species exp condition identifier?
+e0 2e -> quantity for condition (species exp 12000)
+
+
+Argomon Ultimate:
+            AB 00 00 00 00 01 00 00 87 01 00 00
+01 00 00 00 2B 00 00 00 06 00 00 00 98 3A 00 00
+16 00 00 00 C7 00 00 00 
+
+MegaSeadramon:
+                        AC 00 00 00 EE 00 00 00
+31 01 00 00 01 00 00 00 20 00 00 00 0B 00 00 00
+B9 00 00 00 04 00 00 00 B8 0B 00 00 
+
+AeroVeedramon:
+                                    AC 00 00 00
+AA 00 00 00 73 01 00 00 01 00 00 00 20 00 00 00
+0B 00 00 00 DC 00 00 00 02 00 00 00 74 0E 00 00
+
+Patamon????:
+AC 00 00 00 45 00 00 00 68 00 00 00 01 00 00 00 
+06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 
+
+
+Condition Identifiers:
+00 00 - no condition
+01 00 - level condition
+02 00 - dragon exp
+03 00 - beast exp
+04 00 - aquan exp
+05 00 - bird exp
+06 00 - InsectPlant exp
+07 00 - machine exp
+08 00 - dark exp
+09 00 - holy exp
+0a 00 - species exp
+0b 00 - attack stat
+0c 00 - defense stat
+0d 00 - speed stat
+0e 00 - spirit stat
+0f 00 - aptitude stat
+10 00 - 
+11 00 - 
+12 00 - friendship % stat
+13 00 - 
+14 00 - has item id in inventory
+15 00 - digimon id in party
+16 00 - befriended digimon id
+17 00 - 
+
+
+6B 00 00 00 96 00 00 00 05 01 00 00
+01 00 00 00 12 00 00 00 07 00 00 00 68 01 00 00
+00 00 00 00 00 00 00 00 
+
+Tentomon
+Kunemon
+Thunderballmon
+lvl 18
+360 machine exp
+
+
+
+
+68 00 00 00 21 01 00 00 4E 01 00 00 01 00 00 00 
+15 00 00 00 0D 00 00 00 64 00 00 00 00 00 00 00 
+00 00 00 00
+
+
+Patamon + MetalGreymon -> Pipismon
+lvl 21+
+speed stat 100+
+
+
+
+MirageGaogamonBM + BanchouLeomon -> Sukamon
+EA 01 00 00 C4 01 00 00 B5 00 00 00 01 00 00 00
+01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00
+
+
+
+
+ARMOR DIGIVOLUTION
+
+- (for dusk) starts at offset 0024EBC0, ends at offset 0024EE80 (dna digivolutions start afterwards)
+- how does the game know what zone of the code corresponds to armor digivolutions, and which part corresponds to dna digivolutions?
+    - check at what offset overlay 8 is loaded, then search for the corresponding pointer to 0x024EBC0 maybe?
+- can we set other items besides digieggs for these evolutions?
+    - rn the game only lists the inventory's digieggs, need to figure out how that list is populated
+- each armor digivolution is a 44-byte string
+
+[DIGIMON_TO_EVOLVE ID] 00 00 [ITEM_TO_EVOLVE ID] 00 00 [DIGIMON_EVOLUTION ID] 00 00 [CONDITION_ID_1] 00 00
+[CONDITION_VALUE_1] 00 00 [CONDITION_ID_2] 00 00 [CONDITION_VALUE_2] 00 00 [CONDITION_ID_3] 00 00
+[CONDITION_VALUE_3] 00 00 [DEEVOLUTION_CONDITION] 00 00 [DEEVOLUTION_VALUE] 00 00
+
+where each of the variables around brackets corresponds to two bytes
+
+example:
+
+68 00 00 00 21 01 00 00 4E 01 00 00 01 00 00 00 
+15 00 00 00 0D 00 00 00 64 00 00 00 00 00 00 00 
+00 00 00 00 12 00 00 00 32 00 00 00
+
+
+[68 00] - Patamon (digimon ID)
+[21 01] - Love Digiegg (item ID)
+[4E 01] - Pipismon (digimon ID)
+[01 00] - Level (condition ID)
+[15 00] - 21 (0x15 hex) (condition value)
+[0D 00] - Speed stat (condition ID)
+[64 00] - 100 (0x64 hex) (condition value)
+[00 00] - no third condition
+[00 00] - no third condition value
+[12 00] - Friendship % stat (de-evolution condition ID)
+[32 00] - 50 (0x32 hex) (de-evolution condition value)

@@ -1,0 +1,89 @@
+This applies to the PLAYER NAME
+
+
+
+IMPORTANT: the name is limited to 7 characters for now; when writing the player's digimon data, it writes the name at the very end; having more than 7 characters fucks it up
+    - might be possible to just remove this write; not sure of the consequences of it
+
+
+FOR DUSK:
+
+- Default loaded memory address for the player name is 2135BC0
+- This has 12 dedicated bytes to the address (each character is two bytes + an additional 2-byte terminator), which means it can only store 5 letters
+- Player money + other important info is stored right after it
+
+To get around this issue, we need to pick a zone of the memory that is not used/occupied, preferentially near the original name zone
+- Luckily (?) there's a bunch of unused bytes right before the address above
+- For initial experimentation purposes i picked 2135A00 as the new target address
+
+Steps to replace 2135BC0 as the player name's address by 2135A00:
+- Replace all 17 instances of the hex string `C0 5B 13 02` by `00 5A 13 02`
+    - All of these should be direct calls to the player name; some of them i've confirmed by iterating through the assembly code, others i just assumed
+    - This redirects the name writing to the new address
+
+- Change the code that loads the text for the player name
+    - This starts at the address 00040724 of the rom, and ends at address 00040770
+    - For operations at addresses 00040738 and 00040754 (which are both `ADD R2, R2, #0x200`), we want to change the original strings `02 2C 82 E2` to `40 20 82 E2`
+        - The reasoning behind this is that the original assembly code starts looking from address 2135988 and adds 0x200 + 0x38 to reach address 2135BC0
+        - We change the value from 0x200 to 0x40 so that it reaches 2135A00 instead (2135988 + 0x38 + 0x40)
+    - We also have to change the address 0027EE7C to our new character limit (which will be 12, so 0x0C)
+        - And change the manual validation at address 00040764 (instruction `CMP R1, #0x5`) from the hex string `05 00 51 E3` to `0C 00 51 E3`
+    - Address 00032918 also needs to be changed from `02 0C 84 E2` to `40 00 84 E2` (from `ADD R0, R4, #0x200` to `ADD R0, R4, #0x40`)
+    - Experiment to fix newgame stuff:
+        - Changing 000E09AC, 000E09BC and 000E09D4 to `00 20 A0 E3`
+        - Explanation: the address range before the player name was being erased upon starting a new game (even the env stuff that we needed to set the name afterwards, which starts as `00 00 FF FF`)
+
+- Experimenting w changing code to make Tamer Info display the whole name
+    - Rom address 00233E00 contains the instruction `MOV R1, #5`; changing that to `MOV R1, #A` (`0A 10 A0 E3`)
+        - the extra data is written but graphics become weird; this ain't it
+    - We could also try to change address 00055D2C from `CMP R3, R2, LSL #3` to `CMP R3, R2, LSL #4`, but this would probably impact more things in the game while changing the code of overlay7 specifically should result in a smaller scope
+        - update: this was even worse
+
+
+
+- For these changes to apply, a new game must be initiated (in a save file that already exists, the target address 2135A00 will still be empty)
+
+
+KNOWN BUGS:
+- when displaying the player's name on Tamer Info or upon saving, the full name may not appear depending on the length
+
+
+
+DUSK:
+- 2135A00 defined as new address (2135BC0 was the old address)
+- Replace all 17 instances of the hex string `C0 5B 13 02` by `00 5A 13 02`
+    - 0x38204, 0x382EC, 0x3842C, 0x3FFB4, 0x4793C, 0x4BCA0, 0x7AAC4, 0xDB3C4, 0xDCAB4, 0xDD3AC, 0xE50C8, 0xE78E4, 0xEADA4, 0x17C228, 0x234060, 0x244F60, 0x27F3EC
+
+- Change `02 2C 82 E2` to `40 20 82 E2` in the following addresses:
+    - 0x40738, 0x40754
+
+- Change `05 20 A0 E3` to `07 20 A0 E3` in address 0x27EE7C
+    - 12 characters will be our new limit for now
+
+- Change `05 00 51 E3` to `07 00 51 E3` in address 0x40764
+
+- Change `02 0C 84 E2` to `40 00 84 E2` in address 0x32918
+
+- Change 000E09AC, 000E09BC and 000E09D4 to `00 20 A0 E3`
+
+
+
+DAWN:
+- 2135840 defined as new address (2135A00 was the old address)
+- Replace all 17 instances of the hex string `00 5A 13 02` by `40 58 13 02`
+    - 0x381F0, 0x382D8, 0x38418, 0x3FFA0, 0x47928, 0x4BC88, 0x7AA54, 0xDB2CC, 0xDC9BC, 0xDD2B4, 0xE4FD0, 0xE77EC, 0xEACA8, 0x17C028, 0x233E60, 0x244D60, 0x27F1E8
+
+- Change `02 2C 82 E2` to `40 20 82 E2` in the following addresses:
+    - 0x40724, 0x40740
+
+- Change `05 20 A0 E3` to `07 20 A0 E3` in address 0x27EC78
+    - 12 characters will be our new limit for now
+
+- Change `05 00 51 E3` to `07 00 51 E3` in address 0x40750
+
+- Change `02 0C 84 E2` to `40 00 84 E2` in address 0x32910
+
+- Change 000E08B4, 000E08C4 and 000E08DC to `00 20 A0 E3`
+
+
+

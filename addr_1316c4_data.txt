@@ -1,0 +1,124 @@
+the following data starts at 001316C4 (DUSK) and ends at 00131C4C (DUSK)
+
+
+it is between farm terrain info and farm goods info
+
+08 10 18 20 2F 64 61 74 2F 65 63 2F 65 6E 63 74 62 6C 2E 62 69 6E 00 00 
+65 25 30 33 64 2E 62 69 6E 00 00 00 2F 64 61 74 2F 65 63 2F 00 00 00 00 
+69 25 30 33 64 2E 62 69 6E 00 00 00 2F 64 61 74 2F 65 63 2F 00 00 00 00 
+
+^ this section is shown by the hex editor decoder as: 
+ /dat/ec/enctbl.bin��e%03d.bin���/dat/ec/����i%03d.bin���/dat/ec/����
+
+aka it's likely pointers for internal compressed files etc etc
+
+
+the following is flat data split up to what the pattern looked like, no idea what it means:
+
+00 00   25 01   0F 02 FF FF 00 00 01 00 02 00 B6 03     64 00 01 22 40 01   FD 00 73 00 01 00 
+01 00   26 01   0F 02 FF FF 00 00 02 00 04 00 4C 04     64 00 02 1C 44 02   FE 00 74 00 00 00 
+02 00   27 01   0B 02 FF FF 00 00 01 00 02 00 B6 03     64 00 01 22 40 01   FF 00 75 00 00 00 
+03 00   28 01   0B 02 FF FF 00 00 02 00 04 00 4C 04     64 00 02 1C 44 02   00 01 76 00 00 00 
+04 00   29 01   0D 02 FF FF 00 00 01 00 02 00 B6 03     64 00 01 22 40 01   01 01 77 00 01 00 
+05 00   2A 01   0D 02 FF FF 00 00 02 00 04 00 4C 04     64 00 02 1C 44 02   02 01 78 00 01 00 
+06 00   2B 01   10 02 FF FF 00 00 01 00 02 00 B6 03     64 00 01 22 40 01   03 01 79 00 01 00 
+07 00   2C 01   10 02 FF FF 00 00 02 00 04 00 4C 04     64 00 02 1C 44 02   04 01 7A 00 01 00 
+08 00   2D 01   0E 02 FF FF 00 00 01 00 02 00 B6 03     64 00 01 22 40 01   05 01 7B 00 01 00 
+09 00   2E 01   0E 02 FF FF 00 00 02 00 04 00 4C 04     64 00 02 1C 44 02   06 01 7C 00 00 00 
+0A 00   2F 01   09 02 FF FF 00 00 01 00 02 00 B6 03     64 00 01 22 40 01   07 01 7D 00 01 00 
+0B 00   30 01   09 02 FF FF 00 00 02 00 04 00 4C 04     64 00 02 1C 44 02   08 01 7C 00 01 00 
+0C 00   31 01   0A 02 FF FF 00 00 01 00 02 00 B6 03     64 00 01 22 40 01   09 01 7E 00 02 00 
+0D 00   32 01   0A 02 FF FF 00 00 02 00 04 00 4C 04     64 00 02 1C 44 02   0A 01 7F 00 00 00 
+0E 00   33 01   03 01 FF FF 00 00 01 00 02 00 84 03     64 00 02 26 3B 01   0B 01 80 00 01 00 
+0F 00   34 01   03 01 FF FF 00 00 02 00 04 00 E7 03     64 00 03 20 3F 02   0C 01 80 00 01 00 
+10 00   35 01   04 01 FF FF 00 00 01 00 02 00 84 03     64 00 01 27 3B 01   0D 01 81 00 02 00 
+11 00   36 01   04 01 FF FF 00 00 02 00 04 00 E7 03     64 00 02 21 3F 02   0E 01 82 00 01 00 
+12 00   37 01   05 01 FF FF 00 00 01 00 02 00 84 03     64 00 01 27 3B 01   0F 01 7D 00 02 00 
+13 00   39 01   05 01 FF FF 00 00 02 00 04 00 E7 03     64 00 02 21 3F 02   11 01 7C 00 02 00 
+14 00   3B 01   07 01 FF FF 00 00 01 00 02 00 84 03     64 00 01 27 3B 01   13 01 89 00 02 00 
+15 00   3C 01   07 01 FF FF 00 00 02 00 04 00 E7 03     64 00 02 21 3F 02   14 01 84 00 00 00 
+16 00   40 01   08 01 FF FF 00 00 01 00 02 00 64 00     64 00 01 27 3B 01   18 01 88 00 02 00 
+17 00   41 01   08 01 FF FF 00 00 02 00 04 00 64 00     64 00 02 21 3F 02   19 01 87 00 01 00 
+18 00   42 01   01 01 FF FF 00 00 03 00 06 00 40 1F     64 00 01 22 40 01   1A 01 87 00 01 00 
+19 00   43 01   01 01 FD FF 00 00 05 00 0A 00 0F 27     64 00 02 17 49 02   1A 01 87 00 01 00 
+1A 00   44 01   02 01 FF FF 00 00 03 00 06 00 40 1F     64 00 01 22 40 01   1B 01 87 00 01 00 
+1B 00   45 01   02 01 FD FF 00 00 05 00 0A 00 0F 27     64 00 02 17 49 02   1B 01 87 00 01 00 
+1C 00   46 01   14 03 00 00 00 00 04 00 06 00 FF FF     64 00 00 28 3B 01   1C 01 87 00 01 00 
+1D 00   47 01   14 03 00 00 00 00 12 00 18 00 FF FF     64 00 00 1E 44 02   1C 01 87 00 01 00 
+1E 00   48 01   15 03 00 00 00 00 04 00 06 00 FF FF     64 00 00 28 3B 01   1D 01 87 00 01 00 
+1F 00   49 01   15 03 00 00 00 00 12 00 18 00 FF FF     64 00 00 1E 44 02   1D 01 87 00 01 00 
+20 00   4A 01   18 03 00 00 00 00 04 00 06 00 FF FF     64 00 00 28 3B 01   1E 01 87 00 01 00 
+21 00   4B 01   18 03 00 00 00 00 12 00 18 00 FF FF     64 00 00 1E 44 02   1E 01 87 00 01 00 
+22 00   4C 01   16 03 00 00 00 00 04 00 06 00 FF FF     64 00 00 28 3B 01   1F 01 87 00 01 00 
+23 00   4D 01   16 03 00 00 00 00 12 00 18 00 FF FF     64 00 00 1E 44 02   1F 01 87 00 01 00 
+24 00   4E 01   19 03 00 00 00 00 04 00 06 00 FF FF     64 00 00 28 3B 01   20 01 87 00 01 00 
+25 00   4F 01   19 03 00 00 00 00 12 00 18 00 FF FF     64 00 00 1E 44 02   20 01 87 00 01 00 
+26 00   50 01   17 03 00 00 00 00 04 00 06 00 FF FF     64 00 00 28 3B 01   21 01 87 00 01 00 
+27 00   51 01   17 03 00 00 00 00 12 00 18 00 FF FF     64 00 00 1E 44 02   21 01 87 00 01 00 
+28 00   52 01   13 03 00 00 00 00 04 00 06 00 FF FF     64 00 00 28 3B 01   22 01 87 00 01 00 
+29 00   53 01   13 03 00 00 00 00 12 00 18 00 FF FF     64 00 00 1E 44 02   22 01 87 00 01 00 
+2A 00   54 01   12 03 00 00 00 00 04 00 06 00 FF FF     64 00 00 28 3B 01   23 01 87 00 01 00 
+2B 00   55 01   12 03 00 00 00 00 12 00 18 00 FF FF     64 00 00 1E 44 02   23 01 87 00 01 00 
+2C 00   56 01   06 01 00 00 00 00 01 00 00 00 63 00     64 00 00 62 02 00   24 01 87 00 01 00 
+2D 00   57 01   0C 02 FF FF 00 00 01 00 02 00 B6 03     64 00 01 22 40 01   15 01 87 00 01 00 
+2E 00   58 01   0C 02 FF FF 00 00 02 00 04 00 4C 04     64 00 02 1C 44 02   15 01 87 00 01 00 
+2F 00   59 01   00 00 00 00 00 00 00 00 00 00 00 00     64 00 00 00 64 00   FD 00 87 00 00 00
+
+
+^each segment is 28 bytes
+
+arm9bin_replaced doesn't have anything that doesn't look like gibberish either
+
+
+5 matching addresses for the starting pointer of the organized data
+13154C (DAWN) -> 212D54C -> 4C D5 12 02
+
+matches:
+D2B5C
+D2B8C
+D2BBC
+D2BEC
+D2C1C
+
+
+
+found this at 20CEB30:
+
+        020ceb30 00 00 50 e3     cmp        r0,#0x0
+        020ceb34 01 00 00 ba     blt        LAB_020ceb40
+        020ceb38 30 00 50 e3     cmp        r0,#0x30
+        020ceb3c 01 00 00 ba     blt        LAB_020ceb48
+                             LAB_020ceb40                                    XREF[1]:     020ceb34(j)  
+        020ceb40 00 00 e0 e3     mvn        r0,#0x0
+        020ceb44 1e ff 2f e1     bx         lr
+                             LAB_020ceb48                                    XREF[1]:     020ceb3c(j)  
+        020ceb48 1c 10 a0 e3     mov        r1,#0x1c
+        020ceb4c 90 01 01 e0     mul        r1,r0,r1
+        020ceb50 04 00 9f e5     ldr        r0,[DAT_020ceb5c]                                = 0212D54Ch
+        020ceb54 f1 00 90 e1     ldrsh      r0=>DAT_0212d54c,[r0,r1]
+        020ceb58 1e ff 2f e1     bx         lr
+                             DAT_020ceb5c                                    XREF[1]:     020ceb50(R)  
+        020ceb5c 4c d5 12 02     undefined4 0212D54Ch                                        ?  ->  0212d54c
+
+function receives an int R0;
+checks if -1 < R0 < 0x30                -> first byte is indicator for if R0 is in range, as seen above ([00 - 2F])
+R1 = 0x1c   (28 bytes)
+R1 = R0 * R1 <=> R1 = R0 * 0x1c         -> this is selecting the segment corresponding to ix R0
+R0 = [DAT_020ceb5c] = 0x212D54C         -> in the ROM memory this is 13154C, aka our starting addr
+R0 = [R0, R1]                           -> load base addr R0 + offset R1
+return
+
+
+each of the 5 variations of the function returns a similar value:
+D2B5C   -> 0x212D54C + (R0 * 0x1c)
+D2B8C   -> 0x212D54C + (R0 * 0x1c) + 0x2
+D2BBC   -> 0x212D54C + (R0 * 0x1c) + 0x4
+D2BEC   -> 0x212D54C + (R0 * 0x1c) + 0x10
+D2C1C   -> 0x212D54C + (R0 * 0x1c) + 0x16
+
+
+segmented the above data according to the returns
+
+- didn't find any function calls nor random jumps directly to those addresses though
+- might be in another overlay
+

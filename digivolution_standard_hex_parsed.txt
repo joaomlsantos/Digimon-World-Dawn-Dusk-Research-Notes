@@ -1,0 +1,3024 @@
+0x326cc20
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326cc90
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326cd00
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326cd70
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326cde0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326ce50
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326cec0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326cf30
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d020
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d090
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d100
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d170
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d1e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d250
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d2c0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d330
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d420
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Lopmon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d490
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Keramon | [('LEVEL', 18), ('DARK EXP', 450), ('BEFRIENDED DIGIMON ID', 123)]
+Dracmon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d500
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Wormmon | [('LEVEL', 10), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+Tentomon | [('LEVEL', 13), ('DEF STAT', 50), ('NONE', 0)]
+Kunemon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+
+0x326d570
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Gaomon | [('LEVEL', 7), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+Kumamon | [('LEVEL', 10), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d5e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Lalamon | [('LEVEL', 7), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+Mushroomon | [('LEVEL', 13), ('ATK STAT', 65), ('NONE', 0)]
+DoKunemon | [('LEVEL', 10), ('INSECTPLANT EXP', 130), ('NONE', 0)]
+
+0x326d650
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+BlackAgumon | [('LEVEL', 7), ('ATK STAT', 75), ('NONE', 0)]
+Candlemon | [('LEVEL', 13), ('DARK EXP', 120), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d6c0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Coronamon | [('LEVEL', 11), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d730
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Lunamon | [('LEVEL', 9), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d820
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d890
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d900
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d970
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326d9e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326da50
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326dac0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326db30
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326dc20
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326dc90
+Chibomon | [('LEVEL', 4), ('BEFRIENDED DIGIMON ID', 75), ('NONE', 0)]
+Dinohumon | [('LEVEL', 24), ('DRAGON EXP', 900), ('NONE', 0)]
+Airdramon | [('LEVEL', 21), ('SPECIES EXP', 4000), ('BEFRIENDED DIGIMON ID', 172)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326dd00
+Koromon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Greymon | [('LEVEL', 18), ('DRAGON EXP', 280), ('NONE', 0)]
+GeoGreymon | [('LEVEL', 20), ('FRIENDSHIP % STAT', 60), ('DEF STAT', 90)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326dd70
+Chibomon | [('LEVEL', 4), ('BEFRIENDED DIGIMON ID', 75), ('NONE', 0)]
+ExVeemon | [('LEVEL', 23), ('ATK STAT', 120), ('SPIRIT STAT', 115)]
+Veedramon | [('LEVEL', 18), ('ATK STAT', 90), ('DRAGON EXP', 340)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326dde0
+Gigimon | [('LEVEL', 5), ('NONE', 0), ('NONE', 0)]
+Growlmon | [('LEVEL', 21), ('ATK STAT', 105), ('BEFRIENDED DIGIMON ID', 100)]
+Tyrannomon | [('LEVEL', 21), ('DRAGON EXP', 340), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326de50
+Dorimon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+Dorugamon | [('LEVEL', 24), ('ATK STAT', 125), ('BEAST EXP', 800)]
+Drimogemon | [('LEVEL', 19), ('ATK STAT', 90), ('APTITUDE STAT', 25)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326dec0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Octomon | [('LEVEL', 21), ('DEF STAT', 95), ('AQUAN EXP', 550)]
+Gesomon | [('LEVEL', 21), ('ATK STAT', 95), ('AQUAN EXP', 550)]
+Dolphmon | [('LEVEL', 17), ('SPIRIT STAT', 100), ('AQUAN EXP', 500)]
+
+0x326df30
+Tsunomon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Garurumon | [('LEVEL', 19), ('FRIENDSHIP % STAT', 60), ('ATK STAT', 100)]
+Jungle Mojyamon | [('LEVEL', 17), ('BEAST EXP', 350), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e020
+Tokomon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+Angemon | [('LEVEL', 19), ('FRIENDSHIP % STAT', 70), ('HOLY EXP', 300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e090
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Birdramon | [('LEVEL', 19), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+Saberdramon | [('LEVEL', 18), ('SPEED STAT', 95), ('BIRD EXP', 210)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e100
+Tanemon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Togemon | [('LEVEL', 19), ('FRIENDSHIP % STAT', 60), ('ATK STAT', 95)]
+MoriShellmon | [('LEVEL', 22), ('DEF STAT', 105), ('BEAST EXP', 900)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e170
+Minomon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Kabuterimon | [('LEVEL', 21), ('INSECTPLANT EXP', 410), ('NONE', 0)]
+Sand Yanmamon | [('LEVEL', 18), ('DEF STAT', 90), ('INSECTPLANT EXP', 250)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e1e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Icemon | [('LEVEL', 19), ('DEF STAT', 90), ('AQUAN EXP', 400)]
+Golemon | [('LEVEL', 21), ('ATK STAT', 120), ('MACHINE EXP', 500)]
+Tsuchidarumon | [('LEVEL', 20), ('FRIENDSHIP % STAT', 70), ('BEFRIENDED DIGIMON ID', 236)]
+
+0x326e250
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Gekomon | [('LEVEL', 18), ('AQUAN EXP', 380), ('NONE', 0)]
+Geremon | [('LEVEL', 19), ('BEFRIENDED DIGIMON ID', 174), ('NONE', 0)]
+Numemon | [('LEVEL', 19), ('SPECIES EXP', 1400), ('NONE', 0)]
+
+0x326e2c0
+Poyomon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Ikkakumon | [('LEVEL', 21), ('FRIENDSHIP % STAT', 70), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e330
+Gummymon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+Unimon | [('LEVEL', 22), ('SPEED STAT', 90), ('NONE', 0)]
+Seasarmon | [('LEVEL', 24), ('DEF STAT', 120), ('HOLY EXP', 800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e420
+Pagumon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+Devimon | [('LEVEL', 21), ('DARK EXP', 450), ('NONE', 0)]
+Musyamon | [('LEVEL', 26), ('ATK STAT', 130), ('DARK EXP', 1200)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e490
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Tankmon | [('LEVEL', 19), ('ATK STAT', 110), ('NONE', 0)]
+Deputymon | [('LEVEL', 22), ('FRIENDSHIP % STAT', 70), ('MACHINE EXP', 600)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e500
+Kapurimon | [('LEVEL', 5), ('NONE', 0), ('NONE', 0)]
+Guardromon | [('LEVEL', 20), ('DEF STAT', 105), ('NONE', 0)]
+Hookmon | [('LEVEL', 22), ('MACHINE EXP', 450), ('AQUAN EXP', 300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e570
+Puttimon | [('LEVEL', 3), ('BEFRIENDED DIGIMON ID', 74), ('NONE', 0)]
+Gatomon | [('LEVEL', 18), ('FRIENDSHIP % STAT', 70), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e5e0
+Minomon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Stingmon | [('LEVEL', 23), ('DEF STAT', 110), ('SPEED STAT', 115)]
+Snimon | [('LEVEL', 19), ('ATK STAT', 90), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e650
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Aquilamon | [('LEVEL', 20), ('ATK STAT', 105), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e6c0
+Dorimon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+Ankylomon | [('LEVEL', 23), ('DEF STAT', 100), ('BEAST EXP', 500)]
+NiseDrimogemon | [('LEVEL', 19), ('DEF STAT', 90), ('APTITUDE STAT', 25)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e730
+Gummymon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+Gargomon | [('LEVEL', 20), ('FRIENDSHIP % STAT', 60), ('BEAST EXP', 480)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e820
+Kokomon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+Centarumon | [('LEVEL', 20), ('MACHINE EXP', 480), ('NONE', 0)]
+Wendigomon | [('LEVEL', 29), ('DARK EXP', 1800), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e890
+Gummymon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+Kyubimon | [('LEVEL', 23), ('SPIRIT STAT', 125), ('NONE', 0)]
+Sorcerymon | [('LEVEL', 25), ('FRIENDSHIP % STAT', 70), ('HOLY EXP', 700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e900
+Pagumon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+Vilemon | [('LEVEL', 23), ('DARK EXP', 950), ('NONE', 0)]
+Wizardmon | [('LEVEL', 25), ('FRIENDSHIP % STAT', 70), ('DARK EXP', 700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e970
+Tsumemon | [('LEVEL', 9), ('BEFRIENDED DIGIMON ID', 81), ('NONE', 0)]
+Kurisarimon | [('LEVEL', 27), ('DEF STAT', 110), ('BEFRIENDED DIGIMON ID', 123)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326e9e0
+Tokomon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+Peckmon | [('LEVEL', 20), ('SPEED STAT', 100), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326ea50
+Chicchimon | [('LEVEL', 5), ('BEFRIENDED DIGIMON ID', 65), ('NONE', 0)]
+Kiwimon | [('LEVEL', 18), ('DEF STAT', 80), ('INSECTPLANT EXP', 400)]
+Kokatorimon | [('LEVEL', 21), ('FRIENDSHIP % STAT', 70), ('DARK EXP', 370)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326eac0
+Tsunomon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Ogremon | [('LEVEL', 26), ('ATK STAT', 120), ('BEAST EXP', 750)]
+Minotarumon | [('LEVEL', 23), ('DEF STAT', 95), ('BEAST EXP', 360)]
+Nanimon | [('LEVEL', 20), ('FRIENDSHIP % STAT', 70), ('APTITUDE STAT', 28)]
+
+0x326eb30
+Wanyamon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Grizzmon | [('LEVEL', 19), ('BEAST EXP', 390), ('NONE', 0)]
+Mojyamon | [('LEVEL', 21), ('BEAST EXP', 220), ('AQUAN EXP', 180)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326ec20
+Kapurimon | [('LEVEL', 5), ('NONE', 0), ('NONE', 0)]
+Omekamon | [('LEVEL', 22), ('MACHINE EXP', 580), ('NONE', 0)]
+PlatinumSukamon | [('LEVEL', 25), ('DEF STAT', 120), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326ec90
+Dorimon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+Fugamon | [('LEVEL', 24), ('ATK STAT', 120), ('BEAST EXP', 450)]
+Apemon | [('LEVEL', 26), ('HOLY EXP', 750), ('BEFRIENDED DIGIMON ID', 209)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326ed00
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Hyogamon | [('LEVEL', 23), ('ATK STAT', 110), ('NONE', 0)]
+Frigimon | [('LEVEL', 21), ('FRIENDSHIP % STAT', 70), ('AQUAN EXP', 700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326ed70
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Coelamon | [('LEVEL', 18), ('ATK STAT', 95), ('AQUAN EXP', 410)]
+Shellmon | [('LEVEL', 23), ('BEAST EXP', 430), ('NONE', 0)]
+KaratsukiNumemon | [('LEVEL', 26), ('DEF STAT', 135), ('APTITUDE STAT', 30)]
+
+0x326ede0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Seadramon | [('LEVEL', 24), ('AQUAN EXP', 450), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326ee50
+Botamon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Monochromon | [('LEVEL', 19), ('DRAGON EXP', 220), ('NONE', 0)]
+DKTyrannomon | [('LEVEL', 21), ('ATK STAT', 100), ('DARK EXP', 1000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326eec0
+Chicchimon | [('LEVEL', 5), ('BEFRIENDED DIGIMON ID', 65), ('NONE', 0)]
+Diatrymon | [('LEVEL', 29), ('DEF STAT', 150), ('BIRD EXP', 2400)]
+Akatorimon | [('LEVEL', 21), ('FRIENDSHIP % STAT', 70), ('BIRD EXP', 300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326ef30
+Poyomon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Ebidramon | [('LEVEL', 27), ('DEF STAT', 140), ('DRAGON EXP', 1100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f020
+Tanemon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Veggiemon | [('LEVEL', 23), ('INSECTPLANT EXP', 500), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f090
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+IceDevimon | [('LEVEL', 25), ('DARK EXP', 350), ('NONE', 0)]
+Raremon | [('LEVEL', 22), ('DEF STAT', 90), ('MACHINE EXP', 440)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f100
+Budmon | [('LEVEL', 2), ('NONE', 0), ('NONE', 0)]
+Sunflowmon | [('LEVEL', 18), ('FRIENDSHIP % STAT', 70), ('INSECTPLANT EXP', 380)]
+Red Vegiemon | [('LEVEL', 22), ('APTITUDE STAT', 29), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f170
+Tanemon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Weedmon | [('LEVEL', 23), ('SPIRIT STAT', 95), ('NONE', 0)]
+Woodmon | [('LEVEL', 27), ('DEF STAT', 125), ('INSECTPLANT EXP', 1800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f1e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Mekanorimon | [('LEVEL', 20), ('MACHINE EXP', 410), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f250
+Kuramon | [('LEVEL', 3), ('BEFRIENDED DIGIMON ID', 73), ('NONE', 0)]
+Bakemon | [('LEVEL', 19), ('DARK EXP', 420), ('NONE', 0)]
+Devidramon | [('LEVEL', 22), ('DRAGON EXP', 350), ('DARK EXP', 300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f2c0
+Kapurimon | [('LEVEL', 5), ('NONE', 0), ('NONE', 0)]
+KnightChessmon(Black) | [('LEVEL', 21), ('SPEED STAT', 100), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f330
+Wanyamon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Gaogamon | [('LEVEL', 17), ('SPEED STAT', 90), ('BEAST EXP', 250)]
+Leomon | [('LEVEL', 28), ('ATK STAT', 150), ('SPIRIT STAT', 130)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f420
+Tokomon | [('LEVEL', 4), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f490
+Puttimon | [('LEVEL', 3), ('BEFRIENDED DIGIMON ID', 74), ('NONE', 0)]
+Reppamon | [('LEVEL', 27), ('SPEED STAT', 125), ('HOLY EXP', 800)]
+Starmon | [('LEVEL', 24), ('FRIENDSHIP % STAT', 70), ('SPIRIT STAT', 115)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f500
+Poyomon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Gawappamon | [('LEVEL', 19), ('MACHINE EXP', 370), ('NONE', 0)]
+Tortamon | [('LEVEL', 23), ('DEF STAT', 110), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f570
+Tsumemon | [('LEVEL', 9), ('BEFRIENDED DIGIMON ID', 81), ('NONE', 0)]
+Sangloupmon | [('LEVEL', 19), ('BEAST EXP', 500), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f5e0
+Puttimon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+KnightChessmon(White) | [('LEVEL', 21), ('SPEED STAT', 100), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f650
+Koromon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f6c0
+Minomon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+Yanmamon | [('LEVEL', 18), ('SPEED STAT', 75), ('INSECTPLANT EXP', 250)]
+Flymon | [('LEVEL', 19), ('INSECTPLANT EXP', 500), ('NONE', 0)]
+Sukamon | [('LEVEL', 18), ('SPECIES EXP', 1500), ('NONE', 0)]
+
+0x326f730
+Budmon | [('LEVEL', 2), ('NONE', 0), ('NONE', 0)]
+Ninjamon | [('LEVEL', 22), ('FRIENDSHIP % STAT', 70), ('SPEED STAT', 115)]
+Kogamon | [('LEVEL', 22), ('ATK STAT', 105), ('SPEED STAT', 110)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f820
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Clockmon | [('LEVEL', 33), ('APTITUDE STAT', 40), ('MACHINE EXP', 6000)]
+BomberNanimon | [('LEVEL', 24), ('FRIENDSHIP % STAT', 70), ('MACHINE EXP', 960)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f890
+Botamon | [('LEVEL', 3), ('NONE', 0), ('NONE', 0)]
+DarkLizardmon | [('LEVEL', 20), ('DARK EXP', 650), ('NONE', 0)]
+Flarerizamon | [('LEVEL', 20), ('DRAGON EXP', 650), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f900
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Thunderballmon | [('LEVEL', 23), ('MACHINE EXP', 460), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326f970
+Budmon | [('LEVEL', 2), ('NONE', 0), ('NONE', 0)]
+Kuwagamon | [('LEVEL', 20), ('INSECTPLANT EXP', 380), ('NONE', 0)]
+Dokugumon | [('LEVEL', 24), ('DARK EXP', 450), ('NONE', 0)]
+Roachmon | [('LEVEL', 17), ('SPEED STAT', 95), ('NONE', 0)]
+
+0x326f9e0
+Sunmon | [('LEVEL', 1), ('BEFRIENDED DIGIMON ID', 86), ('NONE', 0)]
+Firamon | [('LEVEL', 25), ('FRIENDSHIP % STAT', 70), ('BEAST EXP', 700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326fa50
+Moonmon | [('LEVEL', 1), ('BEFRIENDED DIGIMON ID', 87), ('NONE', 0)]
+Lekismon | [('LEVEL', 19), ('FRIENDSHIP % STAT', 70), ('DARK EXP', 330)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326fac0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326fb30
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326fc20
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326fc90
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326fd00
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326fd70
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326fde0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326fe50
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326fec0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x326ff30
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270020
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270090
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270100
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270170
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32701e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270250
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32702c0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270330
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270420
+ToyAgumon(Black) | [('LEVEL', 10), ('NONE', 0), ('NONE', 0)]
+EXTyrannomon | [('LEVEL', 34), ('DARK EXP', 4500), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270490
+Agumon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+MetalGreymon | [('LEVEL', 34), ('FRIENDSHIP % STAT', 70), ('DRAGON EXP', 3000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270500
+Guilmon | [('LEVEL', 11), ('BEFRIENDED DIGIMON ID', 100), ('NONE', 0)]
+Triceramon | [('LEVEL', 33), ('DEF STAT', 135), ('DRAGON EXP', 2000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270570
+DemiDevimon | [('LEVEL', 10), ('NONE', 0), ('NONE', 0)]
+Myotismon | [('LEVEL', 42), ('SPIRIT STAT', 195), ('DARK EXP', 10000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32705e0
+Monodramon | [('LEVEL', 15), ('DRAGON EXP', 300), ('NONE', 0)]
+Megadramon | [('LEVEL', 34), ('MACHINE EXP', 3600), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270650
+SnowAgumon | [('LEVEL', 12), ('NONE', 0), ('NONE', 0)]
+MegaSeadramon | [('LEVEL', 37), ('ATK STAT', 155), ('AQUAN EXP', 4000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32706c0
+Otamamon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270730
+Tentomon | [('LEVEL', 13), ('DEF STAT', 50), ('NONE', 0)]
+MegaKabuterimon(Red) | [('LEVEL', 36), ('FRIENDSHIP % STAT', 80), ('SPIRIT STAT', 170)]
+Megakabuterimon(Blue) | [('LEVEL', 33), ('SPIRIT STAT', 140), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270820
+Gabumon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+WarGarurumon(Blue) | [('LEVEL', 35), ('SPEED STAT', 170), ('BEAST EXP', 4500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270890
+Patamon | [('LEVEL', 8), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+MagnaAngemon | [('LEVEL', 34), ('SPIRIT STAT', 160), ('HOLY EXP', 3100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270900
+Floramon | [('LEVEL', 12), ('INSECTPLANT EXP', 100), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270970
+Goburimon | [('LEVEL', 12), ('ATK STAT', 60), ('NONE', 0)]
+WarGarurumon(Black) | [('LEVEL', 41), ('SPEED STAT', 190), ('DARK EXP', 6500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32709e0
+Tsukaimon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+Phantomon | [('LEVEL', 34), ('DARK EXP', 4200), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270a50
+Kunemon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+Garbagemon | [('LEVEL', 35), ('ATK STAT', 170), ('MACHINE EXP', 5000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270ac0
+Penguinmon | [('LEVEL', 10), ('AQUAN EXP', 100), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270b30
+Gaomon | [('LEVEL', 7), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+Grapleomon | [('LEVEL', 39), ('SPEED STAT', 190), ('MACHINE EXP', 5500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270c20
+DoKunemon | [('LEVEL', 10), ('INSECTPLANT EXP', 130), ('NONE', 0)]
+Okuwamon | [('LEVEL', 35), ('DEF STAT', 145), ('INSECTPLANT EXP', 4000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270c90
+Gizamon | [('LEVEL', 13), ('BEAST EXP', 150), ('NONE', 0)]
+Datamon | [('LEVEL', 35), ('MACHINE EXP', 4400), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270d00
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270d70
+Otamamon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+ShogunGekomon | [('LEVEL', 32), ('FRIENDSHIP % STAT', 70), ('MACHINE EXP', 2900)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270de0
+Salamon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+Angewomon | [('LEVEL', 35), ('ATK STAT', 160), ('HOLY EXP', 2700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270e50
+Impmon | [('LEVEL', 15), ('SPIRIT STAT', 80), ('DARK EXP', 490)]
+Mummymon | [('LEVEL', 36), ('SPIRIT STAT', 180), ('DARK EXP', 5100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270ec0
+Palmon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+Lillymon | [('LEVEL', 33), ('FRIENDSHIP % STAT', 80), ('INSECTPLANT EXP', 3600)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3270f30
+Hagurumon | [('LEVEL', 10), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+Andromon | [('LEVEL', 35), ('FRIENDSHIP % STAT', 80), ('ATK STAT', 165)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271020
+Veemon | [('LEVEL', 10), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271090
+Wormmon | [('LEVEL', 10), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271100
+Biyomon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+Garudamon | [('LEVEL', 32), ('FRIENDSHIP % STAT', 80), ('BIRD EXP', 2700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271170
+Armadillomon | [('LEVEL', 11), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32711e0
+Terriermon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+Rapidmon | [('LEVEL', 33), ('SPEED STAT', 145), ('MACHINE EXP', 3500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271250
+Guilmon | [('LEVEL', 11), ('BEFRIENDED DIGIMON ID', 100), ('NONE', 0)]
+WarGrowlmon | [('LEVEL', 36), ('SPIRIT STAT', 130), ('MACHINE EXP', 2100)]
+BlackWarGrowlmon  | [('LEVEL', 40), ('DARK EXP', 3600), ('MACHINE EXP', 3300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32712c0
+Renamon | [('LEVEL', 12), ('SPEED STAT', 70), ('NONE', 0)]
+Taomon | [('LEVEL', 36), ('FRIENDSHIP % STAT', 80), ('SPIRIT STAT', 185)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271330
+Keramon | [('LEVEL', 18), ('DARK EXP', 450), ('BEFRIENDED DIGIMON ID', 123)]
+Infermon | [('LEVEL', 36), ('ATK STAT', 200), ('NONE', 0)]
+Argomon Ultimate | [('LEVEL', 48), ('SPIRIT STAT', 320), ('INSECTPLANT EXP', 20000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271420
+Tapirmon | [('LEVEL', 16), ('HOLY EXP', 470), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271490
+Impmon | [('LEVEL', 15), ('SPIRIT STAT', 80), ('DARK EXP', 490)]
+LadyDevimon | [('LEVEL', 39), ('ATK STAT', 185), ('DARK EXP', 6200)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271500
+Hawkmon | [('LEVEL', 10), ('FRIENDSHIP % STAT', 70), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271570
+DoKunemon | [('LEVEL', 10), ('INSECTPLANT EXP', 130), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32715e0
+Monodramon | [('LEVEL', 15), ('DRAGON EXP', 300), ('NONE', 0)]
+Cyberdramon | [('LEVEL', 38), ('ATK STAT', 195), ('MACHINE EXP', 3800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271650
+Hagurumon | [('LEVEL', 10), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32716c0
+Kumamon | [('LEVEL', 10), ('NONE', 0), ('NONE', 0)]
+Monzaemon | [('LEVEL', 33), ('FRIENDSHIP % STAT', 80), ('HOLY EXP', 4000)]
+Pandamon | [('LEVEL', 36), ('BEAST EXP', 8000), ('BEFRIENDED DIGIMON ID', 329)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271730
+Dorumon | [('LEVEL', 8), ('BEAST EXP', 100), ('NONE', 0)]
+DoruGreymon | [('LEVEL', 38), ('DRAGON EXP', 4800), ('MACHINE EXP', 3000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271820
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271890
+Shamamon | [('LEVEL', 14), ('SPIRIT STAT', 75), ('NONE', 0)]
+Kyukimon | [('LEVEL', 34), ('SPEED STAT', 180), ('BEAST EXP', 4000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271900
+Kudamon | [('LEVEL', 15), ('APTITUDE STAT', 25), ('BEFRIENDED DIGIMON ID', 145)]
+SuperStarmon | [('LEVEL', 41), ('ATK STAT', 190), ('HOLY EXP', 8800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271970
+Solarmon | [('LEVEL', 11), ('MACHINE EXP', 250), ('NONE', 0)]
+Giromon | [('LEVEL', 38), ('ATK STAT', 175), ('MACHINE EXP', 4000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32719e0
+Penguinmon | [('LEVEL', 10), ('AQUAN EXP', 100), ('NONE', 0)]
+Deramon | [('LEVEL', 36), ('INSECTPLANT EXP', 4000), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271a50
+Tapirmon | [('LEVEL', 16), ('HOLY EXP', 470), ('NONE', 0)]
+Piximon | [('LEVEL', 33), ('SPIRIT STAT', 145), ('HOLY EXP', 4300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271ac0
+Renamon | [('LEVEL', 12), ('SPEED STAT', 70), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271b30
+BlackAgumon | [('LEVEL', 7), ('ATK STAT', 75), ('NONE', 0)]
+SkullGreymon | [('LEVEL', 42), ('DARK EXP', 7000), ('BEFRIENDED DIGIMON ID', 291)]
+MetalTyrannomon | [('LEVEL', 34), ('MACHINE EXP', 5500), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271c20
+Muchomon | [('LEVEL', 11), ('NONE', 0), ('NONE', 0)]
+Parrotmon | [('LEVEL', 35), ('HOLY EXP', 2200), ('BIRD EXP', 3300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271c90
+Kotemon | [('LEVEL', 12), ('ATK STAT', 60), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271d00
+Gomamon | [('LEVEL', 11), ('AQUAN EXP', 100), ('NONE', 0)]
+Zudomon | [('LEVEL', 32), ('ATK STAT', 160), ('AQUAN EXP', 4100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271d70
+Goburimon | [('LEVEL', 12), ('ATK STAT', 60), ('NONE', 0)]
+Etemon | [('LEVEL', 34), ('SPIRIT STAT', 135), ('BEAST EXP', 3800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271de0
+Gotsumon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+Meteormon | [('LEVEL', 37), ('DEF STAT', 210), ('SPEED STAT', 175)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271e50
+Candlemon | [('LEVEL', 13), ('DARK EXP', 120), ('NONE', 0)]
+Volcanomon | [('LEVEL', 36), ('ATK STAT', 160), ('DARK EXP', 3400)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271ec0
+Candlemon | [('LEVEL', 13), ('DARK EXP', 120), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3271f30
+Agumon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+RiseGreymon | [('LEVEL', 35), ('DRAGON EXP', 2500), ('MACHINE EXP', 2500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272020
+Gaomon | [('LEVEL', 7), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+MachGaogamon | [('LEVEL', 33), ('FRIENDSHIP % STAT', 80), ('MACHINE EXP', 2800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272090
+Muchomon | [('LEVEL', 11), ('NONE', 0), ('NONE', 0)]
+Sinduramon | [('LEVEL', 40), ('BIRD EXP', 8000), ('BEFRIENDED DIGIMON ID', 333)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272100
+Kudamon | [('LEVEL', 15), ('APTITUDE STAT', 25), ('BEFRIENDED DIGIMON ID', 145)]
+Tyilinmon | [('LEVEL', 43), ('SPIRIT STAT', 210), ('HOLY EXP', 7000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272170
+Lalamon | [('LEVEL', 7), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+Lilamon | [('LEVEL', 35), ('FRIENDSHIP % STAT', 80), ('SPEED STAT', 135)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32721e0
+Kamemon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+Shaujinmon | [('LEVEL', 34), ('SPIRIT STAT', 155), ('AQUAN EXP', 3600)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272250
+Dracmon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+Matadormon | [('LEVEL', 35), ('SPEED STAT', 175), ('DARK EXP', 3900)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32722c0
+Falcomon | [('LEVEL', 12), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+Yatagaramon | [('LEVEL', 37), ('FRIENDSHIP % STAT', 80), ('BIRD EXP', 3500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272330
+Dorumon | [('LEVEL', 8), ('BEAST EXP', 100), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272420
+Armadillomon | [('LEVEL', 11), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272490
+Palmon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272500
+Lopmon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+Antylamon | [('LEVEL', 41), ('FRIENDSHIP % STAT', 80), ('SPIRIT STAT', 190)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272570
+Shamamon | [('LEVEL', 14), ('SPIRIT STAT', 75), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32725e0
+Gotsumon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272650
+Kamemon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+Brachiomon | [('LEVEL', 38), ('AQUAN EXP', 7500), ('BEFRIENDED DIGIMON ID', 374)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32726c0
+Crabmon | [('LEVEL', 16), ('DEF STAT', 75), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272730
+Betamon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272820
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272890
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272900
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272970
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32729e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272a50
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272ac0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272b30
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272c20
+Betamon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272c90
+Syakomon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+Scorpiomon | [('LEVEL', 31), ('SPIRIT STAT', 130), ('AQUAN EXP', 3200)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272d00
+Syakomon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272d70
+Snow Goblimon | [('LEVEL', 10), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272de0
+Otamamon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272e50
+Snow Goblimon | [('LEVEL', 10), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272ec0
+Syakomon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+Digitamamon | [('LEVEL', 38), ('HOLY EXP', 3100), ('BEFRIENDED DIGIMON ID', 111)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3272f30
+Gizamon | [('LEVEL', 13), ('BEAST EXP', 150), ('NONE', 0)]
+Marine Devimon | [('LEVEL', 36), ('DARK EXP', 2100), ('AQUAN EXP', 2700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273020
+Betamon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+Whamon (Ultimate) | [('LEVEL', 32), ('AQUAN EXP', 6000), ('NONE', 0)]
+Divermon | [('LEVEL', 36), ('MACHINE EXP', 2900), ('BEFRIENDED DIGIMON ID', 336)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273090
+Biyomon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+Karatenmon | [('LEVEL', 33), ('SPIRIT STAT', 170), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273100
+Aruraumon | [('LEVEL', 14), ('SPECIES EXP', 1100), ('NONE', 0)]
+Cherrymon | [('LEVEL', 41), ('ATK STAT', 200), ('SPIRIT STAT', 210)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273170
+Wormmon | [('LEVEL', 10), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32731e0
+Kunemon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+Dinobeemon | [('LEVEL', 41), ('DRAGON EXP', 8800), ('BEFRIENDED DIGIMON ID', 319)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273250
+Kunemon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32732c0
+Tentomon | [('LEVEL', 13), ('DEF STAT', 50), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273330
+Lalamon | [('LEVEL', 7), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273420
+Aruraumon | [('LEVEL', 14), ('SPECIES EXP', 1100), ('NONE', 0)]
+Blossomon | [('LEVEL', 34), ('ATK STAT', 140), ('AQUAN EXP', 3200)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273490
+Mushroomon | [('LEVEL', 13), ('ATK STAT', 65), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273500
+Mushroomon | [('LEVEL', 13), ('ATK STAT', 65), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273570
+Kotemon | [('LEVEL', 12), ('ATK STAT', 60), ('NONE', 0)]
+Tekkamon | [('LEVEL', 37), ('ATK STAT', 170), ('SPEED STAT', 150)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32735e0
+Solarmon | [('LEVEL', 11), ('MACHINE EXP', 250), ('NONE', 0)]
+Knightmon | [('LEVEL', 40), ('ATK STAT', 200), ('DEF STAT', 180)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273650
+Kokuwamon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+Mamemon | [('LEVEL', 33), ('ATK STAT', 150), ('SPEED STAT', 140)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32736c0
+ToyAgumon | [('LEVEL', 10), ('NONE', 0), ('NONE', 0)]
+MetalMamemon | [('LEVEL', 34), ('ATK STAT', 165), ('MACHINE EXP', 3300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273730
+Goburimon | [('LEVEL', 12), ('ATK STAT', 60), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273820
+Gotsumon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273890
+BlackAgumon | [('LEVEL', 7), ('ATK STAT', 75), ('NONE', 0)]
+Vermilimon | [('LEVEL', 37), ('DEF STAT', 175), ('DRAGON EXP', 3500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273900
+Kumamon | [('LEVEL', 10), ('NONE', 0), ('NONE', 0)]
+Mammothmon | [('LEVEL', 35), ('ATK STAT', 180), ('DEF STAT', 185)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273970
+Gabumon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32739e0
+ToyAgumon | [('LEVEL', 10), ('NONE', 0), ('NONE', 0)]
+MameTyramon | [('LEVEL', 37), ('DEF STAT', 170), ('DRAGON EXP', 3900)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273a50
+Lopmon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+BlackRapidmon | [('LEVEL', 33), ('SPEED STAT', 145), ('MACHINE EXP', 3500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273ac0
+Tsukaimon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+Kimeramon | [('LEVEL', 44), ('DARK EXP', 11000), ('BEFRIENDED DIGIMON ID', 337)]
+Gigadramon | [('LEVEL', 40), ('ATK STAT', 195), ('MACHINE EXP', 4400)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273b30
+DoKunemon | [('LEVEL', 8), ('INSECTPLANT EXP', 130), ('NONE', 0)]
+Arukenimon | [('LEVEL', 40), ('SPIRIT STAT', 220), ('DARK EXP', 7500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273c20
+Veemon | [('LEVEL', 10), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+AeroVeedramon | [('LEVEL', 36), ('ATK STAT', 190), ('DRAGON EXP', 4100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273c90
+DemiDevimon | [('LEVEL', 10), ('NONE', 0), ('NONE', 0)]
+Vajramon | [('LEVEL', 35), ('DEF STAT', 160), ('BEAST EXP', 3700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273d00
+PawnChessmon(White) | [('LEVEL', 11), ('MACHINE EXP', 200), ('NONE', 0)]
+BishopChessmon | [('LEVEL', 34), ('ATK STAT', 175), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273d70
+PawnChessmon(Black) | [('LEVEL', 11), ('MACHINE EXP', 200), ('NONE', 0)]
+RookChessmon | [('LEVEL', 34), ('DEF STAT', 175), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273de0
+Coronamon | [('LEVEL', 11), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+Flaremon | [('LEVEL', 40), ('FRIENDSHIP % STAT', 80), ('SPIRIT STAT', 140)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273e50
+Lunamon | [('LEVEL', 9), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+Crescemon | [('LEVEL', 33), ('FRIENDSHIP % STAT', 80), ('DARK EXP', 2800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273ec0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3273f30
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274020
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274090
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274100
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274170
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32741e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274250
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32742c0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274330
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274420
+DarkLizardmon | [('LEVEL', 20), ('DARK EXP', 650), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274490
+Greymon | [('LEVEL', 18), ('DRAGON EXP', 280), ('NONE', 0)]
+WarGreymon | [('LEVEL', 52), ('FRIENDSHIP % STAT', 90), ('BEFRIENDED DIGIMON ID', 98)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274500
+Grizzmon | [('LEVEL', 19), ('BEAST EXP', 390), ('NONE', 0)]
+Babamon | [('LEVEL', 48), ('SPIRIT STAT', 220), ('HOLY EXP', 8000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274570
+DKTyrannomon | [('LEVEL', 21), ('ATK STAT', 100), ('DARK EXP', 1000)]
+MachineDramon | [('LEVEL', 55), ('ATK STAT', 280), ('BEFRIENDED DIGIMON ID', 462)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32745e0
+Tankmon | [('LEVEL', 19), ('ATK STAT', 110), ('NONE', 0)]
+PrinceMamemon | [('LEVEL', 46), ('SPIRIT STAT', 220), ('MACHINE EXP', 9300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274650
+Guardromon | [('LEVEL', 20), ('DEF STAT', 105), ('NONE', 0)]
+HiAndromon | [('LEVEL', 50), ('SPIRIT STAT', 250), ('MACHINE EXP', 15000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32746c0
+Minotarumon | [('LEVEL', 23), ('DEF STAT', 95), ('BEAST EXP', 360)]
+MetalEtemon | [('LEVEL', 46), ('DEF STAT', 200), ('BEAST EXP', 10000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274730
+Airdramon | [('LEVEL', 21), ('SPECIES EXP', 4000), ('BEFRIENDED DIGIMON ID', 172)]
+Dark Dramon | [('LEVEL', 52), ('DARK EXP', 12000), ('MACHINE EXP', 9000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274820
+Unimon | [('LEVEL', 22), ('SPEED STAT', 90), ('NONE', 0)]
+Jijimon | [('LEVEL', 48), ('ATK STAT', 220), ('HOLY EXP', 8000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274890
+KaratsukiNumemon | [('LEVEL', 26), ('DEF STAT', 135), ('APTITUDE STAT', 30)]
+Lampmon | [('LEVEL', 49), ('DEF STAT', 220), ('HOLY EXP', 11500)]
+Devitamamon | [('LEVEL', 50), ('ATK STAT', 250), ('DARK EXP', 18000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274900
+Mojyamon | [('LEVEL', 21), ('BEAST EXP', 220), ('AQUAN EXP', 180)]
+Skull Mammothmon | [('LEVEL', 49), ('DARK EXP', 6000), ('BEAST EXP', 8000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274970
+Kabuterimon | [('LEVEL', 21), ('INSECTPLANT EXP', 410), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32749e0
+Kuwagamon | [('LEVEL', 20), ('INSECTPLANT EXP', 380), ('NONE', 0)]
+GrandisKuwagamon | [('LEVEL', 49), ('ATK STAT', 255), ('INSECTPLANT EXP', 17000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274a50
+Gekomon | [('LEVEL', 18), ('AQUAN EXP', 380), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274ac0
+Gatomon | [('LEVEL', 18), ('FRIENDSHIP % STAT', 70), ('NONE', 0)]
+Ophanimon | [('LEVEL', 64), ('SPIRIT STAT', 355), ('HOLY EXP', 27000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274b30
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274c20
+Coelamon | [('LEVEL', 18), ('ATK STAT', 95), ('AQUAN EXP', 410)]
+Pukumon | [('LEVEL', 45), ('ATK STAT', 200), ('AQUAN EXP', 9900)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274c90
+Seadramon | [('LEVEL', 24), ('AQUAN EXP', 450), ('NONE', 0)]
+MetalSeadramon | [('LEVEL', 55), ('MACHINE EXP', 10000), ('AQUAN EXP', 11000)]
+GigaSeadramon | [('LEVEL', 59), ('AQUAN EXP', 25000), ('BEFRIENDED DIGIMON ID', 406)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274d00
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Neptunmon | [('LEVEL', 62), ('SPIRIT STAT', 340), ('AQUAN EXP', 44000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274d70
+Ogremon | [('LEVEL', 26), ('ATK STAT', 120), ('BEAST EXP', 750)]
+Gulfmon  | [('LEVEL', 56), ('DARK EXP', 15000), ('BEAST EXP', 10000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274de0
+Garurumon | [('LEVEL', 19), ('FRIENDSHIP % STAT', 60), ('ATK STAT', 100)]
+MetalGarurumon | [('LEVEL', 52), ('FRIENDSHIP % STAT', 90), ('BEFRIENDED DIGIMON ID', 103)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274e50
+Devimon | [('LEVEL', 21), ('DARK EXP', 450), ('NONE', 0)]
+VenomMyotismon | [('LEVEL', 66), ('BEAST EXP', 6666), ('DIGIMON ID IN PARTY', 112)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274ec0
+Vilemon | [('LEVEL', 23), ('DARK EXP', 950), ('NONE', 0)]
+Lilithmon | [('LEVEL', 64), ('SPIRIT STAT', 300), ('DARK EXP', 32000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3274f30
+Birdramon | [('LEVEL', 19), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+Gryphonmon  | [('LEVEL', 47), ('ATK STAT', 240), ('BEAST EXP', 8000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275020
+Weedmon | [('LEVEL', 23), ('SPIRIT STAT', 95), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275090
+Togemon | [('LEVEL', 19), ('FRIENDSHIP % STAT', 60), ('ATK STAT', 95)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275100
+Kabuterimon | [('LEVEL', 21), ('INSECTPLANT EXP', 410), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275170
+Raremon | [('LEVEL', 22), ('DEF STAT', 90), ('MACHINE EXP', 440)]
+Parasimon | [('LEVEL', 48), ('APTITUDE STAT', 52), ('DARK EXP', 8800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32751e0
+Dinohumon | [('LEVEL', 24), ('DRAGON EXP', 900), ('NONE', 0)]
+Justimon | [('LEVEL', 51), ('SPIRIT STAT', 250), ('MACHINE EXP', 18000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275250
+Angemon | [('LEVEL', 19), ('FRIENDSHIP % STAT', 70), ('HOLY EXP', 300)]
+SL Angemon | [('LEVEL', 48), ('ATK STAT', 250), ('MACHINE EXP', 8500)]
+Seraphimon | [('LEVEL', 66), ('SPIRIT STAT', 380), ('HOLY EXP', 77777)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32752c0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Imperialdramon Dragon Mode | [('LEVEL', 56), ('DRAGON EXP', 22000), ('BEFRIENDED DIGIMON ID', 75)]
+Imperialdramon Fighter Mode | [('LEVEL', 60), ('FRIENDSHIP % STAT', 90), ('BEFRIENDED DIGIMON ID', 417)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275330
+Flymon | [('LEVEL', 19), ('INSECTPLANT EXP', 500), ('NONE', 0)]
+Imperialdramon Dragon Mode(Black) | [('LEVEL', 60), ('ATK STAT', 315), ('DRAGON EXP', 20000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275420
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275490
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275500
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275570
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32755e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275650
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32756c0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275730
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275820
+Wendigomon | [('LEVEL', 29), ('DARK EXP', 1800), ('NONE', 0)]
+Cherubimon (Good) | [('LEVEL', 62), ('SPIRIT STAT', 360), ('HOLY EXP', 30000)]
+Cherubimon (Evil) | [('LEVEL', 62), ('ATK STAT', 300), ('DARK EXP', 23000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275890
+Dokugumon | [('LEVEL', 24), ('DARK EXP', 450), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275900
+Wizardmon | [('LEVEL', 25), ('FRIENDSHIP % STAT', 70), ('DARK EXP', 700)]
+Pharaohmon | [('LEVEL', 50), ('HOLY EXP', 9000), ('DARK EXP', 9000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275970
+Growlmon | [('LEVEL', 21), ('ATK STAT', 105), ('BEFRIENDED DIGIMON ID', 100)]
+Gallantmon | [('LEVEL', 60), ('FRIENDSHIP % STAT', 90), ('BEFRIENDED DIGIMON ID', 475)]
+Megidramon | [('LEVEL', 48), ('DARK EXP', 9000), ('BEFRIENDED DIGIMON ID', 100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32759e0
+Gargomon | [('LEVEL', 20), ('FRIENDSHIP % STAT', 60), ('BEAST EXP', 480)]
+Mega Gargomon | [('LEVEL', 50), ('HOLY EXP', 8000), ('MACHINE EXP', 8000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275a50
+Kyubimon | [('LEVEL', 23), ('SPIRIT STAT', 125), ('NONE', 0)]
+Sakuyamon | [('LEVEL', 52), ('HOLY EXP', 16000), ('BEFRIENDED DIGIMON ID', 460)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275ac0
+Akatorimon | [('LEVEL', 21), ('FRIENDSHIP % STAT', 70), ('BIRD EXP', 300)]
+Eaglemon | [('LEVEL', 51), ('DEF STAT', 265), ('HOLY EXP', 7500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275b30
+Kurisarimon | [('LEVEL', 27), ('DEF STAT', 110), ('BEFRIENDED DIGIMON ID', 123)]
+Diaboromon | [('LEVEL', 45), ('DARK EXP', 25000), ('BEFRIENDED DIGIMON ID', 123)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275c20
+Centarumon | [('LEVEL', 20), ('MACHINE EXP', 480), ('NONE', 0)]
+Black SaintGargomon | [('LEVEL', 50), ('DARK EXP', 8000), ('MACHINE EXP', 8000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275c90
+Grizzmon | [('LEVEL', 19), ('BEAST EXP', 390), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275d00
+IceDevimon | [('LEVEL', 25), ('DARK EXP', 350), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275d70
+Saberdramon | [('LEVEL', 18), ('SPEED STAT', 95), ('BIRD EXP', 210)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275de0
+Apemon | [('LEVEL', 26), ('HOLY EXP', 750), ('BEFRIENDED DIGIMON ID', 209)]
+Kuzuhamon | [('LEVEL', 48), ('HOLY EXP', 9000), ('BEFRIENDED DIGIMON ID', 460)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275e50
+Diatrymon | [('LEVEL', 29), ('DEF STAT', 150), ('BIRD EXP', 2400)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275ec0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3275f30
+Dorugamon | [('LEVEL', 24), ('ATK STAT', 125), ('BEAST EXP', 800)]
+Dorugoramon | [('LEVEL', 54), ('ATK STAT', 265), ('SPECIES EXP', 57000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276020
+Dolphmon | [('LEVEL', 17), ('SPIRIT STAT', 100), ('AQUAN EXP', 500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276090
+Devidramon | [('LEVEL', 22), ('DRAGON EXP', 350), ('DARK EXP', 300)]
+Moon=Millenniummon   | [('LEVEL', 66), ('SPIRIT STAT', 370), ('BEFRIENDED DIGIMON ID', 473)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276100
+Tyrannomon | [('LEVEL', 21), ('DRAGON EXP', 340), ('NONE', 0)]
+Cannondramon | [('LEVEL', 47), ('ATK STAT', 255), ('MACHINE EXP', 12500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276170
+Kiwimon | [('LEVEL', 18), ('DEF STAT', 80), ('INSECTPLANT EXP', 400)]
+Phoenixmon | [('LEVEL', 52), ('HOLY EXP', 11000), ('BIRD EXP', 11000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32761e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Valkyrimon | [('LEVEL', 52), ('SPEED STAT', 260), ('HOLY EXP', 12000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276250
+Starmon | [('LEVEL', 24), ('FRIENDSHIP % STAT', 70), ('SPIRIT STAT', 115)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32762c0
+Growlmon | [('LEVEL', 21), ('ATK STAT', 105), ('BEFRIENDED DIGIMON ID', 100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276330
+Ikkakumon | [('LEVEL', 21), ('FRIENDSHIP % STAT', 70), ('NONE', 0)]
+Vikemon | [('LEVEL', 50), ('DEF STAT', 230), ('SPIRIT STAT', 230)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276420
+Dolphmon | [('LEVEL', 17), ('SPIRIT STAT', 100), ('AQUAN EXP', 500)]
+MarineAngemon | [('LEVEL', 47), ('HOLY EXP', 8000), ('AQUAN EXP', 13000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276490
+Thunderballmon | [('LEVEL', 23), ('MACHINE EXP', 460), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276500
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276570
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32765e0
+Icemon | [('LEVEL', 19), ('DEF STAT', 90), ('AQUAN EXP', 400)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276650
+Devidramon | [('LEVEL', 22), ('DRAGON EXP', 350), ('DARK EXP', 300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32766c0
+GeoGreymon | [('LEVEL', 20), ('FRIENDSHIP % STAT', 60), ('DEF STAT', 90)]
+ShineGreymon | [('LEVEL', 54), ('ATK STAT', 270), ('HOLY EXP', 13000)]
+DotShineGreymon | [('LEVEL', 60), ('MACHINE EXP', 30000), ('BEFRIENDED DIGIMON ID', 493)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276730
+Gaogamon | [('LEVEL', 17), ('SPEED STAT', 90), ('BEAST EXP', 250)]
+MirageGaogamon | [('LEVEL', 53), ('ATK STAT', 235), ('SPEED STAT', 280)]
+DotMirageGaogamon | [('LEVEL', 60), ('MACHINE EXP', 30000), ('BEFRIENDED DIGIMON ID', 494)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276820
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276890
+Reppamon | [('LEVEL', 27), ('SPEED STAT', 125), ('HOLY EXP', 800)]
+Sleipmon | [('LEVEL', 65), ('ATK STAT', 370), ('HOLY EXP', 48000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276900
+Sunflowmon | [('LEVEL', 18), ('FRIENDSHIP % STAT', 70), ('INSECTPLANT EXP', 380)]
+Rosemon | [('LEVEL', 50), ('ATK STAT', 225), ('INSECTPLANT EXP', 17000)]
+Lotosmon | [('LEVEL', 57), ('INSECTPLANT EXP', 29000), ('BEFRIENDED DIGIMON ID', 411)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276970
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32769e0
+Sangloupmon | [('LEVEL', 19), ('BEAST EXP', 500), ('NONE', 0)]
+Piedmon | [('LEVEL', 55), ('BEFRIENDED DIGIMON ID', 407), ('BEFRIENDED DIGIMON ID', 410)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276a50
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276ac0
+Woodmon | [('LEVEL', 27), ('DEF STAT', 125), ('INSECTPLANT EXP', 1800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276b30
+Sukamon | [('LEVEL', 18), ('SPECIES EXP', 1500), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276c20
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Creepymon | [('LEVEL', 67), ('ATK STAT', 390), ('DARK EXP', 50000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276c90
+Deputymon | [('LEVEL', 22), ('FRIENDSHIP % STAT', 70), ('MACHINE EXP', 600)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276d00
+BomberNanimon | [('LEVEL', 24), ('FRIENDSHIP % STAT', 70), ('MACHINE EXP', 960)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276d70
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Ebemon | [('LEVEL', 47), ('ATK STAT', 245), ('MACHINE EXP', 11000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276de0
+DKTyrannomon | [('LEVEL', 21), ('ATK STAT', 100), ('DARK EXP', 1000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276e50
+Omekamon | [('LEVEL', 22), ('MACHINE EXP', 580), ('NONE', 0)]
+Puppetmon | [('LEVEL', 55), ('MACHINE EXP', 20000), ('BEFRIENDED DIGIMON ID', 414)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276ec0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3276f30
+Mekanorimon | [('LEVEL', 20), ('MACHINE EXP', 410), ('NONE', 0)]
+Ghoulmon | [('LEVEL', 49), ('DEF STAT', 230), ('SPIRIT STAT', 230)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277020
+Monochromon | [('LEVEL', 19), ('DRAGON EXP', 220), ('NONE', 0)]
+BlackWarGreymon | [('LEVEL', 58), ('SPIRIT STAT', 290), ('DARK EXP', 21000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277090
+Bakemon | [('LEVEL', 19), ('DARK EXP', 420), ('NONE', 0)]
+Ghoulmon (Black) | [('LEVEL', 49), ('ATK STAT', 230), ('DARK EXP', 10500)]
+Apocalymon | [('LEVEL', 71), ('SPECIES EXP', 44444), ('BEFRIENDED DIGIMON ID', 454)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277100
+Musyamon | [('LEVEL', 26), ('ATK STAT', 130), ('DARK EXP', 1200)]
+Zanbamon | [('LEVEL', 47), ('SPEED STAT', 240), ('DARK EXP', 13000)]
+Boltmon | [('LEVEL', 46), ('MACHINE EXP', 12500), ('BEFRIENDED DIGIMON ID', 438)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277170
+Veedramon | [('LEVEL', 18), ('ATK STAT', 90), ('DRAGON EXP', 340)]
+Goldramon | [('LEVEL', 63), ('HOLY EXP', 45000), ('BEFRIENDED DIGIMON ID', 172)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32771e0
+Leomon | [('LEVEL', 28), ('ATK STAT', 150), ('SPIRIT STAT', 130)]
+SaberLeomon | [('LEVEL', 57), ('ATK STAT', 290), ('BEAST EXP', 20000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277250
+Clockmon | [('LEVEL', 33), ('APTITUDE STAT', 40), ('MACHINE EXP', 6000)]
+Alphamon | [('LEVEL', 65), ('HOLY EXP', 50000), ('BEFRIENDED DIGIMON ID', 260)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32772c0
+Tortamon | [('LEVEL', 23), ('DEF STAT', 110), ('NONE', 0)]
+Preciomon | [('LEVEL', 47), ('AQUAN EXP', 17500), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277330
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277420
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277490
+Gawappamon | [('LEVEL', 19), ('MACHINE EXP', 370), ('NONE', 0)]
+JumboGamemon | [('LEVEL', 51), ('ATK STAT', 270), ('MACHINE EXP', 9600)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277500
+Peckmon | [('LEVEL', 20), ('SPEED STAT', 100), ('NONE', 0)]
+Ravemon | [('LEVEL', 50), ('SPEED STAT', 255), ('MACHINE EXP', 10000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277570
+KnightChessmon(White) | [('LEVEL', 21), ('SPEED STAT', 100), ('NONE', 0)]
+KingChessmon | [('LEVEL', 50), ('APTITUDE STAT', 55), ('MACHINE EXP', 13000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32775e0
+KnightChessmon(Black) | [('LEVEL', 21), ('SPEED STAT', 100), ('NONE', 0)]
+QueenChessmon | [('LEVEL', 50), ('SPIRIT STAT', 220), ('MACHINE EXP', 13000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277650
+Firamon | [('LEVEL', 25), ('FRIENDSHIP % STAT', 70), ('BEAST EXP', 700)]
+Apollomon | [('LEVEL', 55), ('FRIENDSHIP % STAT', 100), ('HOLY EXP', 17500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32776c0
+Lekismon | [('LEVEL', 19), ('FRIENDSHIP % STAT', 70), ('DARK EXP', 330)]
+Dianamon | [('LEVEL', 50), ('FRIENDSHIP % STAT', 100), ('DARK EXP', 14500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277730
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277820
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277890
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277900
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277970
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32779e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277a50
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277ac0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277b30
+Kurisarimon | [('LEVEL', 27), ('DEF STAT', 110), ('BEFRIENDED DIGIMON ID', 123)]
+Argomon Mega | [('LEVEL', 62), ('ATK STAT', 400), ('DARK EXP', 40000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277c20
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277c90
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277d00
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277d70
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277de0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277e50
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277ec0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3277f30
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278020
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278090
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278100
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278170
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32781e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278250
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32782c0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278330
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278420
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278490
+Digitamamon | [('LEVEL', 38), ('HOLY EXP', 3100), ('BEFRIENDED DIGIMON ID', 111)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278500
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278570
+Grapleomon | [('LEVEL', 39), ('SPEED STAT', 190), ('MACHINE EXP', 5500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32785e0
+Etemon | [('LEVEL', 34), ('SPIRIT STAT', 135), ('BEAST EXP', 3800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278650
+Whamon (Ultimate) | [('LEVEL', 32), ('AQUAN EXP', 6000), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32786c0
+MegaSeadramon | [('LEVEL', 37), ('ATK STAT', 155), ('AQUAN EXP', 4000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278730
+Matadormon | [('LEVEL', 35), ('SPEED STAT', 175), ('DARK EXP', 3900)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278820
+Lucemon Chaos Mode | [('LEVEL', 40), ('APTITUDE STAT', 50), ('BEFRIENDED DIGIMON ID', 360)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278890
+Deramon | [('LEVEL', 36), ('INSECTPLANT EXP', 4000), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278900
+Tekkamon | [('LEVEL', 37), ('ATK STAT', 170), ('SPEED STAT', 150)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278970
+Lilamon | [('LEVEL', 35), ('FRIENDSHIP % STAT', 80), ('SPEED STAT', 135)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32789e0
+MetalGreymon | [('LEVEL', 34), ('FRIENDSHIP % STAT', 70), ('DRAGON EXP', 3000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278a50
+WarGarurumon(Blue) | [('LEVEL', 35), ('SPEED STAT', 170), ('BEAST EXP', 4500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278ac0
+SkullGreymon | [('LEVEL', 42), ('DARK EXP', 7000), ('BEFRIENDED DIGIMON ID', 291)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278b30
+Myotismon | [('LEVEL', 42), ('SPIRIT STAT', 195), ('DARK EXP', 10000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278c20
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278c90
+Paildramon | [('LEVEL', 36), ('INSECTPLANT EXP', 8800), ('BEFRIENDED DIGIMON ID', 318)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278d00
+Paildramon | [('LEVEL', 36), ('INSECTPLANT EXP', 8800), ('BEFRIENDED DIGIMON ID', 318)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278d70
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278de0
+EXTyrannomon | [('LEVEL', 34), ('DARK EXP', 4500), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278e50
+MagnaAngemon | [('LEVEL', 34), ('SPIRIT STAT', 160), ('HOLY EXP', 3100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278ec0
+Andromon | [('LEVEL', 35), ('FRIENDSHIP % STAT', 80), ('ATK STAT', 165)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3278f30
+Digitamamon | [('LEVEL', 38), ('HOLY EXP', 3100), ('BEFRIENDED DIGIMON ID', 111)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279020
+Antylamon | [('LEVEL', 41), ('FRIENDSHIP % STAT', 80), ('SPIRIT STAT', 190)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279090
+Antylamon | [('LEVEL', 41), ('FRIENDSHIP % STAT', 80), ('SPIRIT STAT', 190)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279100
+WarGrowlmon | [('LEVEL', 36), ('SPIRIT STAT', 130), ('MACHINE EXP', 2100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279170
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32791e0
+Rapidmon | [('LEVEL', 33), ('SPEED STAT', 145), ('MACHINE EXP', 3500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279250
+Taomon | [('LEVEL', 36), ('FRIENDSHIP % STAT', 80), ('SPIRIT STAT', 185)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32792c0
+Infermon | [('LEVEL', 36), ('ATK STAT', 200), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279330
+Dragomon | [('LEVEL', 38), ('DARK EXP', 4100), ('BEFRIENDED DIGIMON ID', 306)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279420
+Scorpiomon | [('LEVEL', 31), ('SPIRIT STAT', 130), ('AQUAN EXP', 3200)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279490
+Garudamon | [('LEVEL', 32), ('FRIENDSHIP % STAT', 80), ('BIRD EXP', 2700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279500
+Brachiomon | [('LEVEL', 38), ('AQUAN EXP', 7500), ('BEFRIENDED DIGIMON ID', 374)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279570
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32795e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279650
+Dinobeemon | [('LEVEL', 41), ('DRAGON EXP', 8800), ('BEFRIENDED DIGIMON ID', 319)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32796c0
+Vajramon | [('LEVEL', 35), ('DEF STAT', 160), ('BEAST EXP', 3700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279730
+MetalMamemon | [('LEVEL', 34), ('ATK STAT', 165), ('MACHINE EXP', 3300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279820
+Angewomon | [('LEVEL', 35), ('ATK STAT', 160), ('HOLY EXP', 2700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279890
+Vajramon | [('LEVEL', 35), ('DEF STAT', 160), ('BEAST EXP', 3700)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279900
+BlackRapidmon | [('LEVEL', 33), ('SPEED STAT', 145), ('MACHINE EXP', 3500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279970
+Piximon | [('LEVEL', 33), ('SPIRIT STAT', 145), ('HOLY EXP', 4300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x32799e0
+Monzaemon | [('LEVEL', 33), ('FRIENDSHIP % STAT', 80), ('HOLY EXP', 4000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279a50
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279ac0
+Datamon | [('LEVEL', 35), ('MACHINE EXP', 4400), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279b30
+Triceramon | [('LEVEL', 33), ('DEF STAT', 135), ('DRAGON EXP', 2000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279c20
+MagnaAngemon | [('LEVEL', 34), ('SPIRIT STAT', 160), ('HOLY EXP', 3100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279c90
+Parrotmon | [('LEVEL', 35), ('HOLY EXP', 2200), ('BIRD EXP', 3300)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279d00
+DoruGreymon | [('LEVEL', 38), ('DRAGON EXP', 4800), ('MACHINE EXP', 3000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279d70
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279de0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279e50
+Megadramon | [('LEVEL', 34), ('MACHINE EXP', 3600), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279ec0
+Phantomon | [('LEVEL', 34), ('DARK EXP', 4200), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x3279f30
+Vademon | [('LEVEL', 35), ('INSECTPLANT EXP', 4600), ('BEFRIENDED DIGIMON ID', 363)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a020
+WarGarurumon(Black) | [('LEVEL', 41), ('SPEED STAT', 190), ('DARK EXP', 6500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a090
+AeroVeedramon | [('LEVEL', 36), ('ATK STAT', 190), ('DRAGON EXP', 4100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a100
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a170
+Phantomon | [('LEVEL', 34), ('DARK EXP', 4200), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a1e0
+Kyukimon | [('LEVEL', 34), ('SPEED STAT', 180), ('BEAST EXP', 4000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a250
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a2c0
+MegaSeadramon | [('LEVEL', 37), ('ATK STAT', 155), ('AQUAN EXP', 4000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a330
+Silphymon | [('LEVEL', 35), ('BIRD EXP', 7000), ('BEFRIENDED DIGIMON ID', 340)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a420
+Cyberdramon | [('LEVEL', 38), ('ATK STAT', 195), ('MACHINE EXP', 3800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a490
+Zudomon | [('LEVEL', 32), ('ATK STAT', 160), ('AQUAN EXP', 4100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a500
+Vermilimon | [('LEVEL', 37), ('DEF STAT', 175), ('DRAGON EXP', 3500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a570
+Mammothmon | [('LEVEL', 35), ('ATK STAT', 180), ('DEF STAT', 185)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a5e0
+Okuwamon | [('LEVEL', 35), ('DEF STAT', 145), ('INSECTPLANT EXP', 4000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a650
+Mummymon | [('LEVEL', 36), ('SPIRIT STAT', 180), ('DARK EXP', 5100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a6c0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a730
+Knightmon | [('LEVEL', 40), ('ATK STAT', 200), ('DEF STAT', 180)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a820
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a890
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a900
+Kimeramon | [('LEVEL', 44), ('DARK EXP', 11000), ('BEFRIENDED DIGIMON ID', 337)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a970
+WarGrowlmon | [('LEVEL', 36), ('SPIRIT STAT', 130), ('MACHINE EXP', 2100)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327a9e0
+Tyilinmon | [('LEVEL', 43), ('SPIRIT STAT', 210), ('HOLY EXP', 7000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327aa50
+RiseGreymon | [('LEVEL', 35), ('DRAGON EXP', 2500), ('MACHINE EXP', 2500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327aac0
+MachGaogamon | [('LEVEL', 33), ('FRIENDSHIP % STAT', 80), ('MACHINE EXP', 2800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327ab30
+Shaujinmon | [('LEVEL', 34), ('SPIRIT STAT', 155), ('AQUAN EXP', 3600)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327ac20
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327ac90
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327ad00
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327ad70
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327ade0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327ae50
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327aec0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327af30
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b020
+Yatagaramon | [('LEVEL', 37), ('FRIENDSHIP % STAT', 80), ('BIRD EXP', 3500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b090
+RookChessmon | [('LEVEL', 34), ('DEF STAT', 175), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b100
+BishopChessmon | [('LEVEL', 34), ('ATK STAT', 175), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b170
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b1e0
+LadyDevimon | [('LEVEL', 39), ('ATK STAT', 185), ('DARK EXP', 6200)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b250
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b2c0
+Flaremon | [('LEVEL', 40), ('FRIENDSHIP % STAT', 80), ('SPIRIT STAT', 140)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b330
+Crescemon | [('LEVEL', 33), ('FRIENDSHIP % STAT', 80), ('DARK EXP', 2800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b420
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b490
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b500
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b570
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b5e0
+Lilamon | [('LEVEL', 35), ('FRIENDSHIP % STAT', 80), ('SPEED STAT', 135)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b650
+RiseGreymon | [('LEVEL', 35), ('DRAGON EXP', 2500), ('MACHINE EXP', 2500)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b6c0
+MachGaogamon | [('LEVEL', 33), ('FRIENDSHIP % STAT', 80), ('MACHINE EXP', 2800)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b730
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b818
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b888
+Argomon Ultimate | [('LEVEL', 48), ('SPIRIT STAT', 320), ('INSECTPLANT EXP', 20000)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b8f8
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b968
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327b9d8
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327ba48
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327bab8
+0xffffffff | [('0xffffffff', 4294967295), ('0xffffffff', 4294967295), ('0xffffffff', 4294967295)]
+0xffffffff | [('0xffffffff', 4294967295), ('0xffffffff', 4294967295), ('0xffffffff', 4294967295)]
+0xffffffff | [('0xffffffff', 4294967295), ('0xffffffff', 4294967295), ('0xffffffff', 4294967295)]
+0xffffffff | [('0xffffffff', 4294967295), ('0xffffffff', 4294967295), ('0xffffffff', 4294967295)]
+
+0x327bb28
+0xffffffff | [('0xffffffff', 4294967295), ('0xffffffff', 4294967295), ('0xffffffff', 4294967295)]
+0xffffffff | [('0xffffffff', 4294967295), ('0xffffffff', 4294967295), ('0xffffffff', 4294967295)]
+0xffffffff | [('0xffffffff', 4294967295), ('0xffffffff', 4294967295), ('0xffffffff', 4294967295)]
+0xffffffff | [('0xffffffff', 4294967295), ('0xffffffff', 4294967295), ('0xffffffff', 4294967295)]
+
+0x327bc20
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327bc90
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327bd00
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327bd70
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327bde0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327be50
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327bec0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327bf30
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327c020
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327c090
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Penguinmon | [('LEVEL', 10), ('AQUAN EXP', 100), ('NONE', 0)]
+Muchomon | [('LEVEL', 11), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327c100
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Agumon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+DotAgumon | [('LEVEL', 30), ('APTITUDE STAT', 45), ('BEFRIENDED DIGIMON ID', 149)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327c170
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Gabumon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+Goburimon | [('LEVEL', 12), ('ATK STAT', 60), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327c1e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Kamemon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+Gomamon | [('LEVEL', 11), ('AQUAN EXP', 100), ('NONE', 0)]
+Crabmon | [('LEVEL', 16), ('DEF STAT', 75), ('NONE', 0)]
+
+0x327c250
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Patamon | [('LEVEL', 8), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+Falcomon | [('LEVEL', 12), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+Dfalcomon | [('LEVEL', 30), ('APTITUDE STAT', 45), ('BEFRIENDED DIGIMON ID', 144)]
+
+0x327c2c0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Palmon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+Aruraumon | [('LEVEL', 14), ('SPECIES EXP', 1100), ('NONE', 0)]
+Floramon | [('LEVEL', 12), ('INSECTPLANT EXP', 100), ('NONE', 0)]
+
+0x327c330
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+DemiDevimon | [('LEVEL', 10), ('NONE', 0), ('NONE', 0)]
+Impmon | [('LEVEL', 15), ('SPIRIT STAT', 80), ('DARK EXP', 490)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327c420
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Hagurumon | [('LEVEL', 10), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+Kotemon | [('LEVEL', 12), ('ATK STAT', 60), ('NONE', 0)]
+PawnChessmon(Black) | [('LEVEL', 11), ('MACHINE EXP', 200), ('NONE', 0)]
+
+0x327c490
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Tsukaimon | [('LEVEL', 8), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327c500
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Salamon | [('LEVEL', 7), ('NONE', 0), ('NONE', 0)]
+Kudamon | [('LEVEL', 15), ('APTITUDE STAT', 25), ('BEFRIENDED DIGIMON ID', 145)]
+PawnChessmon(White) | [('LEVEL', 11), ('MACHINE EXP', 200), ('NONE', 0)]
+
+0x327c570
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Veemon | [('LEVEL', 10), ('FRIENDSHIP % STAT', 50), ('NONE', 0)]
+Monodramon | [('LEVEL', 15), ('DRAGON EXP', 300), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327c5e0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Dorumon | [('LEVEL', 8), ('BEAST EXP', 100), ('NONE', 0)]
+Armadillomon | [('LEVEL', 11), ('FRIENDSHIP % STAT', 60), ('NONE', 0)]
+Shamamon | [('LEVEL', 14), ('SPIRIT STAT', 75), ('NONE', 0)]
+
+0x327c650
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327c6c0
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Guilmon | [('LEVEL', 11), ('BEFRIENDED DIGIMON ID', 100), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+
+0x327c730
+0xffffffff | [('NONE', 0), ('NONE', 0), ('NONE', 0)]
+Terriermon | [('LEVEL', 9), ('NONE', 0), ('NONE', 0)]
+Tapirmon | [('LEVEL', 16), ('HOLY EXP', 470), ('NONE', 0)]
+Renamon | [('LEVEL', 12), ('SPEED STAT', 70), ('NONE', 0)]
+

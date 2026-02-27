@@ -1,0 +1,372 @@
+- 00000000 - start point; start of header.bin
+- 00004000 - end of header.bin; start of arm9.bin
+
+    - 0000B528 - ASM routine: [??? NOT SURE IF THIS IS CONFIRMED] given two addresses (start, end), set the range between them to zero 
+
+    - 0000B684 - ASM routine: update address range (i think; cycle at 0000B6AC-0000B6B8 iterates through the address range for a given sprite)
+
+    - 0002C540 - ASM routine for dmg processing (receives defender's defense values/modifiers/etc in R0, R1, R2)
+
+    - 0002CD40 - ASM routine called in the middle of the dmg processing func (in-battle)
+
+    - 0002CF4C - ASM routine: produces a random value between 1 and (value stored in R1)
+        - This uses the value in R0 as a sort of random seed
+            - In the context where this was found, the value in R0 was obtained after performing multiple operations on the value stored in the memory offset 0x2129354
+
+    - 000327B4 - ASM rookie reset routine
+        - 000327E4 - ASM rookie reset event instruction check for Lunamon (content of this address is [9D 00 50 13] -> CMPNE R0, #9D
+    - 00034728 - ASM routine that, given a digimon ID, returns its corresponding stage
+    - 00034D58 - ASM routine that writes a new generated/converted digimon's data into memory
+    - 00036B60 - ASM routine that, given a party slot as argument, retrieves its corresponding address
+    - 00036BB8 - ASM routine that retrieves a digimon's base information given an ID
+    - 00036C4C - 
+
+
+    - 00040268 - ASM routine that controls a ton of misc stuff INCLUDING TEXT
+        - 00040328 - condition that checks if text speedup should be set or not; setting this to [03 00 10 E3] seems to speed text up as if A was always being pressed
+
+    - 00059904 - ASM routine related to levelup calcs
+
+    - 00066AC4 - ASM routine that sets the value for how much the player should skip at each step (movement speed); might control other things as well
+        - original value was [02 10 A0 E3]; set it to [04 10 A0 E3] to duplicate movement speed; more than that seems too much
+
+    - 00086188 - ASM routine to generate randomness; 
+        - this retrieves the value in memory address 0x2129354, does some operations with it, then calls function 0002CF4C
+        - apparently it also forces R1 to be atleast 1; if it's zero, then it increases to 1 before calling the function 0002CF4C
+        - returns the four rightmost digits of generated value (min value: 1, max value: ffff)
+
+    - 000862B8 - this seems to be one of the main loops; at each frame it executes whatever instruction is in R0 (see 000862E8)
+
+    - 000D0328 - ASM routine that, given a digimon id and a target stage as arguments, retrieves the corresponding digimon's id for that stage
+    
+    - [000F3434 - 000F34A4] - strings (wild battle locations?)
+
+    - 000F34A4 - start of consumable item information
+    - 000F3918 - end of consumable item infomation
+
+    - [000F3A10 - 000F3D96] - strings (personalities, species, elements, status, stages, stats, types, tamer rank)
+    - [000F3E7C - 000F42D6] - strings (consumable items)
+    - [000F4FD8 - 000F5716] - strings (locations, farm boards)
+    - [000F5924 - 000F63F4] - strings (key items)
+    - [000F6650 - 000F730A] - strings (equipment items)
+    - [000F7464 - 000F8384] - strings (menu strings)
+    - [000F8648 - 000F9576] - strings (traits)
+
+    - 000F9578 - start of [move information]
+    - 000FC528 - seems to be data for moves (freeze fang (garurumon exclusive))
+    - 000FCE04 - end of [move information]
+    
+    - 000FCE04 - SPRITE MAPPING TABLE I THINK
+
+    - 00100844 - end (?) of sprite mapping table
+
+    - [00100844 - 00102ED8] - ??? - this is called by the table at [0012170C - 00121B30] 
+                            - accessed when loading top screen in overworld (e.g. loading farm environment)
+                            - different set farm terrains point to different addresses
+
+    - [00102ED4 - 00104B24]
+
+    - [00105270 - 00105440] - strings (system)
+    - 00105440 - start of [digiegg information]
+    - 00105F40 - end of [digiegg information]
+
+    - [001060C0 - 001062A4] - strings (menu farmboards, farm bgms)
+    - [00106364 - 001066F8] - strings (farm goods)
+    - [001067F8 - 00106B52] - strings (npc names)
+    - [00106CAC - 00107396] - strings (farm goods, farm actions)
+    - [001074AE - 00107C82] - strings (tech strings, menu strings)
+    - [00107DEC - 0010A7B0] - strings (wireless communications)
+
+    - 0010A7B0 - pointer table for all digimon names; need to edit this to see if it can load ANY part of the memory
+        - 0010A8B4 is specifically the pointer for Chicchimon
+
+
+    - [0010B6C2 - 0010D978] - strings (digimon names (full))
+    - [0010E4EC - 001116CC] - strings (move names)
+    - [00111D20 - 00116A94] - strings (digifarm pc, digilab pc, connection strings)
+
+    - 00116A94 - STRING TABLE FOR DIGIMON IN BATTLE APPARENTLY
+        - each 4-byte hex string corresponds to a digimon id, sequentially
+
+    - [00117924 - 0011C136] - strings (digiegg names, digimon names (abbrev), enemy digimon, enemy npc)
+
+    - [0011FF68 - 0011FFE8] - worldmap strings ("Choose your destination", "Return to F0 FF ?", etc)
+    - [0011FFE8 - 001201DC] - worldmap location data
+
+    - [0012170C - 00121B30] - table w/ 265 addresses (???)
+
+    - 00121CA4 - address table used during events/dialogue/etc apparently
+        - in the disassembler, when a dialogue is triggered, an address corresponding to the read byte is called from this table
+
+    - 00122458 - hex data used for levelup calcs
+
+    - 00122600 - levelup table exp? (each 4-byte hex string corresponds to a lvl's required exp to progress)
+
+    - 001236F0 - start of [password information]
+
+    - 00131060 - start of farm bgm info
+    - 001310A8 - end of farm bgm info
+    - 001310A8 - start of farm terrain info
+    - 001316C4 - end of farm terrain info
+    - [001316C4, 001316C8] - farm memory expansion
+
+    - 00131C4C - start of farm goods info
+    - 00132C6C - end of farm goods info
+
+- 001350A4 - end of arm9.bin
+
+- 00135200 - start of a9ovr.bin
+- 00135430 - end of a9ovr.bin
+
+- 00135600 - start of overlay9_0
+
+    - 0013F6E4 - ASM routine that controls encounters
+
+    - 00141944 - start of quest steps?
+    - 001426B0 - end of quest steps?
+    - 001426B0 - start of quest data
+    - 00144025 - end of quest data
+
+- 0014EF00 - end of overlay9_0
+
+- 0014F000 - start of overlay9_1
+- 0015BC40 - end of overlay9_1
+
+- 0015BE00 - start of overlay9_2
+    - battle system data should be here somewhere
+
+    - 0015DA28 - instruction at 0015DBD0 is setting enemy digimon IDs
+    - 0015DC70 - asm function that writes the information (stats, etc) for both party and enemy digimon in battle
+
+    - 00163584 - this sets some of the party digimon/enemy digimon battle info
+        - so far it's been the FF value reference points which are described in Dreaker's code notes as well
+
+    - 0017CDBC - asm function that controls the main battle flow?
+    
+    - 0017E7FC - this call to 0017FEB8 redirects the mem address in R1 that already has the dmg dealt stored
+    - 0017FEB8 - asm function to calc target's new hp? (this already receives the dmg value in R1's mem address)
+    
+- 0018AA90 - end of overlay9_2
+
+- 0018AC00 - start of overlay9_3
+- 001B4300 - end of overlay9_3
+
+- 001B4400 - start of overlay9_4
+- 001B4420 - end of overlay9_4
+
+- 001B4600 - start of overlay9_5
+
+    - 001B7A00 - this seems to have some kind of event related to the string "This is SUN mode\nI'll transport you to\nthe arena entrance\nThe TIME will be 00\nIsn't that great![END]"
+
+    - 001CCE3C - password data for dotmiragegaogamon scan
+
+
+    - 001CF138 - chest in Chip Forest [Novice Blade]
+
+    - 001F2710 - reward from SkullBaluchimon (this implies that items given by npcs/bosses/etc are also in this zone)
+    
+
+- 002105A0 - end of overlay9_5
+
+- 00210600 - start of overlay9_6
+- 00225230 - end of overlay9_6
+
+- 00225400 - start of overlay9_7
+    - tamer info menu data is here somewhere
+- 00245DA0 - end of overlay9_7
+
+- 00245E00 - start of overlay9_8
+
+    - [0024E09C - 0024EBA0] - strings (digilab pc, learn, swap, discard, farm status?)
+    - [0024EBC0 - 0024EE80] - data for armor digivolutions
+    - [0024EE80 - 00258BB0] - data for dna digivolutions
+
+- 00258D80 - end of overlay9_8
+
+- 00258E00 - start of overlay9_9
+    - 00258DF4 - start of function that controls farm shop menu (and possibly other shops?)
+    - 0025A3C0 - end of function that controls farm shop menu (and possibly other shops?)
+    - [00264314 - 002649FD] - strings (repeat of farm goods?)
+    - [00264BC8 - 00265809] - strings (shop strings)
+    - 00265910 - start of shop information
+- 002663A0 - end of overlay9_9
+
+- 00266400 - start of overlay9_10
+- 00266420 - end of overlay9_10
+
+- 00266600 - start of overlay9_11
+- 0026AB10 - end of overlay9_11
+
+- 0026AC00 - start of overlay9_12
+    - This overlay is loaded for wireless communications
+- 002716A0 - end of overlay9_12
+
+- 00271800 - start of overlay9_13
+    - [002771F8 - 00277D1E] - strings (repeat of digilab pc, learn, swap, discard, farm status?)
+- 00278520 - end of overlay9_13
+
+- 00278600 - start of overlay9_14
+- 0027AEA0 - end of overlay9_14
+
+- 0027B000 - start of overlay9_15
+- 0027BB00 - end of overlay9_15
+
+- 0027BC00 - start of overlay9_16
+- 0027CEC0 - end of overlay9_16
+
+- 0027D000 - start of overlay9_17
+    - 0027FF90 - start of [DUSK STARTER PACKS]
+    - 0027FFF0 - start of [DAWN STARTER PACKS]
+- 00280160 - end of overlay9_17
+
+- 00280200 - start of arm7.bin
+- 002A8BC0 - end of arm7.bin
+
+- 002A8C00 - start of fnt.bin (filename table)
+- 002B6B0C - end of fnt.bin
+
+- 002B6C00 - start of fat.bin (this is the address table for fat_data.bin i think)
+    - 002B6C00 - start of overlay table addresses (4 bytes for start of overlay, 4 bytes for end of overlay, repeat)
+- 002C8120 - end of fat.bin
+
+- 002C8200 - start of banner.bin
+- 002C8A40 - end of banner.bin
+
+- 002C8C00 - start of BTCHR.PAK (and start of fat_data.bin)
+- 00E074B8 - end of BTCHR.PAK
+
+- 00E07600 - start of MCHR_ANM.PAK
+- 00ED48B8 - end of MCHR_ANM.PAK
+
+- 00ED4A00 - start of MCHR_CHR.PAK
+    - 00ED9060 - main char (male, dusk) overworld sprite info is around here
+    - overworld sprite references estao aqui no meio somewhere
+- 0116A0C4 - end of MCHR_CHR.PAK
+
+- 0116A200 - start of MCHR_HIT.PAK
+- 011745B0 - end of MCHR_HIT.PAK
+
+- 01174600 - start of MCHAR_PAL.PAK
+- 0117E260 - end of MCHAR_PAL.PAK
+
+- 0117E400 - start of MSG.PAK
+    - [0117E970 - 0117F110] - Battle strings
+    - [0117F484 - 01183898] - Farm dialogue (lazy personality digimon)
+    - [01183C0C - 011855F4] - Empty farm talk text
+    - [01185968 - 01189D5C] - Farm dialogue (scared personality digimon)
+    - [0118A0D0 - 0118DE5C] - Farm dialogue (wild personality digimon)
+    - [0118E1B8 - 011921FC] - Farm dialogue (cool personality digimon)
+    - [01192514 - 01195F40] - Farm dialogue (prissy personality digimon)
+    - [011962B8 - 01197CBC] - Empty farm talk text
+    - [01197FD8 - 0119B8F8] - Farm dialogue (graceful personality digimon)
+    - [0119BBBC - 0119FC80] - Descriptions for Traits and Support Abilities
+    - [0119FD64 - 011A0C10] - Descriptions for Consumable Items
+    - [011A0E58 - 011A3254] - Descriptions for Equipment Items
+    - [011A3460 - 011A6354] - Descriptions for Key Items
+    - [011A63B0 - 011A64B4] - Digivolution condition strings?
+    - [011A65B4 - 011A82B4] - Digiegg creation conditions (unknown)
+    - [011A83B4 - 011A9A88] - Digiegg creation conditions (known)
+    - [011A9B88 - 011AAC38] - Digiegg hatch conditions
+    - [011AACEC - 011AC170] - Credits text
+    - [011AC284 - 011B54A0] - Helper/Guide NPC text
+    - [011B5620 - 011B63FB] - Quest names
+    - [011B657C - 011B861F] - Quest description strings
+    - [011B87A0 - 011BA704] - Quest unlock requirement strings
+    - [011BA894 - 011BD31C] - Digimon gallery entries 1
+    - [011BD4AC - 011C5B9C] - Digimon gallery entries 2
+    - [011C5D2C - 011CDFA4] - Digimon gallery entries 3
+    - [011CE134 - 011D68DC] - Digimon gallery entries 4
+    - [011D6A6C - 011DDBE7] - Digimon gallery entries 5
+    - [011DDD78 - 011DE50F] - Digimon gallery entries 6 (Chaosmon + empty slots)
+    - [011DE6A0 - 011DECE0] - Empty slots (Unknown)
+    - [011DEE70 - 011DF4B0] - Empty slots (Unknown)
+    - [011DF640 - 011DFC80] - Empty slots (Unknown)
+    - [011DFED0 - 011E33DF] - NPC text strings
+    - [011E3570 - 011E7098] - NPC text strings (main story Dawn)
+    - [011E7228 - 011EAB64] - NPC text strings (main story Dawn)
+    - [011EACF4 - 011EDE57] - NPC text strings (main story Dawn)
+    - [011EDFE8 - 011F1570] - NPC text strings (main story Dawn)
+    - [011F1700 - 011F4B8C] - NPC text strings (main story Dawn)
+    - [011F4D1C - 011F7A14] - NPC text strings (main story Dawn)
+    - [011F7BA4 - 011FA814] - NPC text strings (main story Dawn)
+    - [011FA9A4 - 011FDA64] - NPC text strings (main story Dawn)
+    - [011FDBF4 - 01200FD7] - NPC text strings (main story Dawn)
+    - [01201168 - 01203A58] - NPC text strings (main story Dawn, other quests)
+    - [01203BE8 - 0122E644] - NPC text strings (legendary tamer quest?)
+    - [0122E7D4 - 0120936C] - NPC text strings 
+    
+
+- 01309294 - end of MSG.PAK
+
+- 01309400 - start of SPR_ANM.PAK
+- 013433F0 - end of SPR_ANM.PAK
+
+- 01343400 - start of SPR_CEL.PAK
+- 01379E74 - end of SPR_CEL.PAK
+
+- 0137A000 - start of SPR_CHR.PAK
+- 015254B0 - end of SPR_CHR.PAK
+
+- 01525600 - start of SPR_PAL.PAK
+- 01566E18 - end of SPR_PAL.PAK
+
+- 01567000 - start of /bg/
+- 0179FE24 - end of /bg/
+
+- 017A0000 - start of /bgeff/
+- 01B6AF20  - end of /bgeff/
+
+- 01B6B000 - start of btchrsize.bin
+- 01B6B800 - start of chrsize.bin
+
+- 01B6C000 - start of /btmap/
+- 01F55020 - end of /btmap/
+
+- 01F55200 - start of /dm/
+    - 01F55220 - start of [digimon base information]
+    - 01F6D690 - end of [digimon base information]
+- 01F6D690 - end of /dm/
+
+- 01F6D800 - start of /ec/
+    - 01F6D800 - start of [area encounters]
+    - 01F76A00 - end of [area encounters]
+        note: in the /ec/ folder there are 6 files (enctbl.bin, i000.bin - i004.bin that are mapped to the offsets between end of area encounters and end of /ec/)
+
+    - 01F77600 - corresponds to start of i000.bin
+        - These files detail the rewards after battles (money or items)
+    - 01F78630 - corresponds to end of i004.bin
+- 01F78640 - end of /ec/
+
+- 01F78800 - start of /en/
+    - 01F78800 - start of [enemy encounters]
+    - 01F90CE0 - end of [enemy encounters]
+- 01F90CE0 - end of /en/
+
+- 01F90E00 - start of /eq/
+    - this is [equipment data]
+- 01F95660 - end of /eq/
+
+- 01F95800 - start of /font/
+- 01FBA0C0 - end of /font/
+
+- 01FBA200 - start of /map/
+- 027AB840 - end of /map/
+
+- 027ABA00 - start of /movie/
+- 0326C200 - end of /movie/
+
+- 0326CC00 - start of /sk/
+    - 0326CC00 - start of [standard digivolutions]
+    - 0327C7A0 - end of [standard digivolutions]
+- 0327C7A0 - end of /sk/
+
+- 0327C800 - start of sound_data.sdat
+- 03865FA0 - end of sound_data.sdat
+
+- 03866000 - start of /wz/
+- 03889B90 - end of /wz/
+
+- 03889C00 - start of utility.bin
+- 039650BF - end of utility.bin; end of fat_data.bin
+
+- 03FFFFFF is the last offset in the data (means we have 6926145 "unused" bytes, which corresponds to +- 6.60 mb of "unused" data)

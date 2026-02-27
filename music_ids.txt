@@ -1,0 +1,47 @@
+Music IDs:
+00 00 -> Sunshine City
+01 00 -> Darkmoon City
+02 00 -> Shine/Dark Terminal
+03 00 -> Tamer Home
+04 00 -> Coliseum Theme
+05 00 -> Sunken Tunnel
+06 00 -> Also Sunken Tunnel
+07 00 -> Loop Swamp 
+08 00 -> Process Factory
+09 00 -> Access Glacier
+0A 00 -> Highlight Heaven
+0B 00 -> Proxy Island
+0C 00 -> Shadow Abyss
+0D 00 -> Limit Valley
+0E 00 -> Thriller Ruins
+0F 00 -> Chaos Brain
+10 00 -> Normal Battle Theme
+11 00 -> Alt Battle Theme (sunken tunnel)
+12 00 -> Chaos Brain Battle Theme
+13 00 -> Boss Battle Theme
+14 00 -> EXOGrimmon Battle Theme
+15 00 -> Multiplayer Theme (?)
+16 00 -> CITY Attacked Event Theme
+17 00 -> Event Theme - Apprehension
+18 00 -> Event Theme - Combined Power (final fight?)
+19 00 -> Game Over Theme (Defeated/Wiped Out)
+1A 00 -> ChronoCore Theme (plays before some boss fights?)
+1B 00 -> Victory Over EXOGrimmon Theme/Celebration
+1C 00 -> Menu/DigiLab PC/DigiFarm PC Menu
+1D 00 -> Start Menu Theme
+1E 00 -> Credits Theme
+1F 00 -> Digivolution Theme
+20 00 -> Battle Victory Jingle
+21 00 -> Digimon Matching (Digieggs) Theme
+22 00 -> Unknown theme, but it's a really chill one
+23 00 -> World Map
+24 00 -> Farm Island Theme
+25 00 -> Angel BGM Board
+26 00 -> Dragon BGM Board
+27 00 -> Bird BGM Board
+28 00 -> Sea BGM Board
+29 00 -> Devil BGM Board
+2A 00 -> Dragon/Dark BGM Board
+2B 00 -> Mech BGM Board
+2C 00 -> Forest BGM Board
+2D 00 -> Kowloon Co. Theme

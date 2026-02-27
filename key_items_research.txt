@@ -1,0 +1,131 @@
+Love DE                 21 01
+Miracle DE              22 01
+Purity DE               23 01
+Honesty DE              24 01
+Light DE                25 01
+Kindness DE             26 01
+Courage DE              27 01
+FriendshipDE            28 01
+FarmIs.Card             29 01
+D Word                  2A 01
+M-D Word                2B 01
+P-D Word                2C 01
+Sayo's Email            2D 01
+ADRProtocol             2E 01
+Koh's Email             2F 01
+Sayo Digivice           30 01
+Koh Digivice            31 01
+MasterID                32 01
+Forest Key              33 01
+Tunnel Key              34 01
+Thriller Key            35 01
+Jungle Key              36 01
+Canyon Key              37 01
+Amazon Key              38 01
+Macro Key               39 01
+ProcessKey1             3A 01
+ProcessKey2             3B 01
+ProcessKey3             3C 01
+Digian Fruit            3D 01
+DigiJuice               3E 01
+Cool Medal              3F 01
+Cool Trophy             40 01
+Wing Ring               41 01
+Courage Sign            42 01
+Mystery Bulb            43 01
+L-Mushroom              44 01
+DigiComic 2             45 01
+AntidoteFruit           46 01
+ABalancer               47 01
+DigiCircuit             48 01
+Chess Board             49 01
+Memory Chip             4A 01
+Metastone               4B 01
+DigiLove Ring           4C 01
+DigiBattery             4D 01
+New MIC                 4E 01
+Bark                    4F 01
+Paint Oil               50 01
+Pink Lipstick           51 01
+FeatherBlade            52 01
+StretchyBone            53 01
+Golden Hair             54 01
+Ancient Key             55 01
+SecretLetter            56 01
+Monk Sword              57 01
+GorgeousNuts            58 01
+Gold Feather            59 01
+AirDra-Data             5A 01
+Gold Feather            5B 01
+Water Pillow            5C 01
+WaterGoggles            5D 01
+Digideli-Cake           5E 01
+SP DigiMilk             5F 01
+Katana                  60 01
+DigiCoral               61 01
+DigiMarine              62 01
+Sea Egg                 63 01
+DigiBranch              64 01
+Tasty Water             65 01
+Ice Stone               66 01
+Frozen Stone            67 01
+Snow Stone              68 01
+Gesomon Leg             69 01
+Octomon Leg             6A 01
+Pink Lipstick           6B 01
+Digian Fruit            6C 01
+DigiJuice               6D 01
+Balancer                6E 01
+DigiCircuit             6F 01
+Courage Sign            70 01
+GorgeousNuts            71 01
+Iron Pillow             72 01
+WaterGoggles            73 01
+Digideli-Cake           74 01
+SP DigiMilk             75 01
+Ancient Key             76 01
+DigiMedal A             77 01
+DigiMedal B             78 01
+Digimedal C             79 01
+Chess Board             7A 01
+Memory Chip             7B 01
+Ice Stone               7C 01
+Frozen Stone            7D 01
+Snow Stone              7E 01
+DigiRuby                7F 01
+DigiPendant             80 01
+Gold Feather            81 01
+AirDra-Data             82 01
+Gold Feather            83 01
+L-Mushroom              84 01
+AntidoteFruit           85 01
+Katana                  86 01
+DigiBranch              87 01
+Tasty Water             88 01
+Mystery Bulb            89 01
+New Cards               8A 01
+Clown Joker             8B 01
+Bark                    8C 01
+Paint Oil               8D 01
+DigiComic 2             8E 01
+Beads                   8F 01
+StretchyBone            90 01
+Golden Hair             91 01
+Cool Medal              92 01
+Cool Trophy             93 01
+Wing Ring               94 01
+SecretLetter            95 01
+ArmorKnuckle            96 01
+Gesomon Leg             97 01
+Octomon Leg             98 01
+Cosmo Medal             99 01
+
+
+
+
+
+
+
+
+
+

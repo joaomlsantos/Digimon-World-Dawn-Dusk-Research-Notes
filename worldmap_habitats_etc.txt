@@ -1,0 +1,79 @@
+derived from checking where habitats were changed in memory
+routine at [DUSK] 0xCE770 (rom) -> 0x20CA770 (desmume)
+in emulator memory -> 211BFE8 (corresponds to 11FFE8 in the rom)
+each "entry" has 0x18 bytes and corresponds to 1 worldmap location
+
+byte at [0x4] determines the species shown in the worldmap location
+
+e.g. Limit Valley:
+19 00 0B 00 9D 00 99 01 09 00 BB 0C D0 0C E5 0C 53 01 00 00 53 01 00 00 
+[0x4] -> 9D 00
+convert to binary:
+9D = 10011101
+species are in the order [HOLY, DARK, DRAGON, BEAST, BIRD, MACHINE, AQUAN, INSECTPLANT]
+the binary val is interpreted backwards, so:
+9D = 10011101 = [INSECTPLANT, -----, -----, BIRD, BEAST, DRAGON, -----, HOLY]
+^which matches the Limit Valley shown species
+
+
+0x00: X coordinate in worldmap
+0x02: Y coordinate in worldmap
+0x04: "Species living" value indicator (convert to binary)
+0x06: Map Preview [this also includes a bunch of other graphics: move animations, menu buttons, digimon miniatures, portraits]
+0x08: Location Text (e.g. Limit Valley, Magnet Mine)
+0x0A: [Location Available?] Flag -> if location has not been unlocked, this will not appear in the map
+0x0C: [Location Visited?] Flag -> if location has not been visited, location will appear as [NEW!!] in the map
+0x0E: 
+0x10:
+0x12:
+0x14: Location Destination (e.g. where does this warp to)
+0x16: Position Flag? (this influences the spawnpoint)
+
+
+ROM range (dusk): [11FFE8 - 1201DC]
+
+SunshineCITY        20 00 06 00 55 00 92 01 00 00 B2 0C C7 0C DC 0C F8 00 13 00 32 01 00 00
+DarkmoonCITY        22 00 06 00 AA 00 93 01 01 00 B3 0C C8 0C DD 0C 32 01 01 00 0E 01 13 00
+DigiColiseum        17 00 04 00 FF 00 94 01 02 00 B4 0C C9 0C DE 0C 1B 01 03 00 1B 01 03 00
+Chip Forest         1E 00 12 00 AB 00 95 01 03 00 B5 0C CA 0C DF 0C 32 01 00 00 32 01 00 00
+Sunken Tunnel       17 00 14 00 60 00 97 01 04 00 B6 0C CB 0C E0 0C 43 01 00 00 43 01 00 00
+Chaos Brain         2B 00 04 00 3F 00 A4 01 05 00 B7 0C CC 0C E1 0C C6 01 02 00 CE 01 02 00
+Thriller Ruins      24 00 13 00 AB 00 A6 01 06 00 B8 0C CD 0C E2 0C E5 01 01 00 E5 01 01 00
+Login Mountain      27 00 0B 00 3C 00 96 01 07 00 B9 0C CE 0C E3 0C 3A 01 04 00 3E 01 00 00
+Magnet Mine         31 00 0D 00 2A 00 9A 01 08 00 BA 0C CF 0C E4 0C 5B 01 00 00 5B 01 00 00
+Limit Valley        19 00 0B 00 9D 00 99 01 09 00 BB 0C D0 0C E5 0C 53 01 00 00 53 01 00 00
+ResistorJungle      15 00 0F 00 88 00 98 01 0A 00 BC 0C D1 0C E6 0C 4B 01 00 00 4D 01 00 00
+Task Canyon         10 00 13 00 15 00 9D 01 0B 00 BD 0C D2 0C E7 0C 79 01 00 00 79 01 00 00
+PaletteAmazon       2C 00 10 00 DD 00 9C 01 0C 00 BE 0C D3 0C E8 0C 6F 01 00 00 6F 01 00 00
+Loop Swamp          2A 00 14 00 C2 00 9B 01 0D 00 BF 0C D4 0C E9 0C 66 01 00 00 66 01 00 00
+ProcessFactory      32 00 13 00 26 00 9E 01 0E 00 C0 0C D5 0C EA 0C 84 01 00 00 84 01 00 00
+Proxy Island        3B 00 0D 00 FD 00 A2 01 0F 00 C1 0C D6 0C EB 0C A2 01 00 00 A2 01 00 00
+HighlightHaven      09 00 05 00 15 00 A1 01 10 00 C2 0C D7 0C EC 0C AF 01 02 00 AF 01 02 00
+AccessGlacier       06 00 13 00 6D 00 9F 01 11 00 C3 0C D8 0C ED 0C 8F 01 00 00 93 01 00 00
+Macro Sea           0A 00 10 00 40 00 A0 01 12 00 C4 0C D9 0C EE 0C 9B 01 00 00 9B 01 00 00
+Shadow Abyss        39 00 14 00 06 00 A3 01 13 00 C5 0C DA 0C EF 0C B9 01 00 00 B9 01 00 00
+Transfield          39 00 05 00 FF 00 A5 01 14 00 C6 0C DB 0C F0 0C D4 01 04 00 D4 01 04 00
+
+
+                    hex value       binary value        reversed    HOLY    DARK    DRAGON  BEAST   BIRD    MACHINE AQUAN   INSECTPLANT
+SunshineCITY        55 00           01010101            10101010    1       0       1       0       1       0       1       0
+DarkmoonCITY        AA 00           10101010            01010101    0       1       0       1       0       1       0       1
+DigiColiseum        FF 00           11111111            11111111    1       1       1       1       1       1       1       1
+Chip Forest         AB 00           10101011            11010101    1       1       0       1       0       1       0       1
+Sunken Tunnel       60 00           01100000            00000110    0       0       0       0       0       1       1       0
+Chaos Brain         3F 00           00111111            11111100    1       1       1       1       1       1       0       0
+Thriller Ruins      AB 00           10101011            11010101    1       1       0       1       0       1       0       1
+Login Mountain      3C 00           00111100            00111100    0       0       1       1       1       1       0       0
+Magnet Mine         2A 00           00101010            01010100    0       1       0       1       0       1       0       0
+Limit Valley        9D 00           10011101            10111001    1       0       1       1       1       0       0       1
+ResistorJungle      88 00           10001000            00010001    0       0       0       1       0       0       0       1
+Task Canyon         15 00           00010101            10101000    1       0       1       0       1       0       0       0
+PaletteAmazon       DD 00           11011101            10111011    1       0       1       1       1       0       1       1
+Loop Swamp          C2 00           11000010            01000011    0       1       0       0       0       0       1       1
+ProcessFactory      26 00           00100110            01100100    0       1       1       0       0       1       0       0
+Proxy Island        FD 00           11111101            10111111    1       0       1       1       1       1       1       1
+HighlightHaven      15 00           00010101            10101000    1       0       1       0       1       0       0       0
+AccessGlacier       6D 00           01101101            10110110    1       0       1       1       0       1       1       0
+Macro Sea           40 00           01000000            00000010    0       0       0       0       0       0       1       0
+Shadow Abyss        06 00           01100000            00000110    0       0       0       0       0       1       1       0
+Transfield          FF 00           11111111            11111111    1       1       1       1       1       1       1       1

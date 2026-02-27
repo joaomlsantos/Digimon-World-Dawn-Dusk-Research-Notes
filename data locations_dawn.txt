@@ -1,0 +1,23 @@
+- 00000000 - start point; start of header.bin
+- 00004000 - end of header.bin; start of arm9.bin
+
+        - 00040314 - condition that checks if text speedup should be set or not; setting this to [03 00 10 E3] seems to speed text up as if A was always being pressed
+
+    - 00066A54 - ASM routine that sets the value for how much the player should skip at each step (movement speed); might control other things as well
+
+    - 000F947C - start of [move information]
+    - 000FC528 - seems to be data for moves (freeze fang (garurumon exclusive))
+    - 000FCD08 - end of [move information]
+
+- 001B4200 - start of overlay9_4 (events, items, etc)
+- 00210200 - end of overlay9_4
+
+- 01F55000 - start of /dm/ (digimon base stat info)
+    - 01F55020 - start of [digimon base information]
+    - 01F6D490 - end of [digimon base information]
+- 01F6D490 - end of /dm/
+
+- 0326CA00 - start of /sk/
+    - 0326CA00 - start of [standard digivolutions]
+    - 0327C5A0 - end of [standard digivolutions]
+- 0327C5A0 - end of /sk/

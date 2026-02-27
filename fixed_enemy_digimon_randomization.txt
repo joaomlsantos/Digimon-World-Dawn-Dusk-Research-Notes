@@ -1,0 +1,33 @@
+    - 000FCE04 - SPRITE MAPPING TABLE I THINK
+    - 00100844 - end (?) of sprite mapping table
+
+    - 00116A94 - STRING TABLE FOR DIGIMON IN BATTLE APPARENTLY
+        - each 4-byte hex string corresponds to a digimon id, sequentially
+
+    - 01F78800 - start of /en/
+        - 01F78800 - start of [enemy encounters]
+        - 01F90CE0 - end of [enemy encounters]
+    - 01F90CE0 - end of /en/
+
+
+needed loaders:
+- sprite mapping table
+- string digimon table
+
+
+workflow:
+- unchanged
+- randomize [same stages]
+- randomize [completely]
+
+
+
+stats:
+- first approach is to simulate the stats of the randomized digimon equivalent to the target level; having simulated the values of hp, atk, def, spirit, speed, compare the total of those 4 last stats (do not compare HP since fixed enemies typically have much more hp);
+- if the base stat total is within range K of proximity from the original base stat total, then the stats of the target enemy become the simulated ones (w range K being a value to define depending on the results of my own experiments)
+- if the base stat total is outside of that range, then fit the randomized digimon's stats to be equal in proportion to the original's base stat total
+
+
+digimon identification:
+- main_sprite id -> digimon abbrev string
+- digimon abbrev string -> [base] digimon id

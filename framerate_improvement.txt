@@ -1,0 +1,39 @@
+Making battles faster
+
+during the battle flow, certain parts of the code use timers to artificially delay operations
+these timers can be found in the attributed task scheduler zone for the battle (this is usually in desmume some address like 0x21F0E00, or 0x21F0E00)
+
+- experimented w skipping frames: while this didn't break the gameflow, it caused several graphic bugs
+
+
+most effective approach is finding the places where those timers are set, and instead of setting them to whatever number of frames they usually have (0x14, 0x3c), reduce them
+
+
+Relevant breakpoints in DeSmuME: 22280CC [upon entering battle, check the task scheduler memory zone for the battle]
+
+
+
+found cases:
+0x0015C270: [14 00 A0 E3] -> [01 00 A0 E3]      // start of enemy turn, reduces slight delay
+0x0015C73C: [3C 00 A0 E3] -> [01 00 A0 E3]      // end of battle, before victory screen
+0x001793F4: [3C 00 A0 E3] -> [08 00 A0 E3]      // reduces delay between victory screen being shown and player being able to press A to continue; 4 frames allows exp update to be loaded
+0x001797E4: [3C 00 A0 E3] -> [08 00 A0 E3]      // reduces delay between black screen after battle and overworld being loaded; this one needs 8 frames otherwise overworld is not loaded
+
+0x00170A88: [78 00 A0 E3] -> [04 00 A0 E3]      // reduces delay after enemy sprite is removed from screen [after defeating an enemy]
+
+0x0016FE3C: [0A 20 A0 E3] -> [01 20 A0 E3]      // delay related to camera panning
+0x001717D4: [4B 00 A0 E3]                       // defend delay; unchanged due to textbox closure issue
+
+
+0x001718c4: [4B 00 A0 E3] -> [1E 00 A0 E3]      // flee delay 1
+0x001718dc: [1E 10 A0 E3] -> [08 10 A0 E3]      // flee delay 2
+0x00171960: [4B 00 A0 E3]                       // flee delay 3; unchanged: if flee fails, textbox needs to close and it only closes w 0x4B frames apparently
+0x00178678: [1E 00 A0 E3] -> [04 00 A0 E3]      // exiting combat
+0x0017A4F8: [3C 00 A0 E3] -> [1E 00 A0 E3]      // exiting combat + loading overworld
+
+
+0x0016FA64: [0A 00 A0 E3] -> [04 00 A0 E3]      // move textbox
+0x001701D0: [1E 00 A0 E3] -> [04 00 A0 E3]      // digimon shaking -> now happens "at the same time" as dmg dealing (this affected both player and opponent digimon)
+
+0x00171B9C: [1E 20 A0 E3] -> [08 20 A0 E3]      // status delay
+0x00171BA0: [3C 10 A0 E3] -> [1E 10 A0 E3]      // status delay 2

@@ -1,0 +1,441 @@
+Rewards from NPCs/bosses/etc
+
+- 001F2710 has the reward for SkullBaluchimon (gives D-Word)
+    - hex string is `B4 00 2A 01 56 01 79 23 FF FF FF FF`
+    - B4 00 seems to be some kind of flag that indicates what the action should be (in this case, give the item)
+    - 2A 01 is the item id for D-Word
+    - 56 01 seems to be the pointer for the textbox 
+    - 79 23 seems to be the text ("[PLAYER] got [ITEM]!") -> this corresponds to line 12977 from msgpak_replaced.txt
+
+
+
+- 001F2710 -> D-Word (SkullBaluchimon)
+- 001F400C -> M-D Word
+- 001F5140 -> Koh's Email
+- 001F6BEA -> ADRProtocol
+- 001F9ECC -> Cosmo Medal
+
+
+
+
+- 00121CA4 - address table used during events/dialogue/etc apparently
+    - in the disassembler, when a dialogue is triggered, an address corresponding to the read byte is called from this table
+
+
+
+
+
+
+9A 00 04 00 9E 00 86 06 09 02 9C 00 62 00 00 00 64 00 00 00 11 00 05 00 0A 00 0F 00 14 00 64 00 00 00 12 00 05 00 64 00 62 00 00 00 64 00 00 00 11 00 05 00 0A 00 0F 00 A1 00 05 00 14 00 B4 00 2A 01 56 01 79 23 FF FF FF FF 25 00 62 00 00 00 64 00 00 00 1A 00 05 00 5A 00 60 00 00 00 64 00 00 00 04 00 9A 00 04 00 9E 00 87 06 09 02 9C 00 A9 00 65 02 B8 2B 8C 2B 00 00 00 00 00 00 AE 00 00 00 01 00 0F 00 10 00 05 00 20 00 76 00 04 00 3C 00 04 00 01 00
+
+05 00 C2 00 40 00 28 00 02 00 C6 00 05 00 0C 00 62 00 00 00 64 00 00 00 11 00 05 00 1E 00 0F 00 14 00 64 00 00 00 12 00 05 00 64 00 64 00 00 00 11 00 05 00 0A 00 0F 00 A1 00 05 00 0A 00 B4 00 99 01 56 01 79 23 FF FF FF FF 25 00 15 00 00 00 AF 00 15 00 01 00 01 00 B4 00 01 80 06 00 1B 00 4C 8C 56 01 7A 23 FF FF FF FF 05 00 16 00 06 00 01 00 01 00 7B 01 07 00 02 00 C8 00 7F 01 16 00 06 00 01 00 01 00 7A 01 07 00 03 00 C7 00 FF FF 07 00 08 00 56 01
+
+
+
+
+
+C0 00 00 00 04 00 64 00 04 00 03 00 -> this opens a ! balloon on the target
+
+62 00 0E 00 64 00 0E 00 1D 00 05 00 20 00 60 00 0E 00 64 00 0E 00 04 00  -> this produces the player sprite animations
+62 00 -> declare animation function?
+0E 00 -> target (player)
+
+
+
+
+
+C0 00 -> open reaction balloon?
+00 00 -> ! reaction (01 00 is ..., 02 00 is waterdrop (embarrassment?), 03 is anger)
+04 00 -> target for the balloon?
+
+
+64 00 -> rotate function
+04 00 -> sprite to rotate
+03 00 -> where to rotate to
+
+
+- 001D8476 has the "Are you the client?" dialogue from SkullBaluchimon
+
+
+98 11 00 00 02 00 AE 11 00 00 02 00 5C 12 00 00 76 00 0E 00 3C 00 0E 00 01 00 E0 00 A0 00 01 00 3E 00 0E 00 C0 00 00 00 04 00 64 00 04 00 03 00
+76 00 05 00 3C 00 05 00 01 00 A0 01 A0 00 FF FF 3E 00 05 00
+76 00 04 00 3C 00 04 00 01 00 F0 00 48 00 02 00 3E 00 04 00
+76 00 04 00 3C 00 04 00 01 00 C0 00 90 00 01 00 3E 00 04 00
+
+
+
+First interaction w SkullBaluchimon:
+
+3E 00 00 00 0E 00 
+2D 00 -> controls the cutscene music
+05 00 0A 00 8E 00 92 00 04 00 
+3E 3E 02 00 -> isto é um pointer para o jump point?
+02 00 94 11 00 00 03 00 02 00 98 11 00 00 02 00 AE 11 00 00 02 00 5C 12 00 00 
+
+
+D7 00 81 00 D8 00 17 00 D9 00 13 00 BA 00 0A 00 81 0C 7A 01 09 00 B8 00 
+02 00 94 11 00 00 02 00 48 0F 00 00 30 00 96 39 02 00 00 00 03 00 02 00 98 11 00 00 02 00 AE 11 00 00 02 00 5C 12 00 00
+Player Movement             76 00 0E 00 3C 00 0E 00 01 00 E0 00 A0 00 01 00 3E 00 0E 00 
+(!) Balloon                 C0 00 00 00 04 00 
+SkullBaluchimon Rotate (?)  64 00 04 00 03 00
+Dialogue 1                  9A 00 04 00 9E 00 7B 06 09 02 9C 00 
+SkullBaluchimon Movement    76 00 04 00 3C 00 04 00 01 00 C0 00 90 00 01 00 3E 00 04 00 
+Dialogue 2                  9A 00 04 00 9E 00 7C 06 09 02 9C 00 
+D-Word Sparkle              05 00 0A 00 A9 00 68 02 CC 2B 80 2B 00 00 00 00 00 00 AE 00 00 00 03 00 0F 00 16 00 54 01 AC 00 
+Dialogue 3                  9A 00 04 00 9E 00 7D 06 09 02 9C 00 
+Player Headnod              62 00 0E 00 64 00 0E 00 1D 00 05 00 20 00 60 00 0E 00 64 00 0E 00 04 00 
+Dialogue 4                  9A 00 04 00 9E 00 7E 06 09 02 9C 00 
+(...) Balloon               C0 00 01 00 0E 00 
+Player Headshake            62 00 0E 00 64 00 0E 00 22 00 05 00 20 00 60 00 0E 00 64 00 0E 00 04 00 
+Dialogue 5                  9A 00 04 00 9E 00 7F 06 09 02 9C 00 
+Player Headnod              62 00 0E 00 64 00 0E 00 1D 00 05 00 20 00 60 00 0E 00 64 00 0E 00 04 00 
+Dialogue 6                  9A 00 04 00 9E 00 80 06 09 02 9C 00 
+Start battle                90 00 92 00 7B 01 09 00 81 0C 09 00 38 0C DA 00 FF FF 0A 02 09 02 0B 02 FF FF
+
+
+
+
+
+
+
+After battle w SkullBaluchimon (around 001F2640):
+
+02 00 98 11 00 00 
+(...) Balloon               C0 00 01 00 04 00 
+Dialogue 1                  9A 00 04 00 9E 00 81 06 09 02 9C 00 
+(!) Balloon                 C0 00 00 00 04 00 
+Dialogue 2                  9A 00 04 00 9E 00 82 06 09 02 9C 00 
+Player Headnod              62 00 00 00 64 00 00 00 1D 00 05 00 20 00 60 00 00 00 64 00 00 00 04 00 
+(...) Balloon               C0 00 01 00 04 00 
+Dialogue 3                  9A 00 04 00 9E 00 83 06 09 02 9C 00 
+Dialogue 4                  9A 00 04 00 9E 00 84 06 09 02 9C 00 
+Player Headnod              62 00 00 00 64 00 00 00 1D 00 05 00 20 00 60 00 00 00 64 00 00 00 04 00 
+(...) Balloon               C0 00 01 00 04 00 
+Dialogue 5                  9A 00 04 00 9E 00 85 06 09 02 9C 00 
+(!) Balloon (Player)        C0 00 00 00 00 00 
+Dialogue 6                  9A 00 04 00 9E 00 86 06 09 02 9C 00 
+                            62 00 00 00 64 00 00 00 11 00 05 00 0A 00 0F 00 14 00 64 00 00 00 12 00 
+                            05 00 64 00 
+                            62 00 00 00 64 00 00 00 11 00 05 00 0A 00 0F 00 A1 00 05 00 0A 00 B4 00 
+                            2A 00 56 01 79 23 FF FF FF FF 25 00 
+                            62 00 00 00 64 00 00 00 1A 00 05 00 5A 00 60 00 00 00 64 00 00 00 04 00 
+Dialogue 7                  9A 00 04 00 9E 00 87 06 09 02 9C 00 
+                            A9 00 65 02 B8 2B 8C 2B 00 00 00 00 00 00 AE 00 00 00 01 00 0F 00 10 00 05 00 20 00 76 00 04 00 3C 00 04 00 01 00 FF FF FF FF FF FF
+
+
+
+9A 00 -> open textbox
+04 00 -> textbox balloon pointing
+9E 00 -> seems to be required to load dialogue
+7B 06 -> msg id
+09 02 -> digimon id (changing this to 06 02 made WaruSeadramon appear as the icon)
+9C 00 -> closes the textbox?
+76 00 04 00 
+3C 00 04 00 01 00
+C0 00 90 00 -> movement coordinates
+01 00 -> animation speed? (we can change this to FF FF to make it instant)
+3E 00 04 00 
+
+
+the [04 00] above seems to be the target; changing it to [0E 00] moves the player character instead
+76 00 seems to declare the movement script
+3C 00 "opens" it?
+3E 00 "closes" it?
+
+
+textbox script sections:
+
+[9A 00] -> open textbox
+[XX 00] -> balloon pointing target (0E 00 seems to be the player character, 04 00 was SkullBaluchimon, but these are probably loaded previously)
+[9E 00] -> trigger to start dialogue? idk
+[XX XX] -> msg id
+[XX XX] -> icon id (digimon IDs seem to work well here)
+[9C 00] -> close textbox
+
+regex: `(9A 00 [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] 9E 00 [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] 9C 00 )`
+
+
+
+scripted battles sections:
+
+[DA 00] -> start of battle info
+[XX XX] -> enemy id 1
+[XX XX] -> enemy id 2
+[XX XX] -> enemy id 3
+[XX XX] -> enemy id 4
+[XX XX] -> enemy id 5
+[D7 00] -> indicator for SOMETHING (????)
+[XX XX]* -> there can be a variable amount of words here
+[D8 00] -> indicator for background
+[XX XX] -> background id
+[D9 00] -> indicator for battle music
+[XX XX] -> battle music id
+[BA 00] -> end of battle info
+
+
+regex: `DA 00 [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] [0-9A-F][0-9A-F] D7 00
+
+
+sample: DA 00 FF FF FF FF 1E 02 FF FF FF FF D7 00 81 00 D8 00 45 00 D9 00 10 00 BA 00
+
+
+
+
+
+76 00 0E 00 3C 00 0E 00 01 00 FF 00 FF 00 01 00 3E 00 0E
+
+
+
+9A 00 04 00 9E 00 
+7C 06 -> msg id
+09 02 -> icon id
+9C 00 05 00 0A 00 A9 00 68 02 
+CC 2B 80 2B -> coordinates for object?
+00 00 00 00 00 00 AE 00 00 00 03 00 0F 00 16 00 54 01 AC 00 
+
+
+
+
+05 00 0A 00 A9 00 68 02 CC 2B 80 2B 00 00 00 00 00 00 AE 00 00 00 03 00 0F 00 16 00 54 01 AC 00 
+
+
+
+D-Word Sparkle              
+05 00 0A 00 A9 00 
+68 02 -> effect sprite
+CC 2B 80 2B -> coordinates
+00 00 00 00 00 00 AE 00 00 00 03 00 0F 00 
+16 00 -> sound effect
+54 01 AC 00 -> remove the sprite?
+
+
+
+9A 00 04 00 9E 00 97 01 06 02 9C 00 76 00 04 00 3C 00 04 00 01 00 C0 00 90 00 01 00 3E 00 04 00 
+9A 00 04 00 9E 00 98 01 06 02 9C 00 05 00 0A 00 A9 00 68 02 C2 2B 74 2B 00 00 00 00 00 00 AE 00 00 00 03 00 0F 00 16 00 54 01 AC 00 
+9A 00 04 00 9E 00 99 01 06 02 9C 00 62 00 0E 00 64 00 0E 00 1D 00 05 00 20 00 60 00 0E 00 64 00 0E 00 04 00 
+9A 00 04 00 9E 00 9A 01 06 02 9C 00 C0 00 01 00 0E 00 62 00 0E 00 64 00 0E 00 22 00 05 00 20 00 60 00 0E 00 64 00 0E 00 04 00 
+9A 00 04 00 9E 00 9B 01 06 02 9C 00 62 00 0E 00 64 00 0E 00 1D 00 05 00 20 00 60 00 0E 00 64 00 0E 00 04 00 
+9A 00 04 00 9E 00 9C 01 06 02 9C 00 90 00 92 00 7B 01 09 00 81 0C 09 00 38 0C DA 00 FF FF
+07 02 06 02 08 02 FF FF
+
+
+
+- The Loop Swamp theme didn't start over when dialogue started, indicating that if the theme is the same as the previous one it will just continue playing from the same point
+
+
+
+Settings for `D7 00`
+
+81 00               -> default initial value (losing sends you to tamer home)
+A1 00               -> alternative initial value, final tournament match/replayable matches (losing is "allowed" for the story)
+01 00               -> alternative initial value, vs Ophanimon/ChaosGrimmon/ExoGrimmon/most sidequest-specific battles (not sure what this does)
+58 01 02 00         -> disable MOVE option
+58 01 08 00         -> disable DEFEND option
+58 01 10 00         -> disable FLEE option
+B4 00 [XX XX]       -> put item w id [XX XX] in player's inventory before battle begins
+
+
+Background IDs:
+
+00 00 -> Chip Forest
+01 00 -> Chip Forest
+02 00 -> Chip Forest
+03 00 -> Login Mountain
+04 00 -> Login Mountain
+05 00 -> Login Mountain
+06 00 -> Sunken Tunnel
+07 00 -> Sunken Tunnel
+08 00 -> Sunken Tunnel
+09 00 -> Resistor Jungle
+0A 00 -> Resistor Jungle
+0B 00 -> Resistor Jungle
+0C 00 -> Limit Valley (bridge specifically?)
+0D 00 -> Limit Valley (bridge specifically?)
+0E 00 -> Limit Valley (bridge specifically?)
+0F 00 -> Limit Valley
+10 00 -> Limit Valley
+11 00 -> Limit Valley
+12 00 -> Magnetic Quarry
+13 00 -> Magnetic Quarry
+14 00 -> Magnetic Quarry
+15 00 -> Loop Swamp
+16 00 -> Loop Swamp
+17 00 -> Loop Swamp
+18 00 -> Palette Amazon
+19 00 -> Palette Amazon
+1A 00 -> Palette Amazon
+1B 00 -> Task Canyon
+1C 00 -> Task Canyon
+1D 00 -> Task Canyon
+1E 00 -> Process Factory
+1F 00 -> Process Factory
+20 00 -> Process Factory
+21 00 -> Access Glacier
+22 00 -> Access Glacier
+23 00 -> Access Glacier
+24 00 -> Macro Sea
+25 00 -> Macro Sea
+26 00 -> Macro Sea
+27 00 -> Highlight Haven
+28 00 -> Highlight Haven
+29 00 -> Highlight Haven
+2A 00 -> Proxy Island
+2B 00 -> Proxy Island
+2C 00 -> Proxy Island
+2D 00 -> Proxy Island (Bridge)
+2E 00 -> Shadow Hell
+2F 00 -> Shadow Hell
+30 00 -> Shadow Hell
+31 00 -> Chaos Brain
+32 00 -> Chaos Brain
+33 00 -> Chaos Brain
+34 00 -> Trans Field (Mountain)
+35 00 -> Trans Field (Mountain)
+36 00 -> Trans Field (Mountain) 
+37 00 -> Trans Field (Jungle)
+38 00 -> Trans Field (Jungle)
+39 00 -> Trans Field (Jungle)
+3A 00 -> Trans Field (Island)
+3B 00 -> Trans Field (Island)
+3C 00 -> Trans Field (Island)
+3D 00 -> Trans Field (Ruins)
+3E 00 -> Trans Field (Ruins)
+3F 00 -> Trans Field (Ruins)
+40 00 -> Coliseum Arena
+41 00 -> Seems like an arena or a boss place of some sort
+42 00 -> Trans Field (Ruins)
+43 00 -> Trans Field (Ruins)
+44 00 -> Trans Field (Ruins)
+45 00 -> Thriller Ruins
+46 00 -> Thriller Ruins
+47 00 -> Thriller Ruins
+48 00 -> Gaia Origin Pt 1
+49 00 -> Gaia Origin Pt 2
+4A 00 -> Sunshine City
+4B 00 -> Darkmoon City
+
+
+
+
+Music IDs:
+00 00 -> Sunshine City
+01 00 -> Darkmoon City
+02 00 -> Shine/Dark Terminal
+03 00 -> Tamer Home
+04 00 -> Coliseum Theme
+05 00 -> Sunken Tunnel
+06 00 -> Also Sunken Tunnel
+07 00 -> Loop Swamp 
+08 00 -> Process Factory
+09 00 -> Access Glacier
+0A 00 -> Highlight Heaven
+0B 00 -> Proxy Island
+0C 00 -> Shadow Abyss
+0D 00 -> Limit Valley
+0E 00 -> Thriller Ruins
+0F 00 -> Chaos Brain
+10 00 -> Normal Battle Theme
+11 00 -> Alt Battle Theme (sunken tunnel)
+12 00 -> Chaos Brain Battle Theme
+13 00 -> Boss Battle Theme
+14 00 -> EXOGrimmon Battle Theme
+15 00 -> Multiplayer Theme (?)
+16 00 -> CITY Attacked Event Theme
+17 00 -> Event Theme - Apprehension
+18 00 -> Event Theme - Combined Power (final fight?)
+19 00 -> Game Over Theme (Defeated/Wiped Out)
+1A 00 -> ChronoCore Theme (plays before some boss fights?)
+1B 00 -> Victory Over EXOGrimmon Theme/Celebration
+1C 00 -> Menu/DigiLab PC/DigiFarm PC Menu
+1D 00 -> Start Menu Theme
+1E 00 -> Credits Theme
+1F 00 -> Digivolution Theme
+20 00 -> Battle Victory Jingle
+21 00 -> Digimon Matching (Digieggs) Theme
+22 00 -> Unknown theme, but it's a really chill one
+23 00 -> World Map
+24 00 -> Farm Island Theme
+25 00 -> Angel BGM Board
+26 00 -> Dragon BGM Board
+27 00 -> Bird BGM Board
+28 00 -> Sea BGM Board
+29 00 -> Devil BGM Board
+2A 00 -> Dragon/Dark BGM Board
+2B 00 -> Mech BGM Board
+2C 00 -> Forest BGM Board
+2D 00 -> Kowloon Co. Theme
+
+
+- Pasting the hex string "05 00 0A 00 A9 00 68 02 C2 2B 74 2B 00 00 00 00" on offset 001D82E4 of the rom leads to a LOT of wonky stuff happening upon triggering the SkullBaluchimon event
+    - teleported to Magnet Mine, player's walk speed is much faster (which proves that there's a way to speed up the frames atleast for the overworld)
+
+
+    - original hex string:      05 00 0A 00 8E 00 92 00 04 00 3E 3E 02 00 02 00
+    - overwritten hex string:   05 00 0A 00 A9 00 68 02 C2 2B 74 2B 00 00 00 00
+
+
+
+
+- I'm pretty sure the event scripts data is divided by areas
+    - dialogue for each area is near eachother (haven't checked if there are exceptions yet)
+    - the events of the rookie reset only happen when you enter Dark City (changing the location of the warp after the sleep pre-rookie reset event and walking over to the warp continued the cutscenes for the rookie reset)
+    - 
+
+
+
+
+
+
+50 01 [OVERWORLD SPRITE ID] -> defines overworld sprite
+    - the overworld sprite IDs do not match the digimon id list exactly, but it's close enough
+    - digimon_id 0x6b -> overworld_sprite_id 0x9c (add 0x31 to the sprite id)
+
+
+
+
+
+
+
+
+
+
+
+
+Digimon World Dusk start event (Thriller Ruins):
+
+
+
+62 00 04 00 64 00 04 00 18 00 05 00 20 00 60 00 04 00 64 00 04 00 03 00  -> julia headnod
+
+42 00 04 00 C2 00 10 01 30 00 02 00 C6 00 64 00 07 00 06 00 05 00 1E 00 64 00 06 00 01 00 05 00 0A 00 64 00 00 00 01 00 -> camera movement, Dorothy, Player sprite turn northeast; Newton sprite turn southwest
+
+64 00 00 00 06 00 62 00 00 00 64 00 00 00 1E 00 05 00 20 00 60 00 00 00 64 00 00 00 06 00 05 00 14 00 64 00 00 00 01 00 05 00 19 00 76 00 00 00 76 00 07 00 76 00 06 00 76 00 08 00 76 00 09 00 76 00 0A 00 05 00 01 00 3C 00 07 00 01 00 20 02 58 00 01 00 05 00 05 00 3C 00 00 00 01 00 20 02 58 00 01 00 05 00 05 00 3C 00 06 00 01 00 20 02 58 00 01 00 3E 00 07 00 3C 00 07 00 01 00 50 02 70 00 01 00 3E 00 00 00 3C 00 00 00 01 00 50 02 70 00 01 00 3E 00 06 00 3C 00 06 00 01 00 50 02 70 00 01 00 3E 00 07 00 3C 00 07 00 01 00 A0 02 48 00 01 00 3E 00 00 00 3C 00 00 00 01 00 A0 02 48 00 01 00 3E 00 06 00 3C 00 06 00 01 00 A0 02 48 00 01 00 3E 00 07 00 C2 00 40 01 3C 00 02 00 C6 00 64 00 0A 00 01 00 05 00 0A 00 64 00 09 00 01 00 05 00 0F 00 64 00 08 00 01 00 C0 00 00 00 08 00 64 00 0A 00 06 00 05 00 0F 00 64 00 09 00 06 00 -> sprite turns, player headnod, [player, dorothy, newton] movement, camera movement, [gutts, ponch, barone] turn
+
+
+
+
+90 00 92 00 7B 01 09 00 38 0C DA 00 FF FF FF FF 1E 02 FF FF FF FF D7 00 81 00 58 01 02 00 58 01 08 00 58 01 10 00 D8 00 45 00 D9 00 10 00 BA 00 7A 01 02 00 94 11 00 00 02 00 48 0F 00 00 30 00 44 26 03 00 05 00 03 00 02 00 98 11 00 00 42 00 00 00 C2 00 90 00 00 00 02 00 C6 00  -> battle vs newton (plus stuff after the battle? unsure)
+    - 1E 02 is specifically the enemy data for Newton's Kokuwamon
+    - 90 00 92 00 7B 01 09 00 38 0C DA 00 FF FF FF FF 1E 02 FF FF FF FF
+    - DA 00 FF FF FF FF 1E 02 FF FF FF FF D7 00 81 00 58 01 02 00 58 01 08 00 58 01 10 00 D8 00 45 00 D9 00 10 00 BA 00
+
+
+62 00 04 00 64 00 04 00 18 00 05 00 20 00 60 00 04 00 64 00 04 00 03 00 9A 00 04 00 9E 00 34 05 2C 03 9C 00 9A 00 05 00 9E 00 35 05 48 03 9C 00 42 00 04 00 C2 00 10 01 30 00 02 00 C6 00 64 00 07 00 06 00 05 00 1E 00 64 00 06 00 01 00 05 00 0A 00 64 00 00 00 01 00 9A 00 07 00 9E 00 36 05 34 03 9C 00 9A 00 06 00 9E 00 37 05 33 03 9C 00 9A 00 07 00 9E 00 38 05 34 03 9C 00 9A 00 06 00 9E 00 39 05 33 03 9C 00 64 00 00 00 06 00 62 00 00 00 64 00 00 00 1E 00 05 00 20 00 60 00 00 00 64 00
+
+
+
+90 00 92 00 7B 01 09 00 38 0C DA 00 FF FF FF FF 27 02 FF FF FF FF D7 00 81 00 58 01 08 00 58 01 02 00 58 01 10 00 B4 00 56 00 B4 00 56 00 B4 00 62 00 B4 00 62 00 D8 00 45 00 D9 00 10 00 BA 00 7A 01 02 00 94 11 00 00 02 00 48 0F 00 00 30 00 44 26 03 00 05 00 03 00 0F 00 10 00 A9 00 64 02 78 2C 6C 2B 00 00 00 00 00 00 AE 00 00 00 01 00 05 00 3B 00 76 00 0A 00 3C 00 0A 00 01 00 80 01 68 00 FF FF 3E 00 0A 00 74 00 0A 00 64 00 0A 00 01 00 05 00 1E 00 54 01 AC 00 18 00 02 00 98 11 00 00 42 00 00 00 C2 00 90 00 00 00 02 00 C6 00  - vs vilemon (first encounter, single one)
+    - 27 02 is the data for vilemon
+    - 90 00 92 00 7B 01 09 00 38 0C DA 00 FF FF FF FF 27 02 FF FF FF FF 
+    - DA 00 FF FF FF FF 27 02 FF FF FF FF D7 00 81 00 58 01 08 00 58 01 02 00 58 01 10 00 B4 00 56 00 B4 00 56 00 B4 00 62 00 B4 00 62 00 D8 00 45 00 D9 00 10 00 BA 00
+
+
+90 00 92 00 7B 01 09 00 38 0C DA 00 FF FF 27 02 FF FF 27 02 FF FF D7 00 81 00 58 01 08 00 58 01 10 00 D8 00 45 00 D9 00 10 00 BA 00 7A 01 02 00 94 11 00 00 02 00 48 0F 00 00 30 00 A0 22 03 00 01 00 03 00 02 00 98 11 00 00 42 00 00 00 C2 00 70 00 80 00 03 00 C6 00 -> vs vilemon (second encounter, two)
+    - 27 02 is the data for vilemon
+    - 90 00 92 00 7B 01 09 00 38 0C DA 00 FF FF 27 02 FF FF 27 02 FF FF 
+    - DA 00 FF FF 27 02 FF FF 27 02 FF FF D7 00 81 00 58 01 08 00 58 01 10 00 D8 00 45 00 D9 00 10 00 BA 00
+
+
+62 00 0E 00 64 00 0E 00 15 00 05 00 20 00 60 00 0E 00 64 00 0E 00 06 00 42 00 0E 00 40 00 00 00 0E 00 C6 00 0F 00 9E 00 05 00 1E 00 0F 00 A0 00 05 00 78 00 0F 00 60 FF 05 00 05 00 8F 00 91 00 09 00 38 0C 90 00 92 00 02 00 3E 0F 00 00 DA 00 FF FF 28 02 29 02 2A 02 FF FF D7 00 A1 00 D8 00 40 00 D9 00 10 00 BA 00 D5 00 03 00 09 00 8E 01 D6 00 03 00 09 00 8F 01 02 00 94 11 00 00 02 00 48 0F 00 00 30 00 D2 A1 01 00 00 00 03 00 02 00 98 11 00 00 05 00 0A 00 C8 00 4B 01 33 00 1E 00 34 00 D4 01 58 00 04 00 00 01 00 00 04 00 63 00 04 00 06 00 1E 00 33 00 F4 01 68 00 05 00 00 01 00 00 05 00 63 00 05 00 06 00 1E 00 2C 00 14 02 78 00 06 00 00 01 00 00 06 00 63 00 06 00 06 00 1E 00 48 00 34 02 88 00 07 00 00 01 00 00 07 00 63 00 07 00 06 00 1E 00 2D 00 54 02 98 00 08 00 00 01 00 00 08 00 63 00 08 00 06 00 1E 00 6F 00 04 02 30 00 09 00 00 01 00 00 09 00 63 00 09 00 06 00 1E 00 70 00 24 02 40 00 0A 00 00 01 00 00 0A 00 63 00 0A 00 06 00 1E 00 31 00 44 02 50 00 0B 00 00 01 00 00 0B 00 63 00 0B 00 06 00 1E 00 32 00 64 02 60 00 0C 00 00 01 00 00 0C 00 63 00 0C 00 06 00 1E 00 35 00 84 02 70 00 0D 00 00 01 00 00 0D 00 63 00 0D 00 06 00 C1 00 A2 01 00 00 FF FF 45 01 00 00 01 00 91 00 E4 00 05 00 0A 00 42 00 00 00 C2 00 F8 00 54 00 03 00 C6 00 05 00 1E 00 62 00 0E 00 64 00 0E 00 17 00 05 00 20 00 64 00 0E 00 19 00 -> vs koh (tournament finals)
+    - 90 00 92 00 02 00 3E 0F 00 00 DA 00 FF FF 28 02 29 02 2A 02 FF FF
+    - DA 00 FF FF 28 02 29 02 2A 02 FF FF D7 00 A1 00 D8 00 40 00 D9 00 10 00 BA 00

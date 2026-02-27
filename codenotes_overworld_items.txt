@@ -1,0 +1,141 @@
+B4 00       Novice Cloak
+33 01       Forest Key
+57 00       Digiar150D
+84 00       GateDisk
+63 00       Digimin80D
+57 00       Digiar150D
+63 00       Digimin80D
+84 00       GateDisk
+34 01       Tunnel Key
+56 00       Digiar150S
+71 00       DigiReviverS
+66 00       Digimin200D
+26 01       Kindness DE
+57 00       Digiar150D
+56 00       Digiar150S
+D1 00       Broad Shield
+23 01       Purity DE
+68 00       Digimin400S
+7B 00       AntiSleepD
+72 00       DigiReviverD
+84 00       GateDisk
+7E 00       MultiRecovrD
+80 00       Full RepairS
+EB 00       Speed Ringα
+5F 00       Full DigiarS
+90 00       Bronze Blade
+7D 00       MultiRecovrS
+24 01       Honesty DE
+6F 00       AntiBrainD
+5C 00       Digiar600S
+38 01       Amazon Key
+5E 00       Digiar600T
+84 00       GateDisk
+75 00       AntiNumbD
+65 00       Digimin200S
+7E 00       MultiRecovrD
+3A 01       ProcessKey1
+5E 00       Digiar600T
+5E 00       Digiar600T
+5C 00       Digiar600S
+66 00       Digimin200D
+68 00       Digimin400S
+FD 00       Sniper Ringα
+68 00       Digimin400S
+39 01       Macro Key
+91 00       Silver Blade
+EF 00       Spirit Ringβ
+01 01       Crit Ringα
+FF 00       Parry Ringα
+6D 00       Full DigiminT
+5C 00       Digiar600S
+5C 00       Digiar600S
+60 00       Full DigiarD
+61 00       Full DigiarT
+5C 00       Digiar600S
+B8 00       Pltnm Cloak
+6C 00       Full DigiminD
+F2 00       PoisonCoreβ
+7F 00       MultiRecoverT
+EF 00       Spirit Ringβ
+92 00       Gold Blade
+B7 00       Gold Cloak
+03 01       Dash Ringα
+60 00       Full DigiarD
+D0 00       Magnet Robeγ
+C7 00       Dark Robeγ
+61 00       Full DigiarT
+15 01       EXP Ringγ
+CD 00       Stone Robeγ
+CA 00       ThunderRbγ
+62 00       Digimin80S
+84 00       GateDisk
+F1 00       PoisonCoreα
+EB 00       Speed Ringα
+6F 00       AntiBrainD
+7F 00       MultiRecovrT
+8F 00       Novice Blade
+58 00       Digiar150T
+62 00       Digimin80S
+84 00       GateDisk
+62 00       Digimin80S
+84 00       GateDisk
+22 01       Miracle DE
+77 00       AntiPoisonS
+74 00       AntiNumbS
+84 00       GateDisk
+25 01       Light DE
+84 00       GateDisk
+36 01       Jungle Key
+58 00       Digiar150T
+57 00       Digiar150D
+57 00       Digiar150D
+7A 00       AntiSleepS
+72 00       DigiReviverD
+84 00       GateDisk
+B1 00       Bronze Plate
+84 00       GateDisk
+71 00       DigiReviverS
+EF 00       Spirit Ringβ
+69 00       Digimin400D
+71 00       DigiReviverS
+27 01       Courage DE
+71 00       DigiReviverS
+B6 00       Silver Cloak
+3C 01       ProcessKey3
+84 00       GateDisk
+3B 01       ProcessKey2
+6B 00       Full DigiminS
+28 01       FriendshipDE
+6C 00       Full DigiminD
+5D 00       Digiar600D
+F4 00       NumbCoreβ
+92 00       Gold Blade
+FB 00       Health Ringα
+82 00       Full RepairT
+05 01       Dmg Ringα
+6A 00       Digimin400T
+6A 00       Digimin400T
+10 01       Bit Ringα
+5E 00       Digiar600T
+5F 00       Full DigiarS
+B6 00       Silver Cloak
+76 00       AntiNumbT
+6A 00       Digimin400T
+5E 00       Digiar600T
+B8 00       Pltnm Cloak
+6A 00       Digimin400T
+73 00       DigiReviverT
+6A 00       Digimin400T
+06 01       Dmg Ringβ
+EC 00       Speed Ringβ
+11 01       Bit Ringβ
+EF 00       Spirit Ringβ
+12 01       Bit Ringγ
+62 00       Digimin80S
+80 00       Full RepairS
+6A 00       Digimin400T
+84 00       GateDisk
+5A 00       Digiar300D
+35 01       Thriller Key
+EE 00       Spirit Ringα

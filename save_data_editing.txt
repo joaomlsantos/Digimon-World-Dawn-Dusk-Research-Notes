@@ -1,0 +1,71 @@
+two save slots, ranging from: 
+[0x0000 - 0x7B2C]
+[0x7B80 - 0xF6AC]
+
+
+saved/loaded data corresponds to [0x2135988 - 0x213D4B4]
+
+- loaded slot is the one with higher count at [0x18] or [0x7B98] -> corresponds to the save's "number", raising by 1 at every save
+
+editing saves:
+- check which slot is being used (aka the one w/ higher [0x18] value)
+- edit the save
+- compute md5:
+    - when computing, zero out checksum [0x0 - 0x10]
+    - range is [0x0 - 0x7B2C] of the edited save
+    - write new checksum on the corresponding slot afterwards
+    - in python this corresponds to:
+        ```
+        import hashlib
+        savedata_f = open(savefile_path, "rb")
+        data = savedata_f.read()
+        savedata_f.close()
+
+        save_1_freq = data[0x18]
+        save_2_freq = data[0x7b98]
+        start = 0x0 if save_1_freq > save_2_freq else 0x7b80
+
+        savedata_bytes = bytearray(data[start:start + 0x7b2c])
+        savedata_bytes[0:0x10] = b'\x00'*16
+        checksum = hashlib.md5(savedata_bytes).digest()
+
+        new_data_bytes = bytearray(data)
+        new_data_bytes[start:start + 0x7b2c] = savedata_bytes
+        new_data_bytes[start:0x10] = checksum
+
+        new_savedata_f = open(savefile_path, "wb")
+        new_savedata_f.write(new_data_bytes)
+        new_savedata_f.close()
+
+        ```
+
+
+
+32 KB total size
+
+[0x0000 - 0xFFFF]
+
+[0x0 - 0x10] -> md5 checksum
+[0x10 - 0x18] -> internal ROM info [DSDIG2]
+[0x18] -> save counter [checks which of the two slots to use]
+
+
+[0x78 - 0x86] -> player name (originally this started at 0x238, but i changed it so that the name could be bigger)
+
+[0x244 - 0x248] -> current money
+
+[0x288 - 0x3EC] -> digimon slot
+[0x3EC - 0x550] -> digimon slot
+[0x550 - 0x6B4] -> digimon slot
+[0x6B4 - 0x818] -> digimon slot
+[0x818 - 0x97C] -> digimon slot
+[0x97C - 0xAE0] -> digimon slot
+[0xAE0 - 0xC44] -> digimon slot
+
+
+[0x3A28] -> tamer rank
+[0x3A2C] -> tamer points
+
+
+[0x4530 - 0x46F8] -> consumable inventory
+

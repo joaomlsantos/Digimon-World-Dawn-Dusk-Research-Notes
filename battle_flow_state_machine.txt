@@ -1,0 +1,16 @@
+refer to function 0x0015BEA0 (DUSK offset) for details
+
+- starting a battle triggers case 0x0 
+- case 0x0 -> triggers 3 or 4 times, noticeable effects per frame is screen progressively turning from black to white; after that, progresses to 0x1 
+- case 0x1 -> triggered continuously while loading battle info and graphics; this is a long "loop" here, after everything is loaded progresses to 0x2 
+- case 0x2 -> single pass, this probably represents the "start of a new turn", no noticeable effects (no loop also), progresses to case 0x3 
+- case 0x3 -> single pass, no noticeable effects (no loop also), progresses to case 0x4 
+- case 0x4 -> single pass, no noticeable effects (no loop also); if player's turn, progresses to case 0x5; if enemy's turn, progresses to case 0x8 
+- case 0x5 -> looping continuously while waiting for player input; player input is also processed in 0x5 itself, and the program continues going to case 0x5 until an action is taken by the player (this can be attacking, defending, using item, etc); when player action is registered as a task, progresses to 0xB 
+- case 0x8 -> happens when it's an enemy's turn to move, loops here a few times (enemy camera panning? i'm not sure tbh), then progresses to 0xB 
+- case 0xB -> single pass, no noticeable effects (no loop also), progresses to case 0xC 
+- case 0xC -> single pass, no noticeable effects (no loop also), progresses to case 0xD 
+- case 0xD -> this corresponds to the action's execution visually; while the action is executing (animations, hp bars, etc etc), program loops around 0xD; this can be a digimon's move, using item, etc etc; when "action" is finalized visually, if battle continues: progresses to case 0xF normally; if battle ends: progress to case 0x10 
+- case 0xF -> processes the animation for next digimon visually; this is also a loop, graphically we can see the "queue" of digimon going down and the next digimon gaining focus; after this finishes, goes to 0x2 (which then does the 0x2 -> 0x3 -> 0x4 -> [0x5 | 0x8 (depending on whether it's a player turn or enemy turn)]) 
+- case 0x10 -> loop that loads victory window and then waits for player input to continue; after player input is received, progresses to 0x12 
+- case 0x12 -> single pass, "closes" victory/battle window

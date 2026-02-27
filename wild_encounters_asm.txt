@@ -1,0 +1,42 @@
+void FUN_0013f6e4(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  short sVar3;
+  undefined2 uVar4;
+  int iVar5;
+  uint uVar6;
+  
+  iVar1 = DAT_0013f7c0;     // 0218A6C4h -> starting point for encounter memory apparently
+  uVar6 = (uint)*(ushort *)(DAT_0013f7c0 + 0x50);       // this is apparently also relevant
+  if (uVar6 != DAT_0013f7c4) {              // if 0218A714 is not FF FF
+    iVar5 = FUN_00009414(uVar6);            // this seems to be wrong, apparently it's pointing to 000D2914; also THIS RETRIEVES THE AREA'S ENCOUNTER DATA
+    if (*(short *)(iVar1 + 0x58) == 0) {    // if walk-frame counter == 0
+      // upper bound and lower bound for the encounter trigger increment are defined in the area data LFGGGGG
+      sVar3 = func_0xfffbcc88((int)*(short *)(iVar5 + 4) - (int)*(short *)(iVar5 + 2));         //this goes to 00086188, no idea why it's fucked up
+      *(short *)(iVar1 + 0x5a) = *(short *)(iVar5 + 2) + sVar3;     // write value for encounter trigger increment
+    }
+    *(short *)(iVar1 + 0x58) = *(short *)(iVar1 + 0x58) + 1;    // increase walk-frame by 1
+    if (99 < *(ushort *)(iVar1 + 0x58)) {       // reset walk-frames when they reach 100
+      *(undefined2 *)(iVar1 + 0x58) = 0;
+    }
+    uVar2 = DAT_0013f7cc;
+    if (DAT_0013f7c8 <= *(uint *)(iVar1 + 0x54)) {      // if encounter trigger reaches C350h (50000)
+      *(undefined4 *)(iVar1 + 0x54) = 0;        // reset encounter trigger  
+      *(undefined2 *)(iVar1 + 0x5a) = 0;        // reset encounter increment
+      iVar5 = func_0xfff69604(uVar2);           // this goes to 00032B04, no idea why it's fucked up
+      if (iVar5 == 0) {
+        iVar5 = func_0xfff79008();              // this goes to 00042508
+        uVar4 = FUN_00135600();
+        *(undefined2 *)(iVar5 + 0x5a) = uVar4;
+        func_0xfff8ee20(uVar6,0);               // this goes to 00058320
+        func_0xfff79400(DAT_0013f7d0,0x13);     // this goes to 00042900
+        func_0xfff79400(DAT_0013f7d4,1);        // this goes to 00042900
+      }
+    }
+    *(uint *)(iVar1 + 0x54) = *(int *)(iVar1 + 0x54) + (uint)*(ushort *)(iVar1 + 0x5a);     // add encounter increment to encounter trigger var 
+    return;
+  }
+  return;
+}

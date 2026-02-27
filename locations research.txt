@@ -1,0 +1,73 @@
+
+
+This file is kinda empty in comparison to others since I had jolted down most of the info regarding locations before actually starting to take this as a serious project
+
+
+Sample for Chip Forest Area 2 (offset 01F6EA00):
+
+05 00 64 00 90 01 00 00 00 00 00 00 00 00 00 00
+4F 00 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C
+80 0C 1E 00 01 00 FF FF 50 00 80 0C 80 0C 80 0C
+80 0C 80 0C 80 0C 80 0C 80 0C 1E 00 01 00 FF FF
+46 00 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C
+80 0C 14 00 01 00 FF FF 96 00 80 0C 80 0C 80 0C
+80 0C 80 0C 80 0C 80 0C 80 0C 32 00 02 00 FF FF
+97 00 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C
+80 0C 32 00 02 00 FF FF 00 00 00 00 FF FF FF FF
+
+
+taking the beginning of that sample:
+05 00 64 00 90 01 00 00 00 00 00 00 00 00 00 00
+4F 00 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C
+80 0C 1E 00 01 00 FF FF
+
+First line is a header
+[05 00] indicates the amount of encounters in the following data?
+[64 00] lower bound for the encounter rate increment
+[90 01] upper bound for the encounter rate increment
+[00 00 00 00 00 00 00 00 00 00]
+[4F 00] digimon id (Gummymon in this case)
+[80 0C 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C] (idk, probably just filler data; C80 is 128 in decimal)
+[1E 00] this crashes the game if it's not set to certain values, no idea why
+[01 00] changing this changes rewards
+[FF FF] (indicates end of data for the current digimon encounter probably)
+
+
+
+
+
+Highlight Heaven Area 3 (01F73C00) does not follow this pattern completely, for example:
+
+08 00 64 00 90 01 00 00 00 00 00 00 00 00 00 00
+AC 00 B7 83 80 0C 80 0C 80 0C 7E 01 80 0C 80 0C
+80 0C 1E 00 3E 00 C4 00 28 01 80 0C 80 0C 80 0C
+80 0C 80 0C 80 0C 80 0C 80 0C 1E 00 3F 00 FF FF
+3D 01 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C 80 0C
+80 0C 28 00 3F 00 9D 00 7A 01 80 0C 80 0C 80 0C
+80 0C 80 0C 80 0C 80 0C 80 0C 1E 00 40 00 FF FF
+2E 01 80 0C 80 0C 80 0C 80 0C 7E 01 80 0C 80 0C
+80 0C 1E 00 3F 00 BB 00 61 01 80 0C 80 0C 80 0C
+80 0C 7E 01 80 0C 80 0C 80 0C 1E 00 40 00 FF FF
+99 01 80 0C 80 0C 80 0C 80 0C E3 84 80 0C 80 0C
+80 0C 1E 00 41 00 0B 01 A8 01 EF 82 80 0C 80 0C
+80 0C AB 85 80 0C 80 0C 80 0C 14 00 41 00 08 01
+00 00 00 00 FF FF FF FF FF FF FF FF FF FF FF FF
+
+
+sample from the beginning of that zone:
+
+08 00 64 00 90 01 00 00 00 00 00 00 00 00 00 00
+AC 00 B7 83 80 0C 80 0C 80 0C 7E 01 80 0C 80 0C
+80 0C 1E 00 3E 00 C4 00
+
+[08 00] 8 encounters
+[64 00]
+[90 01]
+[00 00 00 00 00 00 00 00 00 00]
+[AC 00] Airdramon
+[B7 83]
+[80 0C 80 0C 80 0C]
+[7E 01]
+[80 0C 80 0C 80 0C]
+[1E 00 3E 00]
+[C4 00] (not FF FF)

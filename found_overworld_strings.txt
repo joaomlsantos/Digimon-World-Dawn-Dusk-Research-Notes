@@ -1,0 +1,155 @@
+44 01   L-Mushroom          
+56 00   Digiar150S          
+B4 00   Novice Cloak          
+33 01   Forest Key          
+8F 00   Novice Blade          
+84 00   GateDisk          
+57 00   Digiar150D          
+58 00   Digiar150T          
+84 00   GateDisk          
+62 00   Digimin80S          
+63 00   Digimin80D          
+84 00   GateDisk          
+62 00   Digimin80S          
+57 00   Digiar150D          
+84 00   GateDisk          
+22 01   Miracle DE          
+77 00   AntiPoisonS          
+63 00   Digimin80D          
+74 00   AntiNumbS          
+84 00   GateDisk          
+34 01   Tunnel Key          
+84 00   GateDisk          
+56 00   Digiar150S          
+25 01   Light DE          
+71 00   DigiReviverS          
+5A 00   Digiar300D          
+84 00   GateDisk          
+36 01   Jungle Key          
+66 00   Digimin200D          
+26 01   Kindness DE          
+57 00   Digiar150D          
+56 00   Digiar150S          
+58 00   Digiar150T          
+D1 00   Broad Shield          
+57 00   Digiar150D          
+23 01   Purity DE          
+68 00   Digimin400S          
+7B 00   AntiSleepD          
+57 00   Digiar150D          
+72 00   DigiReviverD          
+84 00   GateDisk          
+7E 00   MultiRecovrD          
+7A 00   AntiSleepS          
+72 00   DigiReviverD          
+80 00   Full RepairS          
+84 00   GateDisk          
+B1 00   Bronze Plate          
+EB 00   Speed Ringα          
+84 00   GateDisk          
+5F 00   Full DigiarS          
+90 00   Bronze Blade          
+7D 00   MultiRecovrS          
+71 00   DigiReviverS          
+24 01   Honesty DE          
+EF 00   Spirit Ringβ          
+6F 00   AntiBrainD          
+69 00   Digimin400D          
+5C 00   Digiar600S          
+38 01   Amazon Key          
+71 00   DigiReviverS          
+5E 00   Digiar600T          
+27 01   Courage DE          
+84 00   GateDisk          
+71 00   DigiReviverS          
+75 00   AntiNumbD          
+B6 00   Silver Cloak          
+75 00   AntiNumbD          
+65 00   Digimin200S          
+66 00   Digimin200D          
+E5 00   Gorgon          
+72 00   DigiReviverD          
+91 00   Silver Blade          
+B2 00   Silver Plate          
+5A 00   Digiar300D          
+3C 01   ProcessKey3          
+65 00   Digimin200S          
+7E 00   MultiRecovrD          
+84 00   GateDisk          
+3A 01   ProcessKey1          
+3B 01   ProcessKey2          
+5E 00   Digiar600T          
+6B 00   Full DigiminS          
+5E 00   Digiar600T          
+28 01   FriendshipDE          
+5C 00   Digiar600S          
+6C 00   Full DigiminD          
+5D 00   Digiar600D          
+F4 00   NumbCoreβ          
+66 00   Digimin200D          
+92 00   Gold Blade          
+68 00   Digimin400S          
+FD 00   Sniper Ringα          
+FB 00   Health Ringα          
+82 00   Full RepairT          
+05 01   Dmg Ring α          
+68 00   Digimin400S          
+6A 00   Digimin400T          
+6A 00   Digimin400T          
+39 01   Macro Key          
+10 01   Bit Ring α          
+5E 00   Digiar600T          
+5F 00   Full DigiarS          
+91 00   Silver Blade          
+B6 00   Silver Cloak          
+76 00   AntiNumbT          
+EF 00   Spirit Ringβ          
+01 01   Crit Ring α          
+FF 00   Parry Ringα          
+6A 00   Digimin400T          
+5E 00   Digiar600T          
+6D 00   Full DigiminT          
+B8 00   Pltnm Cloak          
+5C 00   Digiar600S          
+6A 00   Digimin400T          
+73 00   DigiReviverT          
+5C 00   Digiar600S          
+60 00   Full DigiarD          
+61 00   Full DigiarT          
+6A 00   Digimin400T          
+5C 00   Digiar600S          
+B8 00   Pltnm Cloak          
+6C 00   Full DigiminD          
+06 01   Dmg Ring β          
+F2 00   PoisonCoreβ          
+7F 00   MultiRecovrT          
+EC 00   Speed Ringβ          
+EF 00   Spirit Ringβ          
+92 00   Gold Blade          
+B7 00   Gold Cloak          
+11 01   Bit Ring β          
+03 01   Dash Ringα          
+EF 00   Spirit Ringβ          
+60 00   Full DigiarD          
+C4 00   Wind Robeγ          
+D0 00   Magnet Rbγ          
+BB 00   Light Robeγ          
+C7 00   Dark Robeγ          
+61 00   Full DigiarT          
+15 01   EXP Ring γ          
+12 01   Bit Ring γ          
+CD 00   Stone Robeγ          
+C1 00   Ice Robe γ          
+BE 00   Fire Robe γ          
+CA 00   ThunderRbγ          
+62 00   Digimin80S          
+35 01   Thriller Key          
+84 00   GateDisk          
+62 00   Digimin80S          
+EE 00   Spirit Ringα          
+F1 00   PoisonCoreα          
+EB 00   Speed Ringα          
+6F 00   AntiBrainD          
+80 00   Full RepairS          
+7F 00   MultiRecovrT          
+6A 00   Digimin400T    

@@ -1,0 +1,714 @@
+Log-In Mountain Area 1
+Tokomon
+Patamon
+Hawkmon
+Monodramon
+
+
+Log-In Mountain Area 2
+Patamon
+Hawkmon
+Gotsumon
+Armadillomon
+
+
+Log-In Mountain Area 3
+Hawkmon
+Monodramon
+Gotsumon
+Armadillomon
+Veemon
+Aquilamon
+Dorimogemon
+DORUgamon
+
+
+Underground Tunnel Area 1
+Kapurimon
+Betamon
+
+
+Underground Tunnel Area 2
+Kapurimon
+Betamon
+Hagurumon
+Kotemon
+ToyAgumon (Black)
+Hookmon
+Sukamon
+PlatinumSukamon
+
+
+Underground Tunnel Area 3
+Betamon
+Hagurumon
+Kotemon
+Gizamon
+ToyAgumon (Black)
+Raremon
+Hookmon
+Sukamon
+PlatinumSukamon
+
+
+Chip Forest Area 1
+Gummymon
+Kokomon
+Tanemon
+Kunemon
+Mushroomon
+
+
+Chip Forest Area 2
+Gummymon
+Kokomon
+Tanemon
+Kunemon
+Mushroomon
+
+
+Chip Forest Area 3
+Kunemon
+Mushroomon
+Tentomon
+Kumamon
+Goburimon
+Flymon
+Nanimon
+Ogremon
+
+
+Chip Forest Area 4
+Tentomon
+Kumamon
+Goburimon
+Flymon
+Nanimon
+Ogremon
+
+
+Register Jungle Area 1
+Gabumon
+Floramon
+Wormmon
+RedVegiemon (Zassoumon?)
+
+
+Register Jungle Area 2
+Gabumon
+RedVegiemon (Zassoumon?)
+Woodmon
+Dokunemon
+Kuwagamon
+NinjaMon
+Gargomon
+
+
+Register Jungle Area 3
+Woodmon
+Dokunemon
+Kuwagamon
+NinjaMon
+Gargomon
+Leomon
+Wendimon/Wendigomon
+Arukenimon
+Cherrymon
+Megakabuterimon (Blue)
+
+
+Register Jungle Area 4
+Woodmon
+Dokunemon
+Leomon
+Wendimon/Wendigomon
+Arukenimon
+Cherrymon
+Megakabuterimon (Blue)
+
+
+Limit Valley Area 1
+Koromon
+Agumon
+Biyomon
+
+
+Limit Valley Area 2
+Agumon
+Biyomon
+Renamon
+Shamamon
+
+
+Limit Valley Area 3
+Agumon
+Renamon
+Shamamon
+NiseDorimogemon
+Saesarmon
+SandYanmamon
+Kyubimon
+Apemon/Hanumon
+
+
+Limit Valley Area 4
+NiseDorimogemon
+Saesarmon
+SandYanmamon
+Kyubimon
+Apemon/Hanumon
+
+
+Magnetic Quarry Area 1
+Moonmon
+Kuramon
+Keramon
+
+
+Magnetic Quarry Area 2
+Moonmon
+Kuramon
+Keramon
+Tsuchidarumon/MudFrigimon
+Tekkamon
+Kurisarimon/Chrysalimon
+Golemon
+Meteormon
+
+
+Magnetic Quarry Area 3
+Kuramon
+Keramon
+Tsuchidarumon/MudFrigimon
+Tekkamon
+Kurisarimon/Chrysalimon
+Golemon
+Meteormon
+BomberNanimon
+PrinceMamemon
+
+
+Magnetic Quarry Area 4
+Tsuchidarumon/MudFrigimon
+Tekkamon
+Kurisarimon/Chrysalimon
+BomberNanimon
+PrinceMamemon
+Armageddemon
+
+
+Loop Swamp Area 1
+Poyomon
+Otamamon
+Kamemon
+Numemon
+Gekomon
+Shellmon
+Seadramon
+Yanmamon
+Kougamon
+Weedmon (Igamon?)
+Musyamon
+Blossomon
+ShogunGekomon
+
+
+Loop Swamp Area 2
+Kamemon
+Seadramon
+Yanmamon
+Kougamon
+Weedmon (Igamon?)
+Musyamon
+Blossomon
+ShogunGekomon
+
+
+Pallette Amazon Area 1
+Muchomon
+Crabmon
+Dinohumon
+Kokatorimon
+Kiwimon
+Starmon
+Sunflowmon
+Lylamon
+
+
+Pallette Amazon Area 2
+Dinohumon
+Kokatorimon
+Kiwimon
+Starmon
+Sunflowmon
+Togemon
+MoriShellmon
+Fuugamon
+Deramon
+Lylamon
+Parrotmon
+GrappLeomon
+
+
+Pallette Amazon Area 3
+Togemon
+MoriShellmon
+Fuugamon
+Deramon
+Parrotmon
+GrappLeomon
+Minervamon
+
+
+Task Canyon Area 1
+Sunmon
+Chibomon
+Gigimon
+Guilmon
+
+
+Task Canyon Area 2
+Sunmon
+Chibomon
+Gigimon
+Guilmon
+Kudamon
+Tyrannomon
+Greymon
+
+
+Task Canyon Area 3
+Guilmon
+Kudamon
+Tyrannomon
+Greymon
+Garudamon
+Shakkoumon
+AeroVeedramon
+Gryphomon
+
+
+Task Canyon Area 4
+Kudamon
+Tyrannomon
+Greymon
+Garudamon
+Shakkoumon
+AeroVeedramon
+Gryphomon
+Imperialdramon Fighter Mode (ImperialdramonF)
+
+
+Process Factory Area 1
+ToyAgumon
+BlackAgumon
+Tankmon
+
+
+Process Factory Area 2
+ToyAgumon
+BlackAgumon
+Tankmon
+Mekanorimon
+DarkTyrannomon
+
+
+Process Factory Area 3
+Tankmon
+Mekanorimon
+DarkTyrannomon
+Garbagemon
+BlackRapidmon
+Gigadramon
+RookChessmon
+
+
+Process Factory Area 4
+Mekanorimon
+DarkTyrannomon
+Garbagemon
+BlackRapidmon
+Gigadramon
+RookChessmon
+Mugendramon/Machinedramon
+
+
+Access Glacier Area 1
+Yukidarumon/Frigimon
+Icemon
+Mojyamon
+Angemon
+Zudomon
+Mammothmon
+Vikemon
+
+
+Access Glacier Area 2
+Yukidarumon/Frigimon
+Mojyamon
+IceDevimon
+Garurumon
+Hyogamon
+RaptorDramon/ReptileDramon
+Mammothmon
+MetalTyrannomon
+Mametyramon
+
+
+Access Glacier Area 3
+Zudomon
+Mammothmon
+Megadramon
+Cyberdramon
+MetalTyrannomon
+Mametyramon
+Vikemon
+Darkdramon
+
+
+Access Glacier Area 4
+Angemon
+IceDevimon
+Hyogamon
+RaptorDramon/ReptileDramon
+Megadramon
+Cyberdramon
+Darkdramon
+
+
+Macro Sea Area 1
+Syakomon
+Rukamon/Dolphmon
+Coelamon
+Ebidramon
+Marine Devimon
+
+
+Macro Sea Area 2
+Rukamon/Dolphmon
+Coelamon
+Ebidramon
+Whamon (Ultimate)
+Dragomon
+Divermon
+Marine Devimon
+Pukumon
+MetalSeadramon
+
+
+Macro Sea Area 3
+Whamon (Ultimate)
+Dragomon
+Divermon
+MarineAngemon
+Marine Devimon
+Pukumon
+MetalSeadramon
+
+
+Proxy Island Area 1
+J-Mojyamon
+Diatrymon
+Etemon
+Monzaemon
+Tortomon
+
+
+Proxy Island Area 2
+J-Mojyamon
+Diatrymon
+Etemon
+Monzaemon
+Tortomon
+Solarmon
+Saberdramon
+Okuwamon
+Mamemon
+
+
+Proxy Island Area 3
+Tortomon
+Solarmon
+Saberdramon
+Okuwamon
+Mamemon
+Triceramon
+Scorpiomon
+Octomon
+Gesomon
+Vermilimon
+SaberLeomon
+
+
+Proxy Island Area 4
+Okuwamon
+Mamemon
+Triceramon
+Scorpiomon
+Octomon
+Gesomon
+Vermilimon
+SaberLeomon
+
+
+Highlight Heaven Area 1
+Puttimon
+Sorcerymon
+Tailmon/Gatomon
+Unimon
+
+
+Highlight Heaven Area 2
+Sorcerymon
+Tailmon/Gatomon
+Airdramon
+Piximon
+MagnaAngemon
+Unimon
+
+
+Highlight Heaven Area 3
+Airdramon
+Piximon
+MagnaAngemon
+Yatagaramon
+Angewomon
+Qilinmon/Tyilimon
+Phoenixmon
+Cherubimon (Good)
+
+
+Highlight Heaven Area 4
+Airdramon
+MagnaAngemon
+Yatagaramon
+Angewomon
+Qilinmon/Tyilimon
+Phoenixmon
+Cherubimon (Good)
+Goddramon/Goldramon
+
+
+Shadow Hell Area 1
+Tsumemon
+DarkRizamon
+Wizardmon
+Devidramon
+
+
+Shadow Hell Area 2
+DarkRizamon
+Wizardmon
+Devidramon
+LadyDevimon
+Matadormon
+Volcanomon
+
+
+Shadow Hell Area 3
+LadyDevimon
+Matadormon
+BlackWarGrowlmon
+Volcanomon
+Zanbamon
+SkullGreymon
+
+
+Shadow Hell Area 4
+LadyDevimon
+Matadormon
+BlackWarGrowlmon
+Volcanomon
+Zanbamon
+SkullGreymon
+VenomVamdemon/VenomMyotismon
+Piedmon
+
+
+Chaos Brain Area 1
+Andromon
+Giromon
+MetalMamemon
+BishopChessmon
+Karatenmon
+MetalGreymon
+SaintGargomon/MegaGargomon
+SlashAngemon/GuardiAngemon
+
+
+Chaos Brain Area 2
+Andromon
+Giromon
+MetalMamemon
+BishopChessmon
+Datamon
+Infermon
+MetalEtemon
+Ebemon
+
+
+Chaos Brain Area 3
+Clockmon
+Devitamamon
+Deathmon/Ghoulmon M)
+DeathmonBlack/GhoulmonB
+
+
+Trans Field Area 1
+Knightmon
+SuperStarmon
+Jijimon
+Babamon
+Cannondramon
+BlackWarGreymon
+Imperialdramon Dragon Black (ImperialdramonD
+
+
+Trans Field Area 2
+Minotarumon/Minotaurmon
+Centaurmon
+Kongoumon
+SkullMammothmon
+GranKuwagamon
+Rosemon
+Lotusmon
+
+
+Trans Field Area 3
+Silphymon
+Sinduramon
+Shaujinmon
+Brachiomon
+Shurimon
+JumboGamemon
+Crossmon/Eaglemon
+
+
+Trans Field Area 4
+BigMamemon
+Vajramon
+KingChessmon
+QueenChessmon
+Gulfmon
+Cherubimon (Evil)
+BlackSaintGargomon/BlackMegaGargomon
+Lilithmon
+
+
+Trans Field Area 5
+SuperStarmon
+Cannondramon
+SkullMammothmon
+Lotusmon
+Shaujinmon
+Crossmon/Eaglemon
+BigMamemon
+Lilithmon
+
+
+Thriller Ruins Area 1
+Pagumon
+Tsukaimon
+Kokuwamon
+KnightChessmon - Black
+KnightChessmon - White
+Digitamamon
+
+
+Thriller Ruins Area 2
+Tsukaimon
+Kokuwamon
+Candlemon
+Tapirmon
+Evilmon/Vilemon
+PawnChessmon (Black)
+PawnChessmon (White)
+Gokimon/Roachmon
+KnightChessmon - Black
+KnightChessmon - White
+Phantomon
+Myotismon
+Boltmon B)
+WarGarurumon (Black)
+
+
+Thriller Ruins Area 3
+Candlemon
+Tapirmon
+Dracmon
+Gokimon/Roachmon
+Bakemon
+Phantomon
+Mummymon
+Myotismon
+Pharaohmon
+Anubimon/Anubismon
+Argomon Ultimate (ArgomonUT)
+WarGarurumon (Black)
+
+
+Thriller Ruins Area 4
+Candlemon
+Tapirmon
+Evilmon/Vilemon
+PawnChessmon (Black)
+PawnChessmon (White)
+Bakemon
+Digitamamon
+Phantomon
+Boltmon B)
+
+
+location_67.txt
+
+
+location_68.txt
+
+
+location_69.txt
+Muchomon
+Dracmon
+Revolmon/Deputymon
+J-Mojyamon
+Monzaemon
+
+
+location_70.txt
+Muchomon
+Dracmon
+Kamemon
+Patamon
+Birdramon
+Crabmon
+Tsukaimon
+Gargomon
+Revolmon/Deputymon
+J-Mojyamon
+Giromon
+Angewomon
+Neptunmon
+
+
+location_71.txt
+Kamemon
+Patamon
+ToyAgumon (Black)
+Gargomon
+Seadramon
+Giromon
+Datamon
+Angewomon
+MetalSeadramon
+
+
+location_72.txt
+Kamemon
+Patamon
+Birdramon
+Crabmon
+Tsukaimon
+Seadramon
+Monzaemon
+Giromon
+Neptunmon
+

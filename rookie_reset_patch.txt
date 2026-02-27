@@ -1,0 +1,17 @@
+- To make it so that the digimon rookie reset doesn't happen at all:
+    - Change the hex string at 000327E4 (dusk) from `9D 00 50 13 17 00 00 0A` to `40 00 50 E3 17 00 00 1A`
+    - Change the hex string at 000327DC (dawn) from `9C 00 50 13 17 00 00 0A` to `40 00 50 E3 17 00 00 1A`
+
+
+
+
+- To reset all digimon's stats but keep their original stage instead of making them rookies:
+    - Change instructions (DUSK) at 000D034C, 000D0358, 000D0370, 000D037C, 000D0388 to `02 80 A0 B3`
+    - Change instructions (DAWN) at 000D0254, 000D0260, 000D0278, 000D0284, 000D0390 to `02 80 A0 B3`
+
+
+
+
+
+- To make it so that the digimon rookie reset happens to any digimon (even Lunamon):
+    - Change the hex string at 000327E4 from `9D 00 50 13 17 00 00 0A` to `40 00 50 E3 17 00 00 0A`

@@ -1,0 +1,339 @@
+Info found on a given 68-byte 
+
+0x00    - (2 bytes) Digimon ID
+0x02    - (1 byte) [??] (default level?)
+0x03    - (1 byte) Species (holy/dark/beast/etc)
+0x04    - (4 bytes?) HP Stat
+0x08    - (2 bytes) MP Stat
+0x0A    - (2 bytes) Atk Stat
+0x0C    - (2 bytes) Def Stat
+0x0E    - (2 bytes) Spirit Stat
+0x10    - (2 bytes) Speed Stat
+0x12    - (2 bytes) [?? ??] (unknown info)
+0x14    - (2 bytes) Aptitude Stat
+0x16    - (2 bytes) Light Resistance
+0x18    - (2 bytes) Dark Resistance
+0x1A    - (2 bytes) Fire Resistance
+0x1C    - (2 bytes) Earth Resistance
+0x1E    - (2 bytes) Wind Resistance
+0x20    - (2 bytes) Steel Resistance
+0x22    - (2 bytes) Water Resistance
+0x24    - (2 bytes) Thunder Resistance
+0x26    - (2 bytes) [?? ??] (unknown info)
+0x28    - (1 byte) Trait 1
+0x29    - (1 byte) Trait 2
+0x2A    - (1 byte) Trait 3
+0x2B    - (1 byte) Trait 4
+0x2C    - (1 byte) Support Trait
+0x2D    - (1 byte) Type (Balance/Attacker/Tank/Technical/etc)
+0x2E    - (2 bytes) Signature Move
+0x30    - (2 bytes) 1st Move
+0x32    - (2 bytes) 2nd Move
+0x34    - (2 bytes) 3rd Move
+0x36    - (2 bytes) 4th Move
+0x38    - (1 byte) [00] (unknown info)
+0x39    - (1 byte) Dex Habitat
+0x3A    - (1 byte) [00] (unknown info)
+0x3B    - (1 byte) [00 || 01] -> is scannable
+0x3C    - (1 byte)  Exp curve, defaults to 0 for all digimon but can be 1 or 2 logically
+0x3D    - (1 byte)  [00] (unknown info)
+0x3E    - (2 bytes) [00 00] (unknown info)
+
+
+
+
+
+
+
+
+
+
+
+First instance of base stats offsets might be at 01F55220, but it points to a digimon that would have the id 0000
+last conventional base stats table seems to be at offset 01F6D200, but i'm not 100% sure
+
+
+00 00 01 02 4B 00 00 00 50 00 33 00 28 00 22 00 28 00 00 00 14 00 F4 01 F4 01 F4 01 F4 01 F4 01 F4 01 F4 01 F4 01 00 BD FF FF FF FF FF 00 FF FF FF FF FF FF FF FF FF FF 00 4B 00 00 00 00 00 00 00 00 00 00
+
+id -> 00 00
+species -> 01 02 (dragon)
+hp -> 4b 00 (75 hp)
+00 00
+mp -> 50 00 (80 mp)
+atk -> 33 00
+def -> 28 00
+spirit -> 22 00
+speed -> 28 00
+00 00
+aptitude -> 14 00
+8x [F4 01] -> is 500 in hexadecimal, indicates standard value (ended up being the resistances for each element)
+00 BD
+FF FF
+FF FF
+FF 00
+FF FF -> signature move
+FF FF -> 1st move
+FF FF -> 2nd move
+FF FF -> 3rd move
+FF FF -> 4th move
+00 4B
+00 00
+00 00
+00 00
+00 00
+00 00
+
+
+
+
+
+
+
+
+Garurumon base stats (offset 01F58E20)
+
+B0 00 01 03 A6 00 00 00 A5 00 65 00 50 00 46 00 
+53 00 07 00 23 00 F4 01 BC 02 C8 00 E8 03 F4 01 
+BC 02 F4 01 2C 01 08 BD 02 11 FF FF 9D 01 B4 01 
+69 00 73 00 66 00 23 00 00 11 00 01 00 00 00 00 
+00 00 00 00 
+
+B0 00 -> digimon id
+01 
+03 -> species (the 01 byte before might mean something different?)
+A6 00 -> hp stat
+00 00 
+A5 00 -> mp stat
+65 00 -> atk stat
+50 00 -> def stat
+46 00 -> spirit stat
+53 00 -> speed stat
+07 00
+23 00 -> aptitude stat
+f4 01 -> light resistance
+bc 02 -> dark resistance
+c8 00 -> fire resistance
+e8 03 -> earth resistance
+f4 01 -> wind resistance
+bc 02 -> steel resistance
+f4 01 -> water resistance
+2c 01 -> thunder resistance
+08 bd
+02    -> trait 1
+11    -> trait 2
+ff    -> trait 3 (none)
+ff    -> trait 4 (none)
+9d    -> support trait (Attack Up 3)
+01    -> type (in this case is Attacker)
+b4 01 -> signature move id (freeze fang in this case)
+69 00 -> 1st move id
+73 00 -> 2nd move id
+66 00 -> 3rd move id
+23 00 -> 4th move id
+00 11
+00 01
+00 00
+00 00
+00 00
+00 00
+
+
+
+
+
+
+
+Species identifier
+00 - Holy
+01 - Dark
+02 - Dragon
+03 - Beast
+04 - Bird
+05 - Machine
+06 - Aquan
+07 - InsectPlant
+
+
+
+Type identifier
+00 - Balance
+01 - Attacker
+02 - Tank
+03 - Technical
+04 - Speed
+05 - HPType
+06 - MPType
+
+
+
+
+181
+97
+76
+100
+85
+
+B50061004c0064005500
+
+
+
+96 Attack, 109 Defense, 82 Spirit, 65 Speed,
+60006d0052004100
+
+
+Tokomon     45 00 01 04 3C 00 00 00 3B 00 24 00 1D 00 23 00 26 00 02 00 0B 00 BC 02 F4 01 C8 00 F4 01 E8 03 F4 01 BC 02 01 00 00 BD 32 FF FF FF AA 04 01 00 00 00 1E 00 0A 00 FF FF 00 07 00 01 00 00 00 00 00 00 00 00
+
+Garurumon   B0 00 01 03 A6 00 00 00 A5 00 65 00 50 00 46 00 53 00 07 00 23 00 F4 01 BC 02 C8 00 E8 03 F4 01 BC 02 F4 01 2C 01 08 BD 02 11 FF FF 9D 01 B4 01 69 00 73 00 66 00 23 00 00 11 00 01 00 00 00 00 00 00 00 00 
+Angemon     B1 00 01 00 96 00 00 00 B2 00 5F 00 4D 00 62 00 58 00 05 00 30 00 E8 03 01 00 BC 02 F4 01 84 03 F4 01 C8 00 F4 01 01 BD 0C 1B FF FF A7 03 95 01 3B 00 16 00 3C 00 3F 00 00 11 00 01 00 00 00 00 00 00 00 00 
+Veggiemon   B2 00 01 07 98 00 00 00 BF 00 52 00 5D 00 4E 00 49 00 05 00 2E 00 F4 01 20 03 F4 01 C8 00 01 00 20 03 F4 01 E8 03 80 BD 5D 67 FF FF AC 06 C8 01 72 00 84 00 9D 00 5D 00 00 4B 00 01 00 00 00 00 00 00 00 00 
+Ogremon     B3 00 01 03 A7 00 00 00 B4 00 74 00 5F 00 49 00 46 00 05 00 28 00 58 02 84 03 64 00 E8 03 58 02 BC 02 58 02 C8 00 08 38 02 82 FF FF 9D 01 AC 01 6F 00 97 00 6C 00 70 00 00 03 00 01 00 00 00 00 00 00 00 00 
+Bakemon     B4 00 01 01 9C 00 00 00 BD 00 56 00 5D 00 67 00 54 00 05 00 20 00 01 00 E8 03 58 02 84 03 58 02 C8 00 58 02 BC 02 02 BD 41 53 FF FF A2 04 BC 01 7E 00 96 00 7F 00 A3 00 00 06 00 01 00 00 00 00 00 00 00 00 
+Sukamon     B5 00 01 05 9E 00 00 00 B1 00 54 00 58 00 4E 00 4D 00 07 00 2C 00 2C 01 BC 02 F4 01 BC 02 F4 01 E8 03 01 00 BC 02 02 BD 20 39 FF FF A2 05 D0 01 47 00 69 00 84 00 85 00 00 04 00 01 00 00 00 00 00 00 00 00
+Kokatorimon B6 00 01 04 9F 00 00 00 B9 00 65 00 4C 00 52 00 50 00 05 00 2C 00 BC 02 BC 02 C8 00 F4 01 E8 03 F4 01 BC 02 01 00 10 BD 34 45 FF FF AC 03 DB 01 69 00 18 00 64 00 B1 00 00 0C 00 01 00 00 00 00 00 00 00 00 
+Leomon      B7 00 01 03 A8 00 00 00 B7 00 76 00 4E 00 55 00 4B 00 05 00 28 00 58 02 C8 00 58 02 E8 03 58 02 BC 02 58 02 90 01 08 19 0C 58 FF FF 9D 00 B5 01 6F 00 45 00 8F 00 6D 00 00 0A 00 01 00 00 00 00 00 00 00 00 
+Gatomon     BC 00 01 00 97 00 00 00 B5 00 61 00 4C 00 64 00 55 00 05 00 31 00 E8 03 01 00 BC 02 BC 02 BC 02 F4 01 C8 00 F4 01 01 BD 1B 6C FF FF A7 00 95 01 69 00 92 00 8A 00 39 00 00 10 00 01 00 00 00 00 00 00 00 00
+Woodmon     FA 00 01 07 A8 00 00 00 B7 00 60 00 6D 00 52 00 41 00 03 00 27 00 58 02 BC 02 64 00 84 03 90 01 BC 02 58 02 E8 03 80 19 07 4E FF FF AC 03 C8 01 6F 00 60 00 61 00 BB 00 00 0A 00 01 00 00 00 00 00 00 00 00
+
+
+Tsunomon    43 00 01 03 40 00 00 00 39 00 33 00 21 00 15 00 25 00 02 00 0B 00 F4 01 BC 02 01 00 E8 03 F4 01 BC 02 F4 01 C8 00 00 BD 00 FF FF FF 9B 01 01 00 00 00 74 00 0A 00 FF FF 00 4B 00 01 00 00 00 00 00 00 00 00
+Lunamon     9D 00 01 01 6A 00 00 00 88 00 4A 00 41 00 47 00 4B 00 05 00 20 00 C8 00 E8 03 F4 01 58 02 F4 01 2C 01 BC 02 BC 02 42 BD 10 52 FF FF A1 00 BB 01 0B 00 79 00 7E 00 94 00 00 4B 00 01 00 00 00 00 00 00 00 00
+Monzaemon   22 01 01 00 E6 00 00 00 EE 00 7B 00 7A 00 70 00 5A 00 05 00 30 00 E8 03 64 00 BC 02 58 02 BC 02 58 02 C8 00 58 02 09 91 08 1C 90 FF A8 02 77 01 3E 00 74 00 BC 00 3F 00 00 0F 00 01 00 00 00 00 00 00 00 00
+
+
+
+
+Tokomon     02 00           00 BD               07 00 01 00     00      00 00
+Garurumon   07 00           08 BD               11 00 01 00     00      00 00
+Angemon     05 00           01 BD               11 00 01 00     00      00 00
+Veggiemon   05 00           80 BD               4B 00 01 00     00      00 00
+Ogremon     05 00           08 38               03 00 01 00     00      00 00
+Bakemon     05 00           02 BD               06 00 01 00     00      00 00
+Sukamon     07 00           02 BD               04 00 01 00     00      00 00
+Kokatorimon 05 00           10 BD               0C 00 01 00     00      00 00
+Leomon      05 00           08 19               0A 00 01 00     00      00 00
+Gatomon     05 00           01 BD               10 00 01 00     00      00 00
+Woodmon     03 00           80 19               0A 00 01 00     00      00 00 
+
+
+
+
+
+36 Attack, 29 Defense, 36 Spirit, 38 Speed
+
+24001d0024002600
+
+
+
+SkullGreymon
+
+23 01 
+01 
+01 
+EC 00 00 00 
+E0 00 
+92 00 
+7D 00 
+47 00 
+59 00 
+03 00 
+37 00 
+64 00 
+4C 04 
+BC 02 
+84 03 
+BC 02 
+58 02 
+2C 01 
+BC 02 
+0A BD 
+03 
+18 
+3A 
+FF 
+A3 
+01 
+67 01 
+7F 00 
+7A 00 
+7C 00 
+67 00 
+00 13 
+00 01 
+00 00 00 00 
+00 00 00 00
+
+
+
+
+23 01               - (2 bytes) Digimon ID
+01                  - (1 byte) [??] (default level?)
+01                  - (1 byte) Species (holy/dark/beast/etc)
+EC 00 00 00         - (4 bytes?) HP Stat
+E0 00               - (2 bytes) MP Stat
+92 00               - (2 bytes) Atk Stat
+7D 00               - (2 bytes) Def Stat
+47 00               - (2 bytes) Spirit Stat
+59 00               - (2 bytes) Speed Stat
+03 00               - (2 bytes) [?? ??] (unknown info)
+37 00               - (2 bytes) Aptitude Stat
+64 00               - (2 bytes) Light Resistance
+4C 04               - (2 bytes) Dark Resistance
+BC 02               - (2 bytes) Fire Resistance
+84 03               - (2 bytes) Earth Resistance
+BC 02               - (2 bytes) Wind Resistance
+58 02               - (2 bytes) Steel Resistance
+2C 01               - (2 bytes) Water Resistance
+BC 02               - (2 bytes) Thunder Resistance
+0A BD               - (2 bytes) [?? ??] (unknown info)
+03                  - (1 byte) Trait 1
+18                  - (1 byte) Trait 2
+3A                  - (1 byte) Trait 3
+FF                  - (1 byte) Trait 4
+A3                  - (1 byte) Support Trait
+01                  - (1 byte) Type (Balance/Attacker/Tank/Technical/etc)
+67 01               - (2 bytes) Signature Move
+7F 00               - (2 bytes) 1st Move
+7A 00               - (2 bytes) 2nd Move
+7C 00               - (2 bytes) 3rd Move
+67 00               - (2 bytes) 4th Move
+00 13               - (2 bytes) [00 ??] (unknown info)
+00 01               - (2 bytes) [00 01] (unknown info)
+00 00 00 00         - (4 bytes) [00 00 00 00] (probably end-of-sequence bytes)
+00 00 00 00         
+
+
+
+0x00    - (2 bytes) Digimon ID
+0x02    - (1 byte) [??] (default level?)
+0x03    - (1 byte) Species (holy/dark/beast/etc)
+0x04    - (4 bytes?) HP Stat
+0x08    - (2 bytes) MP Stat
+0x0A    - (2 bytes) Atk Stat
+0x0C    - (2 bytes) Def Stat
+0x0E    - (2 bytes) Spirit Stat
+0x10    - (2 bytes) Speed Stat
+0x12    - (2 bytes) [?? ??] (unknown info)
+0x14    - (2 bytes) Aptitude Stat
+0x16    - (2 bytes) Light Resistance
+0x18    - (2 bytes) Dark Resistance
+0x1A    - (2 bytes) Fire Resistance
+0x1C    - (2 bytes) Earth Resistance
+0x1E    - (2 bytes) Wind Resistance
+0x20    - (2 bytes) Steel Resistance
+0x22    - (2 bytes) Water Resistance
+0x24    - (2 bytes) Thunder Resistance
+0x26    - (2 bytes) [?? ??] (unknown info)
+0x28    - (1 byte) Trait 1
+0x29    - (1 byte) Trait 2
+0x2A    - (1 byte) Trait 3
+0x2B    - (1 byte) Trait 4
+0x2C    - (1 byte) Support Trait
+0x2D    - (1 byte) Type (Balance/Attacker/Tank/Technical/etc)
+0x2E    - (2 bytes) Signature Move
+0x30    - (2 bytes) 1st Move
+0x32    - (2 bytes) 2nd Move
+0x34    - (2 bytes) 3rd Move
+0x36    - (2 bytes) 4th Move
+0x38    - (2 bytes) [00 ??] (unknown info)
+0x3A    - (2 bytes) [00 01] (unknown info)
+0x3C    - (4 bytes) [00 00 00 00] (probably end-of-sequence bytes)

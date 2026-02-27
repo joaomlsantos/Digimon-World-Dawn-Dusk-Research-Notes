@@ -1,0 +1,29 @@
+86 01 2C 01 E7 03 00 00 FF FF 90 00 9B 00 A6 00 85 00 05 00 64 00 E8 03 58 02 BC 02 58 02 2C 01 58 02 BC 02 30 00 03 00 17 00 3E 00 FF FF CB 00 75 00 6C 00 70 00 FF FF 41 3C 3C 37 00 00 00 00 78 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+1E 02 23 05 8A 02 00 00 FF FF 4B 00 55 00 50 00 64 00 01 00 BC 02 90 01 BC 02 BC 02 BC 02 E8 03 C8 00 20 03 80 00 FF FF FF FF FF FF FF FF CD 01 58 00 4A 00 57 00 FF FF 37 2D 2D 3C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 29 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+
+                                    61 00 00 00 
+C0 04 EB 02 B5 00 00 00 E5 00 00 00 62 00 00 00 
+C1 04 EC 02 B6 00 00 00 E6 00 00 00
+
+
+
+
+Sprite hex str:
+41 00 00 00 72 00 00 00 01 00 00 00 60 04 8B 02
+
+
+41 00 00 00 - entry id
+72 00 00 00 - ??? (overworld sprite id, but changing this doesn't result in anything)
+01 00 00 00 - main sprite id
+60 04 - icon sprite id
+8B 02 - battlefield preview id
+
+
+
+- if a digimon has the values 90 01 on the main sprite id, then it's one of those encounters where there are 3 joint battle slots for the same digimon; keep those as 90 01 i think? not sure tbh
+
+
+
+

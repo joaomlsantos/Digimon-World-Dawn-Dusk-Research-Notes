@@ -1,0 +1,34 @@
+in memory (desmume offsets), scan data is stored from offset 213A500 onwards
+4 bytes: number met, number defeated, scan data
+- number met and number defeated are kinda intersected between themselves; scan data is always the last 3 "digits" (last byte + upper half of second-last byte)
+
+
+
+0x00037C48 -> function to return the reference for the next digimon's scan data info
+
+
+int FUN_00037c48(int param_1)
+
+{
+  if ((0x40 < param_1) && (param_1 < DAT_00037c70)) {
+    return DAT_00037c74 + param_1 * 4;
+  }
+  return DAT_00037c74;
+}
+
+DAT_00037c70 = 0x1f5           # last digimon (chaosmon)
+DAT_00037c74 = 0x213A3FC       # starting offset for scan data in memory (desmume)
+
+
+0x213A3FC is also the offset where SkullBaluchimon's data was stored because it corresponds to 0 and as such is the default returned offset
+
+- to expand this to skullbaluchimon or other digimon, we'd probably need to expand the data? or use the first 66 additional empty slots
+
+
+
+
+
+
+- use the Undecided slots
+- change pointers for sprites and text, change base data and enemy data
+- crashes sometimes happen when starting wild digimon battles: might be related to btchrsize.bin and chrsize.bin entries; experimenting w changing those rn
