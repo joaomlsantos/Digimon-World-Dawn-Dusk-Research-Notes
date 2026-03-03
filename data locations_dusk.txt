@@ -156,6 +156,9 @@
 
 - 001B4600 - start of overlay9_5
 
+    - 001B50A6 - gatedisk target location? [4 bytes for value corresponding to the area id, then two more that influence the spawn point]
+
+
     - 001B7A00 - this seems to have some kind of event related to the string "This is SUN mode\nI'll transport you to\nthe arena entrance\nThe TIME will be 00\nIsn't that great![END]"
 
     - 001CCE3C - password data for dotmiragegaogamon scan

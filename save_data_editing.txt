@@ -3,7 +3,7 @@ two save slots, ranging from:
 [0x7B80 - 0xF6AC]
 
 
-saved/loaded data corresponds to [0x2135988 - 0x213D4B4]
+saved/loaded data corresponds to [0x2135988 - 0x213D4B4] (dusk)
 
 - loaded slot is the one with higher count at [0x18] or [0x7B98] -> corresponds to the save's "number", raising by 1 at every save
 

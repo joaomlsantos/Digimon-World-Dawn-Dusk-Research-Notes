@@ -1,0 +1,52 @@
+this information pertains to changing the gatedisk's target teleport, but this can probably be used for stuff like warp randomization etc etc
+
+[FOR DUSK SPECIFICALLY; DAWN SHOULD BE SIMILAR THO]
+
+The very beginning of overlay5 [offset 0x1B4600 in the rom] has a table of 4-byte values:
+```
+E8 07 00 00 
+E2 83 05 00 
+3C 83 05 00 
+96 82 05 00 
+BA 7E 05 00 
+58 7F 05 00 
+...
+```
+
+each of those values corresponds to a different loaded map
+the id of each map corresponds to the index of the map's corresponding overlay value
+e.g. the main Tamer Home map id corresponds to 0x10C (`0C 01`), which has a corresponding overlay value of `16 33 01 00`
+
+these map IDs also match the ones in the worldmap_habitats_etc doc:
+
+SunshineCITY        32 01
+DarkmoonCITY        0E 01
+DigiColiseum        1B 01
+Chip Forest         32 01
+Sunken Tunnel       43 01
+Chaos Brain         CE 01
+Thriller Ruins      E5 01
+Login Mountain      3E 01
+Magnet Mine         5B 01
+Limit Valley        53 01
+ResistorJungle      4D 01
+Task Canyon         79 01
+PaletteAmazon       6F 01
+Loop Swamp          66 01
+ProcessFactory      84 01
+Proxy Island        A2 01
+HighlightHaven      AF 01
+AccessGlacier       93 01
+Macro Sea           9B 01
+Shadow Abyss        B9 01
+Transfield          D4 01
+
+(in this case the SunshineCITY value is fucked up, mightve been me messing with it, or the DUSK rom that has the value screwed up)
+
+GateDisk's target (in DUSK) is located at 0x1B50A6
+by default, the overlay value defined there is `B6 3F 01 00` (which corresponds to the digigate location iirc)
+0x1B50AA has bytes `13 00`, which may need to be changed asw (might be the ix of the warp in the map? unsure)
+
+to change gatedisk's target to Tamer Home, change `B6 3F 01 00 13 00` to `16 33 01 00 03 00`
+
+`16 33 01 00` corresponds to the overlay value of Tamer Home
