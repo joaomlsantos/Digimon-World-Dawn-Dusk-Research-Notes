@@ -80,7 +80,7 @@ def baseStatExtractionScript():
         cur_stats.append(round(hpmp/mainstats, 4))
 
         
-        cur_stats.append(randomizer.baseDigimonInfo[id].unknown_0x12)
+        cur_stats.append(randomizer.baseDigimonInfo[id].evasion)
         cur_stats.append(randomizer.baseDigimonInfo[id].aptitude)
         cur_stats.append(randomizer.baseDigimonInfo[id].light_res)
         cur_stats.append(randomizer.baseDigimonInfo[id].dark_res)

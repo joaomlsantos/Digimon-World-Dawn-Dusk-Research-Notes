@@ -13,11 +13,11 @@ the last table has the values converted to decimal; there's one line that matche
 
 184	    40	    10	    14000	0	0	40	0	17	0	0	0	0	0	0	0	0	0	    0	    0	0	    0	0	5	0	0	0	0	0	0
 
+
 B8 00 - equipment id
 28    - lvl condition (lvl 40)
 0A    - species condition (all species)
-B0 36 - bit cost (14000 bit)
-00 00 - byte related to the 34464 cost items
+B0 36 00 00 - bit cost (14000 bit)
 00 00 - empty bytes (no registry on any equipment, might be related to consumables)
 00 00 - empty bytes (no registry on any equipment, might be related to consumables)
 00 00 - empty bytes (no registry on any equipment, might be related to consumables)
@@ -50,6 +50,48 @@ B0 36 - bit cost (14000 bit)
 00 00 - money boost 
 00 00 - exp boost
 00 00 - end-of-sequence bytes?
+
+
+
+
+[0x0-0x2]       equipment id
+[0x2]           lvl condition
+[0x3]           species condition
+[0x4-0x8]       bit cost
+[0x8-0xA]       empty bytes (no registry on any equipment, might be related to consumables)
+[0xA-0xC]       empty bytes (no registry on any equipment, might be related to consumables)
+[0xC-0xE]       empty bytes (no registry on any equipment, might be related to consumables)
+[0xE-0x10]      empty bytes (no registry on any equipment, might be related to consumables)
+[0x10-0x12]     empty bytes (no registry on any equipment, might be related to consumables)
+[0x12-0x14]     empty bytes (no registry on any equipment, might be related to consumables)
+[0x14-0x16]     empty bytes (no registry on any equipment, might be related to consumables)
+[0x16-0x18]     atk boost
+[0x18-0x1A]     defense boost
+[0x1A-0x1C]     spirit boost
+[0x1C-0x1E]     speed boost
+[0x1E-0x20]     light res boost
+[0x20-0x22]     fire res boost
+[0x22-0x24]     water res boost
+[0x24-0x26]     wind res boost
+[0x26-0x28]     dark res boost
+[0x28-0x2A]     earth res boost
+[0x2A-0x2C]     steel res boost
+[0x2C-0x2E]     thunder res boost
+[0x2E-0x30]     poison res
+[0x30-0x32]     confusion res
+[0x32-0x34]     death res
+[0x34-0x36]     paralysis res
+[0x36-0x38]     sleep res
+[0x38-0x3A]     accuracy boost
+[0x3A-0x3C]     dodge boost
+[0x3C-0x3E]     critical hit boost
+[0x3E-0x40]     flee rate boost 
+[0x40-0x42]     dmg boost 
+[0x42-0x44]     money boost 
+[0x44-0x46]     exp boost
+[0x46-0x48]     end-of-sequence bytes?
+
+
 
 
 

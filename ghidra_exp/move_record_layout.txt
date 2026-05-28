@@ -1,0 +1,149 @@
+move record layout (DWDD)
+=========================
+
+Size: 0x1c bytes per move. Offsets cross-referenced with
+DigimonNDSRomEditor/digimon_core/model.py::MoveData and verified against
+battleResolveAction (0x0017cdbc) disassembly.
+
+
+authoritative layout
+--------------------
+register convention: in battleResolveAction, the move-record pointer is the function arg
+(call it pcVar). Read sites use ARM `ldrh/ldrsh/ldrb [pcVar,#offset]` or equivalent.
+Anchors below are ROM addresses inside battleResolveAction (0x0017cdbc..) unless noted.
+
+offset  size  editor field           verified role + evidence
+------  ----  --------------------   ------------------------------------------
++0x00   u16   id                     move id (read into the action metadata struct)
+                                     (UNVERIFIED -- specific read site in dmg path not anchored)
++0x02   u16   mp_cost                MP cost. Routed through FUN_0017fbec (mp-cost handler,
+                                     uncharted). Should debit slot+0x1c (MP live), NOT
+                                     slot+0x18 (which is maxHP -- see damage_calc).
+                                     (UNVERIFIED -- FUN_0017fbec not yet traced)
++0x04   u8    element                element id (0..7): Light/Dark/Fire/Earth/Wind/Steel/Water/Thunder
+                                     (evidence: ldrb of move+4 feeds element multiplier lookup at
+                                      FUN_0017fc28 -- specific instruction address pending detailed
+                                      trace; UNVERIFIED at instruction level)
++0x05   u8    special_identifier     gates the spirit-damage lane: nonzero -> spirit lane runs
+                                     (UNVERIFIED -- exact gate site not anchored to an instruction;
+                                      other values & meaning UNKNOWN)
++0x06   u16   primary_effect         effect slot A: opcode (low byte) + subkind flag (high byte)
+                                     (UNVERIFIED at instruction level -- effect dispatch path
+                                      not traced in this pass)
++0x08   s16   primary_value          effect slot A: magnitude (sign selects buff vs debuff)
+                                     (UNVERIFIED at instruction level)
++0x0a   u16   secondary_effect       effect slot B: same shape as primary
+                                     (UNVERIFIED at instruction level)
++0x0c   s16   secondary_value        effect slot B: magnitude
+                                     (UNVERIFIED at instruction level)
++0x0e   u16   unknown_0xe            UNKNOWN -- not read in any damage-path site scanned
++0x10   u16   is_consumable          editor labels "is_consumable", disasm popcounts it as a
+                                     bitfield: popcount>1 -> ptrBattleActionMetadata[4]=1
+                                     (UNVERIFIED at instruction level -- popcount site address
+                                      pending; "is_consumable as one bit of bitfield" hypothesis
+                                      UNRESOLVED)
++0x12   u8    (part of unk)          num_hits
++0x13   u8    (part of unk)          move_range
++0x14   u8    \                      anim/sound id (copied into result struct at +0x12 and +0x07)
++0x15   u8    / unknown_0x14         crit/accuracy bonus byte. CONFIRMED instruction-anchored:
+                                     consumed in mult composition with attacker gear at
+                                     battler+0x80/+0x82 (see damage_calc evidence around 0x0017d550).
++0x16   u8    \                      ailment-land bonus. Added to attacker battler+0x0f for ailment roll.
+                                     (evidence: 0x0017d530 ldrb r2,[r0,#0xf]; combined with ldrb of
+                                      move+0x16 at 0x0017d538-vicinity. See damage_calc battler+0x0f
+                                      entry for the anchor.)
++0x17   u8    / unknown_0x16         catch/seal/instant-effect base chance.
+                                     (evidence: 0x0017e718 ldrh r0,[r7,#0xbe]=slot+0xc6 -- target resist;
+                                      0x0017e71c subtracts attacker move+0x17 from it. See damage_calc
+                                      battler+0xc6 entry.)
++0x18   u16   level_learned          level the move is learnable at (UI/learning logic, not dmg path)
++0x1a   u16   eos_bytes              end-of-sequence padding (per editor)
+
+
+editor reconciliation
+---------------------
+DigimonNDSRomEditor/digimon_core/model.py packs +0x14/+0x15 into `unknown_0x14`
+(little-endian u16) and +0x16/+0x17 into `unknown_0x16`. The disassembly reads
+them as 4 separate bytes with distinct roles, so the editor should ideally:
+
+  unknown_0x14  ->  anim_sound_id (u8 at +0x14) + crit_accuracy_bonus (u8 at +0x15)
+  unknown_0x16  ->  ailment_chance_bonus (u8 at +0x16) + catch_seal_chance (u8 at +0x17)
+
+This is a clean follow-up task: split the two halfwords into 4 named u8 fields
+in MoveData. Backwards-compatible reads can use `unknown_0x14 & 0xff` and `>> 8`.
+
+
+cross-references to in-game effects
+-----------------------------------
++0x15  crit/accuracy bonus
+       site: 0x17d4f4 region of battleResolveAction (multiplier composition)
+       formula contribution: (move+0x15 + battler+0x80 + battler+0x82) * 10 added to
+       a level-scaled term, then attenuated by target's barrier/level. So this is
+       the move's contribution to the multiplier composition.
+
++0x16  ailment-land bonus
+       site: battleResolveAction line ~796: `(byte)(iVar32+0xf) + (byte)(iVar42+0x16) & 0xff`
+       -> sum is the raw ailment-land roll percentage, capped to 255.
+
++0x17  catch/seal base chance
+       site: battleResolveAction line ~1469:
+         `chance = (uint)*(byte *)(move + 0x17) - (ushort)*(target+0xc6)`
+       -> attacker's raw chance minus target's u16 resist at +0xc6.
+       Likely covers Catch / Instant-KO / Sleep-Forever style effects.
+
++0x14  anim/sound id
+       site: copied verbatim into the staged-entry result struct at +0x12 and +0x07
+       (see staged-entry record section in damage_calc_FUN_0017cdbc.txt).
+       Consumed by battleBuildAnimScript (0x0016f960) when emitting the bytecode
+       for case 0xC -> case 0xD playback.
+
+
+testing methodology
+===================
+To validate any of the byte splits empirically in DeSmuME:
+
+1. Identify a target move in the ROM:
+   - Use DigimonNDSRomEditor's move editor UI to find the move's offset, OR
+   - Locate via the move table base in research_docs/moves_research.txt (if present).
+
+2. Snapshot the move's bytes at +0x14..+0x17 before edit:
+   - DeSmuME memory viewer at the move's ROM offset, or
+   - Hex dump from ROM via xxd / equivalent.
+
+3. Mutate ONE byte at a time:
+   - +0x15 (crit/accuracy): set to 0x00 and 0xFF and observe in-battle:
+       * 0x00 -> normal crit rate
+       * 0xFF -> drastically elevated crit (the byte is multiplied by 10 into the
+         multiplier formula, so a delta of 255 adds ~2550 to a ~1000-scale value
+         -> roughly a 2-3x damage boost or guaranteed crit-like effect)
+   - +0x16 (ailment-land bonus): set to 0x00 vs 0xFF on a status move and watch
+     the proc rate. Sum with battler+0x0f (attacker's static bonus) is the raw %.
+   - +0x17 (catch/seal): only relevant on moves that have catch/seal opcodes in
+     +0x06 or +0x0a. Set to 0xFF and observe whether the chance jumps.
+   - +0x14 (anim/sound): set to a value mapped to a known different animation
+     (need an anim-id list to test productively). NOT a balance-relevant byte;
+     test only to confirm no other side-effect.
+
+4. For each, also RAM-watch:
+   - bctx + 0x3f0c + slot*0xf0 + target*0x14 + 2  (staged HP delta)
+   - the staged ailment fields (offsets within +0x3f0c grid TBD; check
+     battleResolveAction near move+0x16/+0x17 read sites for which slot offset
+     they write to).
+
+5. Compare predicted vs observed: a controlled edit of +0x15 should produce a
+   damage swing proportional to the predicted multiplier contribution. If
+   damage stays flat, the byte split is wrong somewhere.
+
+
+open questions
+==============
+- What does move +0x05 (special_identifier) actually CATEGORIZE? Confirmed only
+  that nonzero gates the spirit-damage lane. Possible values & semantics unknown.
+  Next step: list distinct +0x05 values across all moves in the ROM (one-line
+  script over moves_hex.txt) and correlate with move names / categories.
+- Is +0x10 really "is_consumable" or is the editor's label misleading?
+  The disasm clearly treats it as a multi-bit field (popcount > 1 -> sets flag),
+  which doesn't match a single boolean. Investigate further.
+- +0x0e: completely unread in the damage path. Try cross-referencing in other
+  functions that consume MoveData (look at xrefs to fff66c40 which fetches the
+  move record by id).

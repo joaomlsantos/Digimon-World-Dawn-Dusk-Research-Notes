@@ -46,6 +46,9 @@
 
     - [000F3A10 - 000F3D96] - strings (personalities, species, elements, status, stages, stats, types, tamer rank)
     - [000F3E7C - 000F42D6] - strings (consumable items)
+    
+    - [000F42EC - 000F4872] - trait hex data
+
     - [000F4FD8 - 000F5716] - strings (locations, farm boards)
     - [000F5924 - 000F63F4] - strings (key items)
     - [000F6650 - 000F730A] - strings (equipment items)
@@ -175,6 +178,8 @@
 - 00225230 - end of overlay9_6
 
 - 00225400 - start of overlay9_7
+
+    - item effect processing is around here (0x00228320)
     - tamer info menu data is here somewhere
 - 00245DA0 - end of overlay9_7
 

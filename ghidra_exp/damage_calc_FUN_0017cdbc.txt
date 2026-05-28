@@ -1,0 +1,472 @@
+damage resolver: FUN_0017cdbc (overlay2.bin)
+
+called from FUN_0015bea0 case 0xB ("single pass" per battle_flow_state_machine.txt) after the
+HP snapshot is taken. resolves an action against every target in the 12-slot battler array.
+
+stages per-target deltas into the per-action grid at:
+    bctx + 0x3f0c + (slot * 0xf0) + (target * 0x14)
+(5 slots * 12 targets * 0x14 bytes = 0x4b0; init loop visible at top of the function)
+
+THEN, for each staged entry, calls FUN_0017feb8 -- the live-HP commit function -- which
+applies the delta to battler + 0x2c84 *immediately*, before case 0xB returns. so by the
+time the switch advances to case 0xC, live HP is already final.
+
+the visible HP-bar tick-down in case 0xD is animated from a separate "displayed HP"
+snapshot at DAT_0015cc44 (12 records of 0xC bytes), driven by opcode 0x46 in
+FUN_00171da4 -- it does NOT reflect any new HP computation.
+
+
+pipeline (execution order, as seen in decompiled C)
+---------------------------------------------------
+1.  move fetch
+    - reads the actor's queued move record (size 0x1c -- see move_record_layout.txt).
+    - pulls element (move+0x04), special_identifier (move+0x05), crit/accuracy bonus
+      (move+0x15), ailment-land bonus (move+0x16), catch/seal chance (move+0x17),
+      mp_cost (move+0x02). NOTE: prior drafts said "MP cost at move+0x20" and
+      "element bitmask at move+0x26" -- BOTH WRONG. mp_cost is at +0x02; the
+      element bitmask is on the SPECIES record at species+0x26, looked up via fff66998.
+    - MP cost subtraction path goes through FUN_0017fbec (uncharted). Target slot offset
+      to subtract from is +0x1c (MP live), NOT +0x18 (which is maxHP). [UNVERIFIED until
+      FUN_0017fbec is traced.]
+
+2.  hit roll
+    - RNG via FUN_0015cc5c; compared against an accuracy composite formed from attacker stats and move data. miss -> skips stages 3..9, still stages a "no-damage" entry.
+
+3.  soft-float base damage
+    - integer attack/defense converted to float via func_0xfff5c320 (int->float).
+    - arithmetic chain uses fff5b798 (fadd), fff5be70 / fff5c3b0 (fmul), fff5c680 / fff5c2ac (fdiv).
+    - inputs: attacker ATK group (+0x68/0x6a/0x6c) and composite (+0x80/0x82); defender DEF group (+0x6e/0x70/0x72), DEF2 (+0x74/0x76/0x78), composite (+0x86/0x88).
+
+4.  STAB bonus
+    - applied when move element (move+4) overlaps the attacker's element bitmask. multiplier blended into the soft-float chain (constant lives in the DAT_0017dd80..DAT_0017dda8 block, not yet identified).
+
+5.  element resistance / weakness
+    - FUN_0017fc28 returns the element multiplier, indexed off the defender's per-element resist table at battler+0x60+element*6.
+    - applied as fmul into the running damage value.
+
+6.  defense reducer + min-1 floor
+    - FUN_0017fc58 applies a final defense-side reduction; result is converted back to int. floor is hardcoded to 1 (so non-miss attacks never round to 0).
+
+7.  crit roll
+    - second FUN_0015cc5c roll; threshold built from defender luck (battler+0x0f) and the move's crit bonus (move+0x14..0x16). on crit, damage multiplier applied (constant in DAT_0017dd80..DAT_0017dda8).
+
+8.  variance
+    - small RNG-based jitter using FUN_0015cc5c, blended via fmul. bounds live in the DAT_0017dd80..DAT_0017dda8 block.
+
+9.  cap + stage
+    - final int damage clamped (cap source TBD) and written to:
+        battle_ctx + 0x3f0c + (slot * 0xf0) + (target * 0x14)
+    - status/ailment chance (move+0x17) is rolled separately against the defender's status resist (battler+0xc6) and staged alongside.
+
+
+battler record layout
+---------------------
+the battler array sits at `bctx + 0x2c70`, stride 0xd8, 12 entries.
+slot offset = bctx + 0x2c70 + slot * 0xd8.
+
+confirmed via case 0xB / FUN_0017feb8 commit path + battleInitSlot (FUN_0015dc70):
+NOTE on register conventions:
+  In FUN_0017feb8 r9 = param_1 = slot_frame + 8, so [r9,#X] = slot_frame + (X + 8).
+  In battleInitSlot r7 = slot_frame + 8, so init writes at [r7,#X] hit slot + (X + 8).
+  In battleResolveAction r7 = target_battler_ptr + 8 (set at 0x0017d740: add r7,r0,#0x8).
+  Doc offsets below are stated in slot-frame coordinates; the evidence-anchor reg+immediate
+  values are 8 less due to the +8 base.
+
+CORRECTED LAYOUT (resolved contradictions from prior pass — see revision history below):
+
+slot+0x14  s32  HP live          -- commit target
+  (commit: 0x0017ff5c ldr r1,[r9,#0xc]; ... ; 0x0017ff64 str r1,[r9,#0xc])
+  (init:   0x0015dce0 ldr r1,[r6,#0x3c]; 0x0015dce4 str r1,[r7,#0xc]   -- src: species+0x3c)
+
+slot+0x18  s32  maxHP            -- upper clamp for slot+0x14
+  (clamp:  0x0017ffb4 ldr r0,[r9,#0x10]; 0x0017ffb8 cmp r0,r1; 0x0017ffbc strlt r0,[r9,#0xc]
+           -- "if maxHP < live then live = maxHP", classic cap clamp)
+  (init:   0x0015dcf0 ldr r1,[r6,#0x40]; 0x0015dcf4 str r1,[r7,#0x10]  -- src: species+0x40)
+
+slot+0x1c  s32  MP live          -- MP/SP commit target
+  (commit: 0x0017ffe4 addeq r0,r1,r0; 0x0017ffe8 str r0,[r9,#0x14])
+  (init:   0x0015dcf8 ldrsh r1,[r6,#0x44]; 0x0015dcfc str r1,[r7,#0x14] -- src: species+0x44)
+
+slot+0x20  s32  maxMP            -- upper clamp for slot+0x1c
+  (clamp:  0x00180000 ldr r0,[r9,#0x18]; 0x00180008 strlt r0,[r9,#0x14])
+  (init:   0x0015dd00 ldrsh r1,[r6,#0x46]; 0x0015dd04 str r1,[r7,#0x18] -- src: species+0x46)
+
+slot+0x60  u8   KO/status byte   -- =2 on lethal; -1 = clear
+  (evidence: 0x0017ff74 mov r0,#0x2; 0x0017ff78 strb r0,[r9,#0x58]      -- [r9,#0x58]=slot+0x60)
+  (read:    0x0017e9a0 ldrb r1,[r4,#0x60]                               -- battleResolveAction)
+  NOTE on absolutes: in earlier drafts this was labeled "bctx+0x2cd0". That's slot-0-specific
+  (0x2c70+0x60=0x2cd0). Use slot-frame coordinates everywhere; absolutes are slot-dependent.
+
+slot+0xd0  s32  HP source mirror (UNVERIFIED ROLE)
+  (init:    0x0015dce8 ldr r1,[r6,#0x3c]; 0x0015dcec str r1,[r7,#0xc8] -- [r7,#0xc8]=slot+0xd0;
+            second write of species+0x3c, same source as HP-live but stored at +0xd0)
+  Previously labeled "maxHP mirror used by clamp". WRONG: clamp uses slot+0x18 (see above).
+  This is a second copy of the species HP value with no identified reader in the damage path.
+  Possible consumers: heal moves that restore to "full original HP", UI display, guest-mode
+  parallel record. (READER UNRESOLVED.)
+
+DWDD actual stat set (from research_docs/enemy_stats_research.md + DigimonNDSRomEditor):
+    HP, MP, ATK, DEF, SPIRIT, SPEED, APTITUDE  (7 stats)
+    + 8 element resistances: Light, Dark, Fire, Earth, Wind, Steel, Water, Thunder
+    NOTE: there is no "SP-ATK / SP-DEF". Spirit is a single stat with dual role
+    (offensive + defensive, see formula reconstruction below).
+
+stat-storage convention: raw stats stored as halfword * 10 internally. /10 magic
+(0x66666667) converts to display. consistent with calcStatGrowth math.
+
+battler slot layout (slot frame = bctx + 0x2c70 + slot*0xd8, stride 0xd8, 12 slots)
+====================================================================================
+
+CONFIRMED FROM DAMAGE PATH (battleResolveAction + battleApplyHpSpDelta):
+
++0x0e    u8       level                          (used 3 ways: damage, hit-rate, attenuation)
+  (evidence: 0x0017d4c4 ldrb r4,[r0,#0xe] -- r0=attacker_ptr; level fed to fff5c368 (int->float))
++0x0f    u8       attacker ailment-chance bonus
+  (evidence: 0x0017d530 ldrb r2,[r0,#0xf] -- added to move+0x16 for ailment roll at 0x17d538)
++0x10    s16      flat extra damage bonus (gear?)
+  (evidence: 0x0017d534 ldrsh r0,[r0,#0x10]; 0x0017d53c str r0,[sp,#0x80] -- stashed and later
+   conditionally added to multiplier composition at 0x0017dc14)
++0x14    s32      HP live          (see Section 1 above for full anchors)
++0x18    s32      maxHP (upper clamp for slot+0x14)
++0x1c    s32      MP live          (the MP/SP commit target in battleApplyHpSpDelta)
++0x20    s32      maxMP (upper clamp for slot+0x1c)
++0x4e    u8[5]    trait list (5 traits per battler; matches base record +0x28..+0x2c)
+  (UNVERIFIED -- not directly read in damage path lines I traced; would be at [r7,#0x46] in
+   battleResolveAction reg conv. Not anchored to a specific instruction here.)
++0x60    u8       STATUS CONDITION BYTE (not a stat -- 0=none, 2=KO marker, others=?, -1=clear)
+  (evidence: 0x0017ff78 strb r0,[r9,#0x58] with r0=2 in FUN_0017feb8 -- r9=slot+8, [r9,#0x58]=slot+0x60.
+   Also 0x0017e9a0 ldrb r1,[r4,#0x60] read site in battleResolveAction.)
++0x66    s16      counter/thorn return-dmg coefficient (only used when trait 0x1a present)
+  (UNVERIFIED -- no anchored read site found for trait 0x1a specifically. The doc claims this
+   without naming the instruction; could not isolate. Init writes [r7,#0x66] from species+0x4c
+   at 0x0015dd44, which is slot+0x6e (DEF base), not slot+0x66.)
+
+STAT BLOCK (stride-6 triples: base + buff1 + buff2):
++0x68 / +0x6a / +0x6c    s16   ATK    (base, buff1, buff2)
+  (evidence: formula chain 1 attacker offense reads ATK at:
+     0x0017d440 ldrsh r2,[r0,#0x68]; 0x0017d444 ldrsh r1,[r0,#0x6a]; 0x0017d448 ldrsh r3,[r0,#0x6c]
+   r0=attacker_ptr (sp+0x54). Init base write at 0x0015dd0c strh r1,[r7,#0x60]=slot+0x68.)
++0x6e / +0x70 / +0x72    s16   DEF    (base, buff1, buff2)
+  (evidence: formula chain 2 defender DEF read at:
+     0x0017dae4 ldrsh r1,[r7,#0x66]=slot+0x6e; 0x0017dae8 ldrsh r0,[r7,#0x68]=slot+0x70;
+     0x0017daec ldrsh r2,[r7,#0x6a]=slot+0x72  (r7=target_battler+8 from 0x0017d740))
++0x74 / +0x76 / +0x78    s16   SPIRIT (base, buff1, buff2)
+  (evidence attacker: 0x0017d464 ldrsh r1,[r1,#0x74]; 0x0017d468 ldrsh r2,[r0,#0x78];
+     0x0017d46c ldrsh r0,[r0,#0x76])
+  (evidence defender: 0x0017db00 ldrsh r1,[r7,#0x6c]=slot+0x74; 0x0017db04 ldrsh r0,[r7,#0x6e]=slot+0x76;
+     0x0017db08 ldrsh r2,[r7,#0x70]=slot+0x78)
++0x7a                    s16   SPEED  base
+  (init: 0x0015de68 ldrsh r1,[r6,#0x50]; 0x0015de70 strh r1,[r7,#0x72]=slot+0x7a -- species+0x50)
++0x7c / +0x7e                  UNWRITTEN BY INIT  (would be SPEED buff1/buff2 if stride
+                               continued, but battleInitSlot doesn't touch them; if buffs
+                               exist they'd be written by a separate apply-buff path)
+  (verified by absence: scanned battleInitSlot disasm for writes to [r7,#0x74] / [r7,#0x76] -- none.)
+
++0x80 / +0x82    s16   attacker accuracy/crit GEAR bonuses (NOT an APTITUDE triple)
+                        +0x80 init'd to 0 then += from fff890f8 equipment table
+                        +0x82 populated separately (equipment-load path, not battleInitSlot)
+  (evidence read: 0x0017d550 ldrsh r5,[r1,#0x80]; 0x0017d554 ldrsh r3,[r1,#0x82]
+   -- summed into multiplier composition with move+0x15 at 0x0017d558-0x0017d57c)
+  (init: 0x0015de50 strh r0,[r7,#0x78]=slot+0x80 (zeroed); 0x0015de58 bl 0xfff890f8;
+   0x0015de5c-0015de64 reads/adds back to slot+0x80. NO write to slot+0x82 in init.)
++0x84            UNTRACED (init doesn't touch)
+  (verified by absence: no [r7,#0x7c] writes in init.)
++0x86 / +0x88    s16   target damage-reduction percent (capped to 100%; "barrier")
+  (evidence: decompile shows `(int)*(short *)(puVar37 + 0x86) + (int)*(short *)(puVar37 + 0x88)`
+   at decompile line 1008 -- subtracted from 1000 inside multiplier scaling. Disasm sites read
+   via puVar37 base; instruction-level anchor not isolated to a single address line.)
+
+ELEMENT RESISTS (stride-6, 8 elements):
++0x8c +element*6      s16   per-element resist halfword
+    element id 0..7 map: Light, Dark, Fire, Earth, Wind, Steel, Water, Thunder
+    (id-to-name order TBD against the species record at base+0x16..+0x24)
+  (init evidence: loop at 0x0015ded4-0x0015df0c writes [r10,#0x84] across r10 stride 6 for 8 elements;
+   with r10 starting at r7 (=slot+8), [r10,#0x84] = slot+0x8c, +0x92, +0x98, ... ✓)
+
+AILMENT RESISTS (stride-2, 6 halfwords):
++0xbc / +0xbe / +0xc0 / +0xc2 / +0xc4 / +0xc6    u16  ailment-resist by code
+    +0xbc -> ailment 0x0c, +0xbe -> 0x0b, +0xc0 -> 0x0a, +0xc2 -> 0x0d,
+    +0xc4 -> 0x0e, +0xc6 -> catch/seal/instant base resist
+  (init evidence: loop at 0x0015df18-0x0015df38 writes strh r0,[r1,#0xb4] across r1=r7+i*2 for 6
+   halfwords; [r7+0,#0xb4] = slot+0xbc, then +0xbe, +0xc0, +0xc2, +0xc4, +0xc6. ✓)
+  (catch/seal read evidence: 0x0017e718 ldrh r0,[r7,#0xbe]=slot+0xc6, subtracted from move+0x17
+   at 0x0017e71c. ✓ for +0xc6 = catch/seal resist.)
+  (UNVERIFIED -- the per-byte ailment-code mapping {+0xbc->0x0c, +0xbe->0x0b, ...} is asserted but
+   no anchor to a specific encoder/decoder address found by my scan; preserve flag.)
+
+POST-RESIST FIELDS (from battleInitSlot):
++0xc8    s16   APTITUDE (single value, NOT a triple)
+               source: base species record +0x70 (signed halfword)
+               guest-mode override: forced to 100 (0x64) when guest flag set
+               (no offensive/defensive distinction, no buff slots seen at init time)
+  (init evidence: 0x0015de88 bl 0xfff88678; 0x0015de8c tst r0,#0x40; 0x0015de9c movne r0,#0x64;
+   0x0015dea0 ldrsheq r0,[r6,#0x70]; 0x0015dea4 strh r0,[r7,#0xc0]=slot+0xc8.)
++0xca / +0xcb           UNTRACED 2 bytes (padding? or used by a non-init path)
++0xcc    u8    init-flag byte (battleInitSlot writes; purpose TBD)
+  (init evidence: 0x0015e0d8 strb r0,[r7,#0xc4] -- [r7,#0xc4]=slot+0xcc, r7=slot+8)
+  +0xcd..+0xcf likely padding/scratch (no init writes seen)
+
++0xd0    s32   HP source mirror (UNVERIFIED role; see Section 1)
+
++0xd4    u32   element bitmask cache (zext from species record +0x26)
+  (init evidence: 0x0015e098 ldrb r1,[r8,#0x26]; 0x0015e0a4 str r1,[r7,#0xcc]
+   -- [r7,#0xcc]=slot+0xd4 with r7=slot+8. Spans +0xd4..+0xd7 = last 4 bytes of 0xd8 frame. ✓)
+  IMPORTANT: this cached copy is NOT read by the damage formula. The STAB check in
+  battleResolveAction re-fetches species via fff66998 and reads +0x26 fresh at resolve time
+  (sites: 0x0017dab0, 0x0017db84, 0x0017dc40). So the cache is written but dead in the
+  damage path; consumer TBD (likely UI or non-damage code paths).
+
+REMAINING UNKNOWNS in slot frame:
+- +0x7c/+0x7e (would-be SPEED buff slots; unwritten by init -- buff path TBD)
+- +0x82/+0x84 (gear-bonus 2 + unknown; equipment-load path writes +0x82)
+- +0xca/+0xcb (2 bytes between APTITUDE and the element bitmask)
+- +0xd5..+0xd7 (3 trailing bytes after init-flag)
+
+
+damage formula reconstruction (the physical/spirit fused lane)
+==============================================================
+(reconstructed from battleResolveAction lines 774-793 + 958-996)
+
+soft-float ops:  fff5c320 (int->float), fff5be70 (fmul), fff5b798 (fadd),
+                 fff5c3b0 (fdiv), fff5c680 (?), fff5c2ac (ftoi)
+
+  attacker offense  = ATK_sum + (0.75 / SPIRIT_atk_sum)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+                                RESOLVED via ARM EABI convention:
+                                __aeabi_fdiv(num, denom) -- r0 = num, r1 = denom.
+                                Ghidra's 1st arg = r0, 2nd = r1, so fff5c3b0(0x3f400000, SPIRIT)
+                                = 0.75 / SPIRIT.
+
+                                At display SPIRIT 50 (raw 500), term = 0.0015 -- NEGLIGIBLE.
+                                So this is effectively zero contribution. SPIRIT is functionally
+                                a DEFENSIVE stat only; the offensive term is a vestigial /
+                                numerical-stability artifact, not a real game effect.
+
+  defender defense  = DEF_sum + 2.0 * SPIRIT_def_sum
+                                ^^^^^^^^^^^^^^^^^^^^
+                                substantial: at raw SPIRIT 500 adds 1000 to defense divisor.
+
+  offense           = offense / (1 + level_atk * 400.0/scale)  -- uses FLOAT_400P0
+                    * 0.1                                       -- uses FLOAT_4P0 (or DIV10 equivalent)
+                    / (2.0 + power * 0.1)                       -- uses FLOAT_14P0
+
+  defense           = defense / (power * 64.0 + 0.4)            -- uses FLOAT_64P0_*, FLOAT_0P4_*
+                                                                   (so 64+0.4 IS damage scaling,
+                                                                    not accuracy -- earlier guess
+                                                                    needs revision)
+
+  raw_damage        = ftoi(fcmp(offense, defense))              -- the actual /-shape divide
+
+  multiplier        = (move.crit_bonus + atk.gear_crit_1 + atk.gear_crit_2) * 10
+                        + level_atk * 10 * DIV10_MAGIC_chain    -- adds attacker level term
+                        scaled by (1000 - target_guard_pct - target_level_term)
+                        all / 1000 (via DIV1000_MAGIC at 2 sites)
+
+  final_damage      = clamp(raw_damage * multiplier / various, 1, 9999)
+
+constants newly identified:
+  0x3f400000 = 0.75f          -- attacker SPIRIT coefficient (INLINE MOVI, NOT a pool DAT)
+  0x40000000 = 2.0f           -- defender SPIRIT coefficient (INLINE MOVI, NOT a pool DAT)
+  0x3f800000 = 1.0f           -- INLINE MOVI
+
+Spirit's role (data-grounded, fdiv arg-order resolved via ARM EABI):
+  defensive: STRONG. boosts defense via `DEF + 2.0 * SPIRIT_target`. Substantial.
+  offensive: NEGLIGIBLE. `0.75 / SPIRIT_attacker` adds ~0.0015 at typical stat values.
+             Effectively zero. Likely a vestigial / numerical-stability term.
+  conclusion: SPIRIT is a defensive stat. Whatever its "magical" flavor in lore,
+              mechanically it just acts as additional defense.
+
+
+new findings outside the formula
+================================
+
+GUEST-MODE FLAG at bctx + 0x5755 (byte):
+  when set to 1, attacker stat reads are redirected to a PARALLEL battler record
+  at bctx + 0x3180 + slot*0xd8 instead of the live slot at bctx + 0x2c70 + slot*0xd8.
+  this is a "fight as guest with original stats" override -- likely for tutorial /
+  multiplayer / coliseum fights where stats are normalized.
+
+OUTPUT FRAME at bctx + 0x3ec6 (per-target frame, distinct from +0x3f0c staging grid):
+  +10 (s16)    HP delta out
+  +0x14 (s16)  MP delta out
+  +0x1e (s16)  recoil / counter-damage to attacker (filled on trait 0x1a only)
+  relationship to the bctx + 0x3f0c + slot*0xf0 + target*0x14 staging grid:
+  UNCLEAR. they may be adjacent parts of one big result struct (0x3f0c - 0x3ec6 = 0x46).
+
+MOVE record corrections (cross-checked with DigimonNDSRomEditor/digimon_core/model.py):
+  the editor's MoveData layout is correct. previous offsets I claimed were wrong.
+  authoritative move record (size 0x1c):
+  +0x00 (u16)   id
+  +0x02 (u16)   mp_cost                              (editor: mp_cost)
+  +0x04 (u8)    element                              (editor: element)
+  +0x05 (u8)    special_identifier (gates spirit lane when nonzero)
+  +0x06 (u16)   primary_effect                       (effect slot A code)
+  +0x08 (s16)   primary_value                        (effect slot A magnitude)
+  +0x0a (u16)   secondary_effect                     (effect slot B code)
+  +0x0c (s16)   secondary_value                      (effect slot B magnitude)
+  +0x0e (u16)   unknown_0xe
+  +0x10 (u16)   is_consumable                        (also: flag/priority bitfield,
+                                                      popcount > 1 triggers ptrBattleActionMetadata[4]=1)
+  +0x12 (u8)    num_hits
+  +0x13 (u8)    move_range
+  +0x14 (u8)    anim/sound id     ) packed into unknown_0x14 (halfword in editor)
+  +0x15 (u8)    crit/accuracy bonus
+  +0x16 (u8)    ailment-land bonus) packed into unknown_0x16 (halfword in editor)
+  +0x17 (u8)    catch/seal base chance
+  +0x18 (u16)   level_learned
+  +0x1a (u16)   eos_bytes
+  TODO: propagate the +0x14..+0x17 byte-split into the editor's MoveData class so
+  these are no longer "unknown_0x14"/"unknown_0x16".
+
+  NOTE: the element-effective bitmask I'd attributed to "move + 0x26" actually lives
+  on the SPECIES record (looked up via func_0xfff66998 on attacker species id at
+  battler+0x08), not on the move record.
+
+
+open questions (updated)
+========================
+- HP/MP/APTITUDE: RESOLVED (see battler layout above). HP/MP are s32 live values, not triples;
+  maxHP at +0xd0, no maxMP; APTITUDE is single s16 at +0xc8.
+- Are SPEED buff slots at +0x7c/+0x7e populated by a non-init buff path, or does SPEED
+  genuinely have no in-battle buff representation? (Init writes only base; if buff applies
+  exist they'd appear in a move-effect handler.)
+- What does "special_identifier" (move +0x05) categorize? Physical vs spirit?
+  Damaging vs status-only? Need to scan how its value gates code paths.
+- Is the catch-all "+0xc6 catch/seal resist" actually for instant-KO moves,
+  or something else? The move's +0x17 is the matching attacker side.
+- Why does battler+0x10 hold "flat extra damage bonus" -- gear, trait, or
+  level-scaling baseline?
+- What writes +0x82 (the 2nd gear-bonus halfword)? Init only writes +0x80;
+  the equipment-load path is uncharted.
+
+
+move record offsets (used in damage path)
+-----------------------------------------
+See research_docs/ghidra_exp/move_record_layout.txt for the authoritative 0x1c-byte layout
+and read-site anchors. Prior contents of this block were OBSOLETE (wrong MP-cost offset,
+mis-attributed element bitmask to the move record instead of the species record).
+
+
+constant pool block 0x0017dd7c..0x0017dda8 (12 words, identified)
+-----------------------------------------------------------------
+not all magics — two of them are a struct pointer and a sentinel:
+
+0x0017dd7c  0x0225EF04                 pointer to RAM struct (action-result / staging record?)
+                                       writes hit offsets +0x00, +0x08, +0x0c, +0x10, +0x1e
+                                       loads at: 0x17cdcc, 0x17d374, 0x17d3c8, 0x17d420, 0x17d5a8, 0x17df88
+
+0x0017dd80  0x0000FFF8 (-8 as s16)     sentinel halfword, stored via strh r1,[r0,#6]
+                                       likely "miss" / "no-result" marker
+                                       loads at: 0x17cf48, 0x17cf9c, 0x17d064
+
+0x0017dd84  0x66666667                 div-by-10 magic (smull then asr) -- 5 sites
+                                       feeds raw stat halfwords at battler +0x60, +0x66, +0x6c (and two more)
+
+0x0017dd88  0x3F99999A = 1.2f          fmul via fff5c3b0 at 0x17d4b0  (STAB? crit?)
+0x0017dd8c  0x43C80000 = 400.0f        fmul via fff5be70 at 0x17d4d4  (normalizer)
+0x0017dd90  0x40800000 = 4.0f          fmul via fff5be70 at 0x17d4f4
+0x0017dd94  0x41600000 = 14.0f         fmul via fff5be70 at 0x17d508 (fed by int->float of [r8,#8])
+
+0x0017dd98  0x10624DD3                 div-by-1000 magic (asr 0x26) -- 2 sites (0x17da9c, 0x17dbc8)
+
+0x0017dd9c  0x42800000 = 64.0f         fmul at 0x17db38, paired with...
+0x0017dda0  0x3ECCCCCD = 0.4f          ...fadd at 0x17db44
+                                       => `level_or_stat * 64.0 + 0.4` -- this couple looks like an
+                                       accuracy / hit-chance curve rather than damage scaling
+
+0x0017dda4  0x51EB851F                 div-by-100 magic (asr 0x25) -- 10 sites (pervasive late scaling)
+                                       0x17db98, 0x17dbdc, 0x17dcf4, 0x17dd3c, 0x17ddf4, 0x17df50,
+                                       0x17e294, 0x17e344, 0x17e63c, 0x17eccc
+
+0x0017dda8  0x0000270F = 9999          damage / value cap (single load at 0x17dd18)
+
+
+revisions to the stage list above
+---------------------------------
+- the "magic-constant block" speculation in stage 4/7/8 was partly wrong:
+  * 1.2f is the only obvious multiplier-style constant -- STAB or crit (need to trace which fmul chain).
+  * 64.0f + 0.4f pair is an accuracy curve, not variance.
+  * /10, /100, /1000 are just compiler-emitted integer divisions, not magic damage tweaks.
+  * 9999 cap confirmed.
+- the "staged delta buffer" referenced by FUN_0017cdbc may live at absolute 0x0225EF04 (RAM)
+  rather than relative `battle_ctx + 0x3f0c + ...`. need to check whether 0x0225EF04 is the
+  same buffer or a separate per-action record.
+
+
+sub-functions to drill into
+---------------------------
+FUN_0017feb8   *** battleApplyHpSpDelta (live HP/SP commit). reads staged entry, applies
+               short delta to battler+0x14 (HP-live), clamps to [0, slot+0xd0] (maxHP),
+               sets +0x2cd0=2 on KO. mirrors the same flow for MP/SP via staged entry
+               +0x4 / +0xe and battler+0x18/+0x1c, capped by slot+0x20 (SP-cap).
+               also bumps a counter at *DAT_0017dd7c[3] (round-metadata struct).
+FUN_0015dc70   battleInitSlot (FOUND). per-slot init; copies base-species halfwords into
+               battler offsets +0x68 (ATK) / +0x6e (DEF) / +0x74 (SPIRIT) / +0x7a (SPEED) /
+               +0xc8 (APTITUDE), live HP/MP/SP at +0x14/+0x18/+0x1c, maxHP mirror at +0xd0,
+               element bitmask zext at +0xcc. Guest-mode bit (fff88678 & 0x40) forces
+               APTITUDE to 100. Note: init writes ONLY base stats; buff slots +0x6a/+0x70/
+               +0x76 and gear +0x80/+0x82 come from later paths.
+FUN_0017fbec   MP cost handling (deducts? checks? both?)
+FUN_0017fc28   element multiplier lookup
+FUN_0017fc58   defense-side final reducer
+FUN_0015cc5c   RNG (already used in multiple state-machine paths)
+FUN_0016f960   case 0xC's animation-bytecode builder (reads staging grid at +0x3f0c,
+               emits opcode stream at bctx + 0x43fe for FUN_00171da4 to interpret)
+FUN_00171da4   visual playback / opcode interpreter (~70 opcodes; opcode 0x46 decrements
+               displayed HP in DAT_0015cc44)
+func_0xfff5c320 / fff5b798 / fff5be70 / fff5c3b0 / fff5c680 / fff5c2ac   soft-float stdlib helpers
+
+
+staged-entry record (in bctx + 0x3f0c grid, 0x14 bytes per target)
+------------------------------------------------------------------
++0x02   short    HP delta (signed)            -- read by FUN_0017feb8
++0x04   short    SP delta (signed)            -- read by FUN_0017feb8
++0x0e   short    secondary SP delta?          -- read by FUN_0017feb8 (purpose TBD)
+remaining fields (+0x06..+0x0c, +0x10..+0x13): unknown -- likely status flags,
+damage-type tag, animation hints for FUN_0016f960.
+
+
+round-metadata struct (at *DAT_0017dd7c = 0x0225EF04, ~20 bytes, 5 ints)
+------------------------------------------------------------------------
+xref'd only from FUN_0017cdbc (3 sites) and FUN_0017feb8 (4 sites).
+[0]   actor / move tag        -- set from move pcVar+0x14 at the start of resolve
+[1]   secondary actor field   -- set to iVar43 (some staged value)
+[2]   = 1                     -- flag/marker
+[3]   target counter          -- incremented inside FUN_0017feb8 per applied target
+[4]   = 0                     -- reset
+this is NOT the staging grid; it's a small per-round summary updated as commits happen.
+
+
+open questions (older — preserved for historical context)
+--------------
+- is the +0x14..+0x16 region of the MOVE record power+crit packed, or three separate bytes?
+  RESOLVED: 3 separate u8s -- see move_record_layout.txt.
+- which of the /10 stat-halfword reads (+0x60, +0x66, +0x6c) corresponds to ATK/DEF/etc.?
+  RESOLVED: +0x68=ATK base, +0x6e=DEF base, +0x74=SPIRIT base, +0x7a=SPEED base. (+0x60 is the
+  status byte, not a stat. +0x66 was an unanchored claim about a thorn coefficient.)
+- multi-hit moves: does FUN_0017cdbc loop internally, or is it called repeatedly from case 0xB?
+  STILL OPEN.
+- does case 0xB ever bypass the FUN_0017cdbc call (e.g. for "defend"/"item use" actions)?
+  there's a `+0x3878` actor-slot table indexing the call -- could carry an action-type tag.
+  STILL OPEN.
+
+
+validation plan (DeSmuME)
+-------------------------
+1. set RAM watch on bctx + 0x3f0c + slot*0xf0 + target*0x14 (staged delta short at +2).
+2. set RAM watch on defender's bctx + 0x2c70 + slot*0xd8 + 0x2c84 (live HP).
+3. set RAM watch on DAT_0015cc44 + slot*0xc (displayed HP snapshot, what the bar shows).
+4. land a known attack:
+   - confirm staged delta short appears in the grid during case 0xB.
+   - confirm live HP is ALREADY updated when state machine reaches 0xC.
+   - confirm the bar animation in 0xD walks the displayed-HP snapshot from old -> new.
+5. compare predicted damage (recompute formula from attacker/defender stats + move) against
+   the staged short.
+
+revision history
+----------------
+- initial pass: assumed FUN_0017cdbc only staged, live-HP commit was elsewhere -- WRONG.
+  the commit is FUN_0017feb8, called from inside FUN_0017cdbc before case 0xB returns.
+- initial pass: speculated 0x0225EF04 might be the staging grid -- WRONG. they're separate.
+- initial pass: case 0xC was the suspected commit site -- WRONG. case 0xC only builds the
+  animation script; case 0xD only plays it.

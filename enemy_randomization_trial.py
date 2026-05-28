@@ -76,7 +76,7 @@ for el in srcDigimonData:
     cur_stats.append(round(hpmp/mainstats, 4))
     '''
     
-    cur_stats.append(base_digimon_leveled.unknown_0x12)
+    cur_stats.append(base_digimon_leveled.evasion)
     cur_stats.append(base_digimon_leveled.aptitude)
     cur_stats.append(base_digimon_leveled.light_res)
     cur_stats.append(base_digimon_leveled.dark_res)
